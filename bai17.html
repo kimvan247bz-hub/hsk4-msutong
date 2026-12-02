@@ -1,0 +1,2158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第七课 · 我们不一样 — Bài 7: HSK4 速通汉语 中级2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&family=Zilla+Slab:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.7/dist/hanzi-writer.min.js"></script>
+<style>
+  :root{
+    --moss-900:#0a3d34;
+    --moss-800:#0e5c4d;
+    --moss-700:#128a71;
+    --moss-600:#1aa084;
+    --moss-500:#2bb896;
+    --moss-400:#6ecfb2;
+    --moss-300:#a8e2cd;
+    --moss-200:#d6f0e4;
+    --moss-100:#eef8f3;
+    --cream:#f6efdf;
+    --paper:#fffcf3;
+    --ink:#2c2a22;
+    --gold:#c9962f;
+    --red:#b8412f;
+    --gray:#8a8578;
+    --accent-2:#d9723c;
+    --accent-3:#2f7f92;
+    --accent-4:#c69a2e;
+    --accent-5:#b8586b;
+    --accent-6:#1f6b4a;
+    --accent-7:#6b5090;
+    font-size:16px;
+  }
+  *{box-sizing:border-box;}
+  html{ max-width:100%; overflow-x:hidden; }
+  body{
+    margin:0;
+    max-width:100%;
+    overflow-x:hidden;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Noto Sans SC',sans-serif;
+    line-height:1.6;
+    padding-bottom:60px;
+  }
+  img{ max-width:100%; height:auto; }
+  h1,h2,h3,h4{ font-family:'Noto Serif SC',serif; color:var(--moss-900); margin:0 0 .5em; }
+  .pinyin{ font-family:'Zilla Slab',serif; font-style:italic; color:var(--moss-600); }
+  a{ color:var(--moss-700); }
+  .topbar{
+    background:linear-gradient(135deg,var(--moss-800),var(--moss-600));
+    color:#fff; padding:14px 20px; display:flex; align-items:center; gap:16px; flex-wrap:wrap;
+    position:sticky; top:0; z-index:50; box-shadow:0 2px 8px rgba(0,0,0,.15);
+  }
+  .home-btn{
+    background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.4); color:#fff;
+    padding:6px 14px; border-radius:20px; text-decoration:none; font-size:.9rem; white-space:nowrap;
+  }
+  .home-btn:hover{ background:rgba(255,255,255,.3); }
+  .topbar .titles{ flex:1; min-width:200px; }
+  .topbar h1{ color:#fff; font-size:1.3rem; margin:0; }
+  .topbar .sub{ font-size:.85rem; opacity:.9; }
+  nav.tabs{
+    display:flex; flex-wrap:wrap; gap:6px; padding:10px 16px; background:var(--moss-100);
+    position:sticky; top:64px; z-index:40; border-bottom:2px solid var(--moss-300);
+  }
+  nav.tabs button{
+    font-family:'Noto Serif SC',serif; font-weight:700; cursor:pointer;
+    background:var(--paper); border:1.5px solid var(--moss-300); color:var(--moss-800);
+    padding:8px 14px; border-radius:10px 10px 0 0; font-size:.92rem;
+  }
+  nav.tabs button.active{ background:var(--moss-700); color:#fff; border-color:var(--moss-700); }
+  /* Màu nhấn theo tab: 一~六 theo sách, ⭐ = ôn luyện bổ sung */
+  nav.tabs button[data-tab="tab2"].active{ background:var(--accent-2); border-color:var(--accent-2); }
+  nav.tabs button[data-tab="tab3"].active{ background:var(--accent-3); border-color:var(--accent-3); }
+  nav.tabs button[data-tab="tab5"].active{ background:var(--accent-4); border-color:var(--accent-4); }
+  nav.tabs button[data-tab="tab6"].active{ background:var(--accent-6); border-color:var(--accent-6); }
+  nav.tabs button[data-tab="tab7"].active{ background:var(--gold); border-color:var(--gold); }
+  nav.tabs button[data-tab="tab8"].active{ background:var(--accent-5); border-color:var(--accent-5); }
+  nav.tabs button[data-tab="tab9"].active{ background:var(--accent-7); border-color:var(--accent-7); }
+  nav.tabs button.tab-extra{ border-style:dashed; }
+  nav.tabs .tab-sep{ width:1px; align-self:stretch; background:var(--moss-300); margin:0 4px; }
+  #panel-tab2 h2{ color:var(--accent-2); }
+  #panel-tab3 h2{ color:var(--accent-3); }
+  #panel-tab5 h2{ color:var(--accent-4); }
+  #panel-tab6 h2{ color:var(--accent-6); }
+  #panel-tab7 h2{ color:var(--gold); }
+  #panel-tab8 h2{ color:var(--accent-5); }
+  #panel-tab9 h2{ color:var(--accent-7); }
+  #panel-tab3 .grammar-formula{ background:var(--accent-3); color:#fff5ec; }
+  #panel-tab8 .hide-pct.active-pct{ background:var(--accent-5); border-color:var(--accent-5); }
+  .book-guide{ margin:0 0 14px; }
+  .extra-badge{ display:inline-block; font-size:.72rem; font-family:'Noto Sans SC',sans-serif; font-weight:700; color:#fff; background:var(--gold); padding:1px 8px; border-radius:10px; vertical-align:middle; margin-right:4px; }
+
+  /* ⭐ 造句 */
+  .zj-word{ border:1px solid var(--moss-200); border-radius:12px; padding:12px 14px; margin-bottom:14px; background:#fff; }
+  .zj-head{ display:flex; flex-wrap:wrap; align-items:baseline; gap:8px; margin-bottom:8px; }
+  .zj-head .zj-hz{ font-family:'Noto Serif SC',serif; font-weight:700; font-size:1.3rem; color:var(--moss-900); }
+  .zj-head .zj-mean{ color:#555; font-size:.9rem; }
+  .zj-item{ padding:10px 12px; background:var(--moss-100); border-radius:10px; margin-bottom:8px; }
+  .zj-vi{ font-size:1rem; margin-bottom:6px; overflow-wrap:break-word; }
+  .zj-vi .zj-num{ font-weight:700; color:var(--moss-700); margin-right:4px; }
+  .src-badge{ display:inline-block; font-size:.7rem; padding:0 7px; border-radius:10px; background:var(--moss-200); color:var(--moss-800); margin-left:4px; vertical-align:middle; white-space:nowrap; }
+  .src-badge.book{ background:var(--gold); color:#fff; }
+  .zj-input{ width:100%; border:1px solid var(--moss-300); border-radius:8px; padding:6px 8px; font-family:'Noto Serif SC',serif; font-size:1rem; }
+  .zj-row{ display:flex; gap:6px; align-items:center; margin-top:6px; flex-wrap:wrap; }
+  .zj-hint{ font-size:.8rem; color:var(--gray); }
+  .zj-ans{ display:none; margin-top:6px; padding:8px 10px; border:1px dashed var(--gold); background:#fff8e6; border-radius:8px; }
+  .zj-ans.show{ display:block; }
+  .zj-ans .zj-zh{ font-family:'Noto Serif SC',serif; font-size:1.08rem; overflow-wrap:break-word; }
+  .zj-ans .zj-zh b{ color:var(--red); }
+  .zj-ans .pinyin{ font-size:.9rem; overflow-wrap:break-word; }
+  .zj-hide-book .zj-item.is-book{ display:none; }
+  #zaojuWrap .sp-btn{ background:none; border:none; cursor:pointer; font-size:1rem; color:var(--moss-600); }
+  main{ max-width:980px; margin:0 auto; padding:18px 16px 60px; }
+  section.panel{ display:none; animation:fade .25s ease; }
+  section.panel.active{ display:block; }
+  @keyframes fade{ from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);} }
+  .card-block{ background:var(--paper); border:1px solid var(--moss-200); border-radius:14px; padding:18px 20px; margin-bottom:18px; box-shadow:0 1px 4px rgba(60,77,49,.08); }
+  .toolbar{ display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:14px; }
+  .btn{
+    font-family:'Noto Sans SC',sans-serif; cursor:pointer; border:none; border-radius:8px;
+    padding:8px 16px; font-size:.9rem; font-weight:500; background:var(--moss-600); color:#fff;
+  }
+  .btn:hover{ background:var(--moss-700); }
+  .btn.secondary{ background:var(--moss-200); color:var(--moss-900); }
+  .btn.secondary:hover{ background:var(--moss-300); }
+  .btn.secondary.mode-active{ background:var(--moss-600); color:#fff; }
+  .btn.small{ padding:4px 10px; font-size:.8rem; }
+  label.chk{ font-size:.88rem; display:flex; align-items:center; gap:6px; cursor:pointer; }
+
+  .cards-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:16px; }
+  .flip-card{ perspective:1200px; height:190px; }
+  .flip-inner{ position:relative; width:100%; height:100%; transition:transform .5s; transform-style:preserve-3d; }
+  .flip-card.flipped .flip-inner{ transform:rotateY(180deg); }
+  .flip-face{
+    position:absolute; inset:0; backface-visibility:hidden; border-radius:12px;
+    padding:14px; display:flex; flex-direction:column; overflow:hidden;
+    background:var(--paper); border:2px dashed var(--moss-400);
+  }
+  .flip-face.front{ align-items:center; justify-content:center; text-align:center; background:linear-gradient(160deg,#fff,var(--moss-100)); }
+  .flip-face.back{ transform:rotateY(180deg); background:var(--moss-100); justify-content:flex-start; overflow-y:auto; }
+  .flip-face.front::before,.flip-face.front::after{
+    content:''; position:absolute; width:16px; height:16px; background:var(--cream);
+    border:2px dashed var(--moss-400); border-radius:50%; top:50%; transform:translateY(-50%);
+  }
+  .flip-face.front::before{ left:-9px; } .flip-face.front::after{ right:-9px; }
+  .word-type{ position:absolute; top:8px; left:10px; font-size:.68rem; background:var(--moss-500); color:#fff; padding:1px 7px; border-radius:10px; }
+  .mastered-badge{ position:absolute; top:8px; right:10px; font-size:.9rem; }
+  .card-hanzi{ font-family:'Noto Serif SC',serif; font-weight:700; font-size:1.7rem; color:var(--moss-900); margin-top:8px; word-break:break-word; line-height:1.25; padding:0 4px; }
+  .speak-btn{ margin-top:8px; background:none; border:1px solid var(--moss-400); border-radius:20px; padding:3px 12px; cursor:pointer; font-size:.85rem; color:var(--moss-700); }
+  .speak-btn:hover{ background:var(--moss-200); }
+  .back-pinyin{ font-size:1.05rem; margin-bottom:2px; }
+  .back-meaning{ font-weight:700; color:var(--moss-800); margin-bottom:6px; }
+  .back-example{ font-size:.82rem; color:#555; flex:1; overflow:auto; }
+  .card-actions{ display:flex; gap:6px; margin-top:6px; flex-wrap:wrap; }
+  .mini-btn{ font-size:.72rem; padding:3px 8px; border-radius:6px; border:1px solid var(--moss-400); background:#fff; cursor:pointer; color:var(--moss-800); }
+  .mini-btn.on{ background:var(--gold); color:#fff; border-color:var(--gold); }
+
+  .modal-overlay{ position:fixed; inset:0; background:rgba(30,35,20,.6); display:none; align-items:flex-start; justify-content:center; z-index:100; padding:30px 12px; overflow:auto; }
+  .modal-overlay.show{ display:flex; }
+  .modal-box{ background:var(--paper); border-radius:16px; max-width:820px; width:100%; padding:22px 24px; position:relative; }
+  .modal-close{ position:absolute; top:14px; right:16px; font-size:1.3rem; background:none; border:none; cursor:pointer; color:var(--moss-700); }
+  .char-analysis-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; margin-top:12px; }
+  .char-block{ border:1px solid var(--moss-200); border-radius:12px; padding:14px; background:var(--moss-100); }
+  .char-writer-row{ display:flex; gap:14px; align-items:flex-start; }
+  .writer-target{ width:110px; height:110px; background:#fff; border:1px solid var(--moss-300); border-radius:8px; flex:none; overflow:hidden; }
+  .char-info{ flex:1; font-size:.85rem; }
+  .char-info dt{ font-weight:700; color:var(--moss-800); margin-top:6px; }
+  .char-info dd{ margin:0 0 2px; }
+  .replay-btn{ margin-top:6px; font-size:.75rem; padding:3px 10px; border-radius:6px; border:1px solid var(--moss-500); background:#fff; cursor:pointer; color:var(--moss-700); }
+
+  .grammar-formula{ background:var(--moss-900); color:var(--moss-100); font-family:'Zilla Slab',serif; padding:10px 14px; border-radius:8px; display:inline-block; margin:8px 0; font-size:1.05rem; }
+  .hl{ color:var(--red); font-weight:700; background:#fbe8d8; padding:0 2px; border-radius:3px; }
+  .ex-line{ margin:6px 0; font-size:1.02rem; }
+  .plane-box{ border-left:4px solid var(--moss-500); padding:6px 14px; margin:10px 0; background:var(--moss-100); border-radius:0 8px 8px 0; }
+  .plane-box h4{ margin-bottom:4px; color:var(--moss-700); }
+  .tiles-wrap{ display:flex; flex-wrap:wrap; gap:8px; min-height:44px; padding:10px; background:var(--moss-100); border-radius:8px; margin:8px 0; }
+  .tile{ background:#fff; border:1.5px solid var(--moss-500); padding:6px 12px; border-radius:8px; cursor:pointer; font-size:1rem; font-family:'Noto Serif SC',serif; }
+  .tile.used{ opacity:.3; pointer-events:none; }
+  .built-sentence{ min-height:40px; border-bottom:2px solid var(--moss-400); padding:8px; font-size:1.1rem; font-family:'Noto Serif SC',serif; cursor:pointer; }
+  .error-list li{ margin-bottom:8px; }
+  .compare-table{ width:100%; border-collapse:collapse; font-size:.9rem; margin:10px 0; }
+  .compare-table th, .compare-table td{ border:1px solid var(--moss-200); padding:6px 10px; text-align:left; }
+  .compare-table th{ background:var(--moss-100); color:var(--moss-800); }
+
+  .ex-item{ margin-bottom:14px; padding:10px 12px; background:var(--moss-100); border-radius:10px; }
+  select.blank-select{ font-family:'Noto Sans SC',sans-serif; padding:4px 8px; border-radius:6px; border:1px solid var(--moss-400); background:#fff; margin:0 4px; }
+  .choice-btn{ padding:5px 12px; border-radius:8px; border:1.5px solid var(--moss-400); background:#fff; cursor:pointer; margin:3px 4px 0 0; }
+  .choice-btn.selected{ background:var(--moss-500); color:#fff; }
+  .choice-btn.correct{ background:#5b9c5b !important; color:#fff !important; border-color:#5b9c5b; }
+  .choice-btn.wrong{ background:var(--red) !important; color:#fff !important; border-color:var(--red); }
+  .score-box{ font-weight:700; margin-top:10px; color:var(--moss-800); }
+  textarea.answer-box{ width:100%; min-height:70px; border:1px solid var(--moss-300); border-radius:8px; padding:8px; font-family:'Noto Sans SC',sans-serif; }
+  .hint-box{ display:none; background:#fff8e6; border:1px dashed var(--gold); padding:8px 10px; border-radius:8px; margin-top:6px; font-size:.9rem; }
+  .hint-box.show{ display:block; }
+  .explain-box{ font-size:.82rem; color:var(--moss-700); margin-top:4px; display:none; }
+  .explain-box.show{ display:block; }
+
+  .bi-line{ display:grid; grid-template-columns:26px minmax(0,1fr); gap:10px; padding:10px 0; border-bottom:1px solid var(--moss-200); }
+  .bi-line > div{ min-width:0; }
+  .bi-line .speaker{ font-weight:700; color:var(--moss-700); font-size:.85rem; }
+  .bi-line .hanzi{ font-family:'Noto Serif SC',serif; font-size:1.12rem; margin-bottom:2px; overflow-wrap:break-word; word-break:break-word; }
+  .bi-line .pinyin{ font-size:.92rem; overflow-wrap:break-word; word-break:break-word; }
+  .bi-line .vi{ font-size:.92rem; color:#555; overflow-wrap:break-word; word-break:break-word; }
+  .bi-line .stage{ font-style:italic; color:var(--gray); }
+  .bi-line .sp-btn{ background:none; border:none; cursor:pointer; font-size:1.1rem; color:var(--moss-600); }
+  .hide-py .pinyin{ display:none; }
+  .hide-vi .vi{ display:none; }
+  /* Ẩn chữ Hán — click vào ô mờ để hiện lại từng câu */
+  .hide-hz .bi-line .hanzi{
+    background:var(--moss-200) !important; color:transparent !important;
+    border-radius:6px; cursor:pointer; user-select:none;
+    transition:background .15s, color .15s;
+  }
+  .hide-hz .bi-line .hanzi b{ color:transparent !important; }
+  .hide-hz .bi-line .hanzi .sp-btn{ color:var(--moss-600) !important; }
+  .hide-hz .bi-line .hanzi.revealed{
+    background:transparent !important; color:var(--ink) !important; cursor:default;
+  }
+  .hide-hz .bi-line .hanzi.revealed b{ color:var(--gold) !important; }
+  .hide-hz .bi-line .hanzi.stage.revealed{ color:var(--gray) !important; }
+
+  .diff-char{ padding:0 1px; }
+  .diff-ok{ color:#2f7d32; }
+  .diff-bad{ color:var(--red); text-decoration:underline; }
+  .diff-missing{ color:var(--gray); }
+  .rate-select{ padding:4px 8px; border-radius:6px; border:1px solid var(--moss-400); }
+  .reveal-word{ background:var(--moss-300); color:var(--moss-300); border-radius:4px; cursor:pointer; padding:0 2px; }
+  .reveal-word.shown{ background:transparent; color:var(--ink); }
+  .hide-pct.active-pct{ background:var(--moss-700); color:#fff; border-color:var(--moss-700); }
+
+  .step-dots{ display:flex; gap:6px; margin-bottom:10px; }
+  .step-dot{ width:10px; height:10px; border-radius:50%; background:var(--moss-300); }
+  .step-dot.active{ background:var(--accent-4); }
+  .step-indicator{ font-weight:700; color:var(--accent-4); margin-bottom:14px; font-size:.95rem; }
+
+  .subrec-nav{ display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap; }
+  .subrec-nav button{ padding:6px 14px; border-radius:20px; border:1.5px solid var(--accent-5); background:#fff; color:var(--accent-5); cursor:pointer; font-weight:700; font-size:.88rem; }
+  .subrec-nav button.active{ background:var(--accent-5); color:#fff; }
+
+  .quiz-progress{ font-size:.92rem; color:var(--moss-700); margin-bottom:10px; font-weight:700; }
+
+  .final-score-big{ font-size:1.4rem; font-weight:700; color:var(--moss-900); margin-top:14px; }
+
+  footer{ text-align:center; font-size:.8rem; color:var(--gray); padding:24px; }
+  .tag-note{ font-size:.82rem; color:var(--gray); font-style:italic; }
+  .audio-row{ display:flex; align-items:center; gap:10px; margin:8px 0 14px; flex-wrap:wrap; }
+  .audio-row audio{ height:34px; max-width:280px; }
+  .audio-row .audio-label{ font-size:.85rem; color:var(--moss-700); font-weight:700; white-space:nowrap; }
+  .audio-missing{ font-size:.8rem; color:var(--red); display:none; }
+  .quiz-img{ max-width:220px; border-radius:10px; border:1px solid var(--moss-300); display:block; margin:8px 0; }
+
+  @media (max-width: 640px){
+    html{ font-size:15px; }
+    .topbar{ position:static; padding:10px 12px; gap:8px; box-shadow:none; }
+    .topbar h1{ font-size:1.08rem; }
+    .topbar .sub{ font-size:.75rem; }
+    .home-btn{ padding:5px 10px; font-size:.8rem; }
+    nav.tabs{ position:sticky; top:0; padding:8px 8px; gap:4px; }
+    nav.tabs button{ padding:6px 9px; font-size:.78rem; }
+    main{ padding:12px 10px 40px; }
+    .card-block{ padding:14px 12px; margin-bottom:14px; }
+    .btn{ padding:7px 12px; font-size:.85rem; }
+    .btn.small{ padding:4px 8px; font-size:.76rem; }
+    .toolbar{ gap:8px; }
+    .toolbar label{ font-size:.85rem; }
+    .rate-select{ font-size:.82rem; padding:4px 6px; }
+    .cards-grid{ grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
+    .flip-card{ height:250px; }
+    .card-hanzi{ font-size:1.3rem; }
+    .back-pinyin{ font-size:.95rem; }
+    .back-meaning{ font-size:.92rem; }
+    .back-example{ font-size:.78rem; }
+    .modal-overlay{ padding:14px 6px; }
+    .modal-box{ padding:16px 14px; max-width:100%; }
+    .char-analysis-grid{ grid-template-columns:1fr; gap:12px; }
+    .char-writer-row{ flex-wrap:wrap; }
+    .writer-target{ width:90px; height:90px; }
+    .grammar-formula{ font-size:.92rem; padding:8px 10px; }
+    .tiles-wrap{ gap:6px; padding:8px; }
+    .tile{ padding:5px 9px; font-size:.9rem; }
+    .bi-line{ grid-template-columns:22px minmax(0,1fr); gap:6px; }
+    .bi-line .hanzi{ font-size:1rem; }
+    #dictationDiff{ font-size:.95rem !important; line-height:1.8 !important; }
+    .audio-row{ gap:6px; }
+    .audio-row audio{ max-width:100%; flex:1 1 100%; }
+    .ex-item{ padding:8px 10px; }
+    .choice-btn{ padding:4px 9px; font-size:.9rem; }
+    .subrec-nav button{ padding:5px 10px; font-size:.8rem; }
+    nav.tabs .tab-sep{ display:none; }
+    .zj-word{ padding:10px; }
+    .zj-head .zj-hz{ font-size:1.15rem; }
+    .compare-table{ font-size:.8rem; }
+  }
+  @media (max-width: 380px){
+    .cards-grid{ grid-template-columns:1fr 1fr; }
+  }
+  .photo-pair{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:6px auto 12px; max-width:560px; }
+  .photo-pair figure{ margin:0; text-align:center; }
+  .photo-pair img{ width:100%; border-radius:10px; display:block; }
+  .photo-pair figcaption{ font-family:'Noto Serif SC',serif; font-size:.9rem; margin-top:4px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="home-btn" href="index.html">← Trang chủ</a>
+  <div class="titles">
+    <h1>第七课 · 我们不一样</h1>
+    <div class="sub">速通汉语 中级2 · Bài 7 — Chúng ta không giống nhau</div>
+  </div>
+</div>
+
+<nav class="tabs">
+  <button class="tab-btn active" data-tab="tab1">一、热身</button>
+  <button class="tab-btn" data-tab="tab2">二、词语</button>
+  <button class="tab-btn" data-tab="tab3">三、语言点</button>
+  <button class="tab-btn" data-tab="tab4">四、主课文</button>
+  <button class="tab-btn" data-tab="tab5">五、副课文</button>
+  <button class="tab-btn" data-tab="tab6">六、拓展练习</button>
+  <span class="tab-sep" aria-hidden="true"></span>
+  <button class="tab-btn tab-extra" data-tab="tab7">⭐ 造句</button>
+  <button class="tab-btn tab-extra" data-tab="tab8">⭐ 背诵</button>
+  <button class="tab-btn tab-extra" data-tab="tab9">⭐ 综合测试</button>
+</nav>
+
+<main>
+
+<p class="tag-note book-guide">📘 Các tab <b>一 → 六</b> đi đúng thứ tự mục trong sách (热身 → 词语 → 语言点 → 主课文 → 副课文 → 拓展练习). Các tab <b>⭐</b> là phần ôn luyện bổ sung ngoài sách. Mục đánh dấu <span class="extra-badge">⭐ Bổ sung</span> là bài tập tự soạn thêm.</p>
+
+<!-- ========== 一、热身 ========== -->
+<section class="panel active" id="panel-tab1">
+  <div class="card-block">
+    <h2>一、热身 — Khởi động</h2>
+    <div id="warmupWrap"></div>
+  </div>
+</section>
+
+<!-- ========== 二、词语 ========== -->
+<section class="panel" id="panel-tab2">
+  <div class="card-block">
+    <h2>二、词语 — Từ mới (17 từ)</h2>
+    <p class="tag-note">Mục 1, 3, 9 là cặp quan hệ từ (关联词语) — cũng chính là điểm ngữ pháp của bài, xem tab 三、语言点.</p>
+    <div class="toolbar">
+      <button class="btn small secondary mode-active" id="btnCardMode">🔠 Lật thẻ</button>
+      <button class="btn small secondary" id="btnQuizMode">🎧 Nghe đoán chữ</button>
+      <label class="chk"><input type="checkbox" id="filterUnmastered"> Chỉ hiện từ chưa thuộc</label>
+      <button class="btn secondary" id="shuffleBtn">🔀 Xáo trộn</button>
+      <span class="tag-note" id="masteredCount"></span>
+    </div>
+    <div class="cards-grid" id="vocabGrid"></div>
+    <div id="quizModeWrap" class="card-block" style="display:none; background:var(--moss-100); box-shadow:none;">
+      <div class="quiz-progress" id="quizProgress"></div>
+      <button class="btn secondary" id="quizPlayBtn">🔊 Nghe từ</button>
+      <p class="tag-note">Nghe rồi chọn đúng chữ Hán tương ứng bên dưới:</p>
+      <div id="quizOptions"></div>
+      <div class="explain-box show" id="quizFeedback" style="min-height:20px;"></div>
+      <button class="btn" id="quizNextBtn" style="display:none; margin-top:8px;">Câu tiếp theo →</button>
+    </div>
+  </div>
+
+  <div class="card-block">
+    <h3>专有名词 / 常用词 — Tên riêng & từ đáng chú ý trong bài</h3>
+    <div style="overflow-x:auto;">
+      <table class="compare-table">
+        <tr><th>Chữ Hán</th><th>Pinyin</th><th>Nghĩa</th></tr>
+        <tr><td>亚洲 <button class="sp-btn" data-say="亚洲">🔊</button></td><td class="pinyin">Yàzhōu</td><td>châu Á</td></tr>
+        <tr><td>东方 / 西方 <button class="sp-btn" data-say="东方，西方">🔊</button></td><td class="pinyin">dōngfāng / xīfāng</td><td>phương Đông / phương Tây</td></tr>
+        <tr><td>美国人 / 法国人 <button class="sp-btn" data-say="美国人，法国人">🔊</button></td><td class="pinyin">Měiguó rén / Fǎguó rén</td><td>người Mỹ / người Pháp</td></tr>
+        <tr><td>糊涂 <button class="sp-btn" data-say="糊涂">🔊</button></td><td class="pinyin">hútu</td><td>mơ hồ, lú lẫn — 越听越糊涂: càng nghe càng rối</td></tr>
+        <tr><td>成语 <button class="sp-btn" data-say="成语">🔊</button></td><td class="pinyin">chéngyǔ</td><td>thành ngữ (thường 4 chữ) — ví dụ 臭味相投, 独一无二, 洗耳恭听</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card-block">
+    <h3>词语活动 1 — 看下面的文字，根据文字的意思，说一说是你学习的哪个词语，然后写在后面的括号里</h3>
+    <div id="wordAct1"></div>
+    <button class="btn" id="checkWordAct1">✅ Kiểm tra</button>
+    <div class="score-box" id="wordAct1Score"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>词语活动 2 — 听句子，将你听懂的意思说出来 (07-1)</h3>
+      <p class="tag-note">听句子，将你听懂的意思说出来。Nghe từng câu rồi chọn nghĩa tiếng Việt đúng.</p>
+      <div class="audio-row">
+        <span class="audio-label">🎧 Băng gốc 07-1:</span>
+        <audio class="orig-audio" data-code="17-1" controls preload="metadata" src="audio/17-1.mp3"></audio>
+        <span class="audio-missing" data-for="17-1">⚠️ Chưa tìm thấy audio/17-1.mp3</span>
+      </div>
+      <div id="wordAct2"></div>
+      <button class="btn" id="checkWordAct2">✅ Kiểm tra</button>
+      <div class="score-box" id="wordAct2Score"></div>
+  </div>
+
+  <div class="card-block">
+    <h3><span class="extra-badge">⭐ Bổ sung</span> Bài tập điền từ (17 câu)</h3>
+    <p class="tag-note">Chọn từ đúng để hoàn thành câu giao tiếp hằng ngày (tự soạn, ngoài sách). Với cặp quan hệ từ (一……就…… / 越……越…… / 既……又……), chọn ở ô đầu, vế sau tự hiện ra.</p>
+    <div id="fillVocabWrap"></div>
+    <button class="btn" id="checkFillVocab">✅ Kiểm tra</button>
+    <div class="score-box" id="fillVocabScore"></div>
+  </div>
+</section>
+
+<!-- ========== 三、语言点 ========== -->
+<section class="panel" id="panel-tab3">
+  <div class="card-block">
+    <h2>三、语言点 — 关联词语 (3)：既/又……又……、一……就……、越……越……</h2>
+    <p>Bài này học tiếp <b>quan hệ từ (关联词语)</b> — các cặp từ nối hai vế câu. Ba cặp trong bài đều là cấu trúc "khung" rất hay gặp trong đề HSK4 (phần sắp xếp câu, điền từ) và trong giao tiếp hằng ngày.</p>
+
+    <h3>1. 既 / 又……又…… — vừa … vừa …</h3>
+    <div class="grammar-formula">主语 + 既 / 又 + A + 又 + B</div>
+    <p>Biểu thị <b>hai tình huống hoặc trạng thái cùng tồn tại</b>. A, B thường là tính từ hoặc động từ (cụm động từ).</p>
+    <div class="ex-line">① 你说的话让我<span class="hl">既</span>高兴，<span class="hl">又</span>有些担心。 <span class="tag-note">(Lời cậu nói khiến tớ vừa vui vừa hơi lo.)</span></div>
+    <div class="ex-line">② 这孩子，几年不见，长得<span class="hl">又</span>高<span class="hl">又</span>大。 <span class="tag-note">(Đứa bé này, mấy năm không gặp, lớn phổng vừa cao vừa to.)</span></div>
+    <div class="ex-line">③ 这个地方的人<span class="hl">既</span>聪明，<span class="hl">又</span>勤劳，学什么都很快。 <span class="tag-note">(Người ở đây vừa thông minh vừa chăm chỉ, học gì cũng nhanh.)</span></div>
+    <div class="ex-line">📖 Trong bài khoá: 我和李梅<span class="hl">既</span>可以分别代表南、北，<span class="hl">又</span>可以一起代表东 / 我<span class="hl">既</span>爱吃法国菜，<span class="hl">又</span>爱吃中国菜 / 我们<span class="hl">既</span>有很多不一样的地方，<span class="hl">又</span>有很多一样的地方 / 我们<span class="hl">既</span>不一样<span class="hl">又</span>一样。</div>
+
+    <h3>2. 一……就…… — hễ … là … / vừa … liền …</h3>
+    <div class="grammar-formula">(主语) + 一 + V₁ / 情况₁，(主语) + 就 + V₂ / 情况₂</div>
+    <p>Biểu thị <b>động tác/tình huống thứ nhất vừa xuất hiện thì động tác/tình huống thứ hai xảy ra ngay sau đó</b>. Cũng dùng để nói một quy luật: “hễ … là …”.</p>
+    <div class="ex-line">④ 那个图书馆<span class="hl">一</span>到周末人<span class="hl">就</span>特别多。 <span class="tag-note">(Thư viện đó hễ cuối tuần là đặc biệt đông người.)</span></div>
+    <div class="ex-line">⑤ 太阳<span class="hl">一</span>出来，我的心情<span class="hl">就</span>好起来了。 <span class="tag-note">(Mặt trời vừa ló ra, tâm trạng tớ liền tốt lên.)</span></div>
+    <div class="ex-line">📖 Trong bài khoá: <span class="hl">一</span>说到这个话题，我<span class="hl">就</span>有一肚子话要说。 / 词语表: <span class="hl">一</span>看书<span class="hl">就</span>想睡觉。</div>
+
+    <h3>3. 越……越…… — càng … càng …</h3>
+    <div class="grammar-formula">A 越 + V/Adj₁，B 越 + V/Adj₂　｜　越来越 + Adj</div>
+    <p>Biểu thị <b>về mức độ, tình huống sau thay đổi theo sự thay đổi của tình huống trước</b>. Có hai dạng: cùng một chủ ngữ (越走越快) hoặc hai chủ ngữ khác nhau (经济越发展，我们越……).</p>
+    <div class="ex-line">⑥ 现在，李小华的生意<span class="hl">越</span>做<span class="hl">越</span>大了。 <span class="tag-note">(Bây giờ việc kinh doanh của Lý Tiểu Hoa càng làm càng lớn.)</span></div>
+    <div class="ex-line">⑦ 经济<span class="hl">越</span>发展，我们<span class="hl">越</span>应该重视环境保护。 <span class="tag-note">(Kinh tế càng phát triển, chúng ta càng nên coi trọng bảo vệ môi trường.)</span></div>
+    <div class="ex-line">📖 Trong bài khoá: 平时<span class="hl">越</span>让你说，你<span class="hl">越</span>不愿意说 / 我怎么<span class="hl">越</span>听<span class="hl">越</span>糊涂 / 艾玛真是<span class="hl">越来越</span>会说话了 / 全世界的交流<span class="hl">越来越</span>频繁。</div>
+
+    <div class="plane-box"><h4>① Cú pháp (syntax)</h4><b>既、又、一、就、越</b> đều là phó từ (hoặc dùng như phó từ) nên phải đứng <b>sau chủ ngữ, trước động từ/tính từ</b>: 我<b>既</b>爱吃……（không nói “<s>既我爱吃</s>”）; 他<b>一</b>回家<b>就</b>睡觉. Khi hai vế có hai chủ ngữ khác nhau, mỗi chủ ngữ đứng trước phó từ của vế mình: 太阳<b>一</b>出来，我的心情<b>就</b>好了 / 经济<b>越</b>发展，我们<b>越</b>…… . Sau 越 / 越来越 <b>không dùng</b> phó từ mức độ 很、非常、太.</div>
+    <div class="plane-box"><h4>② Ngữ nghĩa (semantics)</h4><b>既……又……</b>: hai đặc điểm <b>cùng tồn tại, cùng chiều</b> (đều tốt hoặc đều xấu) hoặc hai mặt của cùng một người/vật (既高兴又担心). <b>一……就……</b>: quan hệ <b>thời gian liền kề</b> hoặc <b>điều kiện — kết quả</b> mang tính quy luật. <b>越……越……</b>: quan hệ <b>tỉ lệ thuận về mức độ</b>; <b>越来越</b> chỉ mức độ tăng dần theo thời gian.</div>
+    <div class="plane-box"><h4>③ Ngữ dụng (pragmatics)</h4><b>既……又……</b> trang trọng hơn, hay dùng trong văn viết, nhận xét, đánh giá; <b>又……又……</b> khẩu ngữ hơn, thường đi với tính từ ngắn một âm tiết (又高又大, 又便宜又好吃). <b>一……就……</b> rất hay dùng khi kể chuyện, phàn nàn thói quen (我一看书就想睡觉). <b>越……越……</b> giúp câu văn sinh động, nhấn mạnh sự thay đổi — rất nên dùng trong bài 写作 HSK4.</div>
+
+    <h3>语法活动 — 请用括号里的关联词改写下面的句子</h3>
+    <p class="tag-note">例：外面的雨下得更大了，我们没办法回家。（越……越……）→ 外面的雨越下越大，我们没办法回家。<br>Bấm các mảnh từ theo đúng thứ tự để viết lại câu (dấu câu không cần xếp).</p>
+    <div id="reorderWrap"></div>
+    <button class="btn" id="checkReorder">✅ Kiểm tra</button>
+    <div class="score-box" id="reorderScore"></div>
+
+    <h3><span class="extra-badge">⭐ Bổ sung</span> Chọn câu / từ đúng</h3>
+    <div id="grammarMCWrap"></div>
+    <button class="btn" id="checkGrammarMC">✅ Kiểm tra</button>
+    <div class="score-box" id="grammarMCScore"></div>
+
+    <h3><span class="extra-badge">⭐ Bổ sung</span> ⚠️ Dự đoán 6 lỗi học sinh Việt hay gặp</h3>
+    <ol class="error-list">
+      <li><b>Đặt 既 / 一 / 越 trước chủ ngữ</b> theo thói quen tiếng Việt (“vừa … vừa …”, “hễ … là …”): "<s>既他聪明又勤劳</s>" → 他<b>既</b>聪明<b>又</b>勤劳; "<s>一他回家就睡觉</s>" → 他<b>一</b>回家<b>就</b>睡觉.</li>
+      <li><b>Thêm 很 / 非常 sau 越</b>: "<s>汉语越来越很难</s>", "<s>越学越非常有意思</s>" → 汉语越来越难 / 越学越有意思. 越 đã mang nghĩa mức độ nên không dùng thêm phó từ mức độ.</li>
+      <li><b>Quên 就 ở vế sau</b> của 一……就……: "<s>我一到家给你打电话</s>" → 我一到家<b>就</b>给你打电话. Tiếng Việt “về đến nhà là gọi” không có từ tương ứng rõ ràng nên hay bị bỏ.</li>
+      <li><b>Dùng 又……又…… với hai đặc điểm trái chiều về đánh giá</b>: "<s>这件衣服又漂亮又贵</s>" nghe không tự nhiên (một tốt, một xấu) → 这件衣服漂亮<b>是</b>漂亮，<b>就是</b>太贵了 / 这件衣服<b>虽然</b>漂亮，<b>但是</b>很贵. (Trường hợp diễn tả cảm xúc lẫn lộn như 既高兴又担心 thì được.)</li>
+      <li><b>Nhầm 越来越 với 越……越……</b>: "<s>天气越来越冷越</s>", "<s>他越来越说越快</s>" → 天气越来越冷 / 他越说越快. 越来越 + Adj chỉ sự thay đổi theo thời gian; 越 + V + 越 + Adj chỉ thay đổi theo hành động.</li>
+      <li><b>Dùng 又 nối hai danh từ</b>: "<s>我又爱法国菜又中国菜</s>" → 我<b>既</b>爱吃法国菜，<b>又</b>爱吃中国菜 (sau 既/又 phải là động từ/tính từ; nối danh từ dùng 和).</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== 四、主课文 ========== -->
+<section class="panel" id="panel-tab4">
+  <div class="card-block">
+    <h2>四、主课文 — 我们不一样 (07-2)</h2>
+    <p class="tag-note">Chữ Hán — Pinyin — Nghĩa tiếng Việt, đối chiếu từng lượt thoại. Bấm 🔊 để nghe lại (giọng tổng hợp). Từ mới tô màu vàng.</p>
+    <div class="audio-row">
+      <span class="audio-label">🎧 Băng gốc 07-2 (toàn bài):</span>
+      <audio class="orig-audio" data-code="17-2" controls preload="metadata" src="audio/17-2.mp3"></audio>
+      <span class="audio-missing" data-for="17-2">⚠️ Chưa tìm thấy audio/17-2.mp3</span>
+    </div>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="toggleHideHanzi"> Ẩn chữ Hán</label>
+      <label class="chk"><input type="checkbox" id="toggleHidePinyin"> Ẩn pinyin</label>
+      <label class="chk"><input type="checkbox" id="toggleHideVi"> Ẩn nghĩa tiếng Việt</label>
+    </div>
+    <div id="mainTextWrap"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 1 — 分角色朗读课文，然后回答下面的问题</h3>
+      <p class="tag-note">分角色朗读课文，然后回答下面的问题。Chọn câu trả lời đúng theo bài khoá.</p>
+      <div id="textQA"></div>
+      <button class="btn" id="checkTextQA">✅ Kiểm tra</button>
+      <div class="score-box" id="textQAScore"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 2 — 根据你读的课文，试着不看课文，选词填空</h3>
+      <div id="choiceFillWrap"></div>
+      <button class="btn" id="checkChoiceFill">✅ Kiểm tra</button>
+      <div class="score-box" id="choiceFillScore"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 3 — 请跟你的同桌讨论一下：你们俩什么地方是一样的？什么地方不一样？</h3>
+      <p class="tag-note">表达中请试着用上“既/又……又……”“一……就……”和“越……越……”。</p>
+      <textarea class="answer-box" id="courseAct3Box" placeholder="Trả lời bằng tiếng Trung..." style="min-height:110px"></textarea>
+      <button class="btn small secondary" id="courseAct3HintBtn">👁 Xem gợi ý đáp án</button>
+      <div class="hint-box" id="courseAct3Hint">Gợi ý mẫu：我和我的同桌既有一样的地方，又有不一样的地方。我们都是越南人，都喜欢吃辣的，也都爱看中国电影。不一样的是，我是南方人，她是北方人；我很安静，一看书就想睡觉，她却又活泼又爱说话，一说到电影就打开了话匣子。我们认识的时间越长，就越觉得对方是独一无二的好朋友。总而言之，我们俩是“臭味相投”！</div>
+  </div>
+</section>
+
+<!-- ========== 五、副课文 ========== -->
+<section class="panel" id="panel-tab5">
+  <div class="card-block">
+    <h2>五、副课文 — 我们不一样 (07-3)</h2>
+    <h3>补充词语 — Từ bổ sung của 副课文</h3>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="filterUnmasteredFu"> Chỉ hiện từ chưa thuộc</label>
+      <button class="btn secondary" id="shuffleFuBtn">🔀 Xáo trộn</button>
+    </div>
+    <div class="cards-grid" id="fuVocabGrid"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>副课文 song ngữ</h3>
+    <div class="audio-row">
+      <span class="audio-label">🎧 Băng gốc 07-3 (toàn bài):</span>
+      <audio class="orig-audio" data-code="17-3" controls preload="metadata" src="audio/17-3.mp3"></audio>
+      <span class="audio-missing" data-for="17-3">⚠️ Chưa tìm thấy audio/17-3.mp3</span>
+    </div>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="toggleHideHanziFu"> Ẩn chữ Hán</label>
+      <label class="chk"><input type="checkbox" id="toggleHidePinyinFu"> Ẩn pinyin</label>
+      <label class="chk"><input type="checkbox" id="toggleHideViFu"> Ẩn nghĩa tiếng Việt</label>
+    </div>
+    <div id="fuTextWrap"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 1 — 读两遍课文，然后两人一组，复述课文的意思，说给对方听</h3>
+    <p class="tag-note">Đọc kỹ bài ở trên hai lần rồi kể lại nội dung bằng lời của mình (luyện nói với bạn học, không chấm điểm).</p>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 2 — 判断下面句子的对错，做这个练习的时候，最好不看课文</h3>
+    <div id="tfWrap"></div>
+    <button class="btn" id="checkTF">✅ Kiểm tra</button>
+    <div class="score-box" id="tfScore"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 3 — 听课文，在下面句子中的空格上填上你听到的词语 (07-3)</h3>
+    <p class="tag-note">Nghe rồi gõ chữ Hán (sách cho phép viết pinyin, nhưng ở đây chỉ chấm chữ Hán) vào chỗ trống; có thể nghe lại câu bằng nút 🔊.</p>
+    <div id="dictFillWrap"></div>
+    <button class="btn" id="checkDictFill">✅ Kiểm tra</button>
+    <div class="score-box" id="dictFillScore"></div>
+  </div>
+</section>
+
+<!-- ========== 六、拓展练习 ========== -->
+<section class="panel" id="panel-tab6">
+  <div class="card-block">
+    <h2>六、拓展练习</h2>
+    <h3>1. 听两遍课文，完成听力练习 (07-4)</h3>
+    <div class="audio-row">
+      <span class="audio-label">🎧 Băng gốc 07-4:</span>
+      <audio class="orig-audio" data-code="17-4" controls preload="metadata" src="audio/17-4.mp3"></audio>
+      <span class="audio-missing" data-for="17-4">⚠️ Chưa tìm thấy audio/17-4.mp3</span>
+    </div>
+    <p class="tag-note">Nghe băng gốc rồi chọn đáp án. Đáp án lấy theo nội dung bài đọc về 馒头 và 面包 ở mục 2 bên dưới. Nút 🔊 cạnh mỗi câu đọc lại đoạn liên quan bằng giọng tổng hợp.</p>
+    <div id="listenQWrap"></div>
+    <button class="btn" id="checkListenQ">✅ Kiểm tra</button>
+    <div class="score-box" id="listenQScore"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>2. 阅读短文，回答问题 — 馒头和面包 (song ngữ toàn văn)</h3>
+    <button class="btn secondary" id="readAllReading">🔊 Đọc lại bằng giọng tổng hợp</button>
+    <div class="toolbar" style="margin-top:10px;">
+      <label class="chk"><input type="checkbox" id="toggleHideHanziReading"> Ẩn chữ Hán</label>
+      <label class="chk"><input type="checkbox" id="toggleHidePinyinReading"> Ẩn pinyin</label>
+      <label class="chk"><input type="checkbox" id="toggleHideViReading"> Ẩn nghĩa tiếng Việt</label>
+    </div>
+    <div id="readingWrap" style="margin-top:10px;"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>补充词语 — Từ bổ sung của bài đọc</h3>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="filterUnmasteredRead"> Chỉ hiện từ chưa thuộc</label>
+      <button class="btn secondary" id="shuffleReadBtn">🔀 Xáo trộn</button>
+    </div>
+    <div class="cards-grid" id="readVocabGrid"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>活动 — 读课文后回答问题。两人一组，回答的一方要用括号里的词说完整的句子</h3>
+    <div id="speakActWrap"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>3. 写作训练（课后练习）— 我们不一样</h3>
+    <p>来中国以后，你发现哪些方面跟你的国家不一样？你跟身边的同学有什么地方不一样？跟你身边的朋友聊一聊这个话题，写一篇 150~200 字的作文，题目可以自己定。请使用“既/又……又……”“一……就……”“越……越……”。</p>
+    <textarea class="answer-box" id="writingBox" placeholder="Viết bài 150~200 chữ..." style="min-height:160px"></textarea>
+    <div class="tag-note" id="writingCount">Số chữ Hán: 0</div>
+    <button class="btn small secondary" id="writingHintBtn">👁 Xem bài mẫu</button>
+    <div class="hint-box" id="writingHint">《我和我的中国同屋》<br>来中国以后，我发现很多方面跟越南不一样。中国的城市既大又干净，地铁特别方便；可是北方的冬天又冷又干，我一出门就想回宿舍。<br>我的同屋小王是北方人，她跟我很不一样。她每天早上六点就起床跑步，我却一躺下就不想起来；她爱吃馒头和面条，我爱吃米饭。刚开始的时候，我们说话不多，可是越聊越发现我们有很多一样的地方：我们都喜欢看电影，都爱吃辣的，也都想去很多地方旅游。<br>现在我们是好朋友了，我觉得每个人都是独一无二的，不一样的地方让生活更有意思。总而言之，我们既不一样又一样。<br><span class="tag-note">(≈190 chữ · dùng 既……又……、又……又……、一……就……、越……越……)</span></div>
+  </div>
+
+  <div class="card-block">
+    <h3>七、聚宝盆 — 写下这一课新学会的词语和句子</h3>
+    <p class="tag-note">Ghi lại từ và câu hay của bài này (lưu tạm trong trình duyệt của bạn).</p>
+    <textarea class="answer-box" id="jubaopenBox" placeholder="例：打开话匣子、洗耳恭听、独一无二、臭味相投、总而言之、我一说到这个话题就有一肚子话要说、越听越糊涂" style="min-height:110px"></textarea>
+  </div>
+</section>
+
+<!-- ========== ⭐ 造句 ========== -->
+<section class="panel" id="panel-tab7">
+  <div class="card-block">
+    <h2>⭐ 造句 — Đặt câu với từ mới</h2>
+    <p class="tag-note">Mỗi từ mới có 3 câu tiếng Việt: câu <span class="src-badge book">📖 Sách</span> lấy từ nội dung bài học, 2 câu <span class="src-badge">💬 Giao tiếp</span> ở trình độ HSK4. Tự dịch sang tiếng Trung (gõ vào ô hoặc nói ra), rồi bấm 👁 để so đáp án.</p>
+    <div class="toolbar">
+      <label>Từ:
+        <select class="rate-select" id="zjWordFilter"></select>
+      </label>
+      <label class="chk"><input type="checkbox" id="zjHideBook"> Ẩn câu trong sách</label>
+      <button class="btn small secondary" id="zjShowAll">👁 Hiện tất cả đáp án</button>
+      <button class="btn small secondary" id="zjHideAll">🙈 Ẩn tất cả</button>
+      <button class="btn small secondary" id="zjShuffle">🔀 Trộn câu</button>
+      <button class="btn small secondary" id="zjGroupBtn" style="display:none;">↩ Nhóm theo từ</button>
+    </div>
+    <div id="zaojuWrap"></div>
+  </div>
+</section>
+
+<!-- ========== ⭐ 背诵 ========== -->
+<section class="panel" id="panel-tab8">
+  <div class="card-block">
+    <h2>⭐ 背诵 — Học thuộc lòng</h2>
+    <div class="subrec-nav">
+      <button class="active" data-rec="main">主课文</button>
+      <button data-rec="fu">副课文</button>
+      <button data-rec="reading">拓展阅读（馒头和面包）</button>
+    </div>
+    <div class="toolbar">
+      <label>Tốc độ đọc:
+        <select class="rate-select" id="rateSelect">
+          <option value="0.6">Chậm (0.6x)</option>
+          <option value="0.8" selected>Vừa (0.8x)</option>
+          <option value="1">Bình thường (1.0x)</option>
+          <option value="1.2">Nhanh (1.2x)</option>
+        </select>
+      </label>
+      <button class="btn" id="readAllBtn">🔊 Đọc cả bài (giọng tổng hợp)</button>
+    </div>
+    <div class="audio-row" id="recAudioRow">
+      <span class="audio-label" id="recAudioLabel">🎧 Băng gốc 07-2 (toàn bài):</span>
+      <audio class="orig-audio" id="recAudio" data-code="17-2" controls preload="metadata" src="audio/17-2.mp3"></audio>
+      <span class="audio-missing" id="recAudioMissing" data-for="17-2">⚠️ Chưa tìm thấy file audio</span>
+    </div>
+  </div>
+
+  <div class="card-block">
+    <h3>🙈 Học thuộc lòng — ẩn dần theo %</h3>
+    <div class="toolbar">
+      <span>Mức ẩn:</span>
+      <button class="btn small secondary hide-pct active-pct" data-pct="0">0%</button>
+      <button class="btn small secondary hide-pct" data-pct="30">30%</button>
+      <button class="btn small secondary hide-pct" data-pct="60">60%</button>
+      <button class="btn small secondary hide-pct" data-pct="100">100%</button>
+    </div>
+    <p class="tag-note">Bấm vào từ được che (nền xanh) để tự kiểm tra từng chữ.</p>
+    <div id="memorizeWrap"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>✍️ Gõ lại toàn bài từ trí nhớ</h3>
+    <textarea class="answer-box" id="dictationInput" placeholder="Gõ lại phần bạn nhớ được..." style="min-height:120px"></textarea>
+    <button class="btn" id="checkDictation">✅ So sánh với bản gốc</button>
+    <div class="score-box" id="dictationScore"></div>
+    <div id="dictationDiff" style="margin-top:10px; font-family:'Noto Serif SC',serif; font-size:1.1rem; line-height:2;"></div>
+  </div>
+</section>
+
+<!-- ========== ⭐ 综合测试 ========== -->
+<section class="panel" id="panel-tab9">
+  <div class="card-block">
+    <h2>⭐ 综合测试 — Test tổng hợp cuối bài</h2>
+    <p class="tag-note">Câu hỏi trắc nghiệm/đúng-sai trộn ngẫu nhiên: nghĩa từ vựng, từ trọng tâm theo ngữ cảnh, quan hệ từ 既……又…… / 一……就…… / 越……越……, hiểu bài khoá chính, 副课文 và bài đọc về 馒头 và 面包. Bấm "Làm lại" để đổi thứ tự câu hỏi và luyện lại nhiều lần.</p>
+    <button class="btn" id="startFinalTest">🎯 Bắt đầu / Làm lại</button>
+    <div id="finalTestWrap" style="margin-top:14px;"></div>
+    <button class="btn" id="checkFinalTest" style="display:none;">✅ Nộp bài</button>
+    <div class="score-box" id="finalTestScore"></div>
+  </div>
+</section>
+
+</main>
+
+
+<footer>速通汉语 中级2 · 第七课 · Tài liệu học tập nội bộ</footer>
+
+<div class="modal-overlay" id="charModal">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModalBtn">✕</button>
+    <h3 id="modalTitle">🈶 Phân tích chữ</h3>
+    <div class="char-analysis-grid" id="modalGrid"></div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   DATA
+========================================================= */
+
+const charDict = {
+  "一": {r:"一", f:"指事 — một nét ngang chỉ số một", s:"独体, 1 nét", m:"Một nét ngang — \"một\", cũng có nghĩa \"thống nhất, cùng\".", c:["一致","一样","一起","统一"]},
+  "肚": {r:"月(肉)", f:"形声 — 月(肉) biểu ý, 土 biểu âm", s:"左右, 7 nét", m:"Phần thịt (月) chứa đồ ăn từ đất (土) — \"bụng\".", c:["心知肚明","肚子","拉肚子","肚子饿"]},
+  "子": {r:"子", f:"象形 — hình đứa trẻ sơ sinh quấn tã, hai tay giơ lên", s:"Độc thể, 3 nét", m:"Hình một em bé (子) đầu to, hai tay dang ra hai bên.", c:["孩子","儿子","桌子","子女"]},
+  "打": {r:"扌(手)", f:"形声 — 扌 biểu ý (tay), 丁 biểu âm", s:"左右, 5 nét", m:"Dùng tay (扌) gõ, đánh — \"đánh, làm (打招呼)\".", c:["打招呼","打电话","打篮球","打算"]},
+  "开": {r:"一", f:"会意 (giản thể từ 開: hai tay mở then cửa)", s:"独体, 4 nét", m:"Hai tay đẩy then cài ra — \"mở\"; mở rộng: hoa nở (开花), nước sôi (水开了).", c:["开花","水开了","开门","开心"]},
+  "话": {r:"讠(言)", f:"形声 — 讠 biểu ý, 舌 biểu âm kiêm ý (lưỡi, nói)", s:"左右, 8 nét", m:"Lời nói (讠) phát ra từ lưỡi (舌) — \"lời nói, chuyện\".", c:["话题","说话","电话","笑话"]},
+  "方": {r:"方", f:"象形 (từ nguyên còn tranh luận, có thuyết là hình chiếc cày)", s:"独体, 4 nét", m:"Hình dáng vuông vắn, ngay ngắn — \"phương hướng, cách thức\".", c:["方式","地方","方法","方面"]},
+  "人": {r:"人", f:"象形 — hình người đứng nghiêng", s:"独体, 2 nét", m:"Nét vẽ đơn giản hình người đang bước đi — \"con người\".", c:["人类","大人","人们","别人"]},
+  "分": {r:"八", f:"会意 — 八(tách ra hai bên) + 刀(dao)", s:"上下, 4 nét", m:"Dùng dao (刀) chia tách (八) ra từng phần — \"chia, phần; rõ ràng (分明)\".", c:["分明","分开","分别","部分"]},
+  "别": {r:"刂(刀)", f:"会意 — 另(chia riêng ra) + 刂(dao, cắt)", s:"左右, 7 nét", m:"Dùng dao (刂) cắt tách riêng (另) — \"khác, chia lìa; đừng\".", c:["分别","别的","特别","告别"]},
+  "代": {r:"亻(人)", f:"形声 — 亻 biểu ý, 弋 biểu âm", s:"左右, 5 nét", m:"Người (亻) này thay người kia — \"thay thế, đời, thời đại\".", c:["时代","代表","现代","古代"]},
+  "表": {r:"衣", f:"会意 — 衣(áo) + 毛(lông) gốc chỉ áo lông mặt ngoài", s:"上下, 8 nét", m:"Lớp áo lông (毛) mặc ngoài (衣) — \"bên ngoài, biểu thị, đồng hồ\".", c:["表示","表演","代表","手表"]},
+  "无": {r:"一", f:"象形 giản thể — hình người múa với hai tay cầm dải lụa", s:"独体, 4 nét", m:"Hình dáng biến mất dần trong điệu múa — \"không có\".", c:["无限","无法","无论","无聊"]},
+  "二": {r:"二", f:"指事 — hai vạch ngang biểu thị số hai", s:"独体, 2 nét", m:"Hai nét gạch ngang — số \"hai\".", c:["二回熟","第二","二十","独一无二"]},
+  "臭": {r:"自", f:"会意 — 自(cái mũi) + 犬(con chó)", s:"上下, 10 nét", m:"Mũi (自) chó (犬) đánh hơi mùi — sau chỉ mùi khó chịu: \"thối\".", c:["臭豆腐","很臭","臭味","臭气"]},
+  "味": {r:"口", f:"形声 — 口 biểu ý (miệng, nếm), 未 biểu âm", s:"左右, 8 nét", m:"Dùng miệng (口) để cảm nhận hương vị — \"mùi vị\".", c:["口味","味道","口味重","美味"]},
+  "相": {r:"目", f:"会意 — 木 (cây) + 目 (mắt)", s:"左右, 9 nét", m:"Dùng mắt (目) quan sát cái cây (木) — \"xem xét\"; đọc xiàng: \"tướng, ảnh\".", c:["相机","相册","照相馆","互相"]},
+  "投": {r:"扌(手)", f:"形声／会意 — 扌 biểu ý (tay), 殳 biểu âm kiêm ý (ném)", s:"左右, 7 nét", m:"Dùng tay (扌) ném vật ra xa (殳) — \"ném, đầu tư, hợp (ý)\".", c:["投其所好","投资","投入","投票"]},
+  "文": {r:"文", f:"象形 — hình hoa văn/nét vẽ trang trí trên người", s:"独体, 4 nét", m:"Hình hoa văn giao nhau — \"chữ viết, văn chương\".", c:["论文","文化","中文","文章"]},
+  "化": {r:"亻(人)", f:"会意 — hình hai người, một đứng một lộn ngược (biến đổi trạng thái)", s:"左右, 4 nét", m:"Người (亻) đổi từ tư thế này sang tư thế khác — \"biến hoá, chuyển hoá\".", c:["变化","文化","化学","消化"]},
+  "频": {r:"页", f:"形声 — 步 biểu ý (bước liên tục), 页 biểu âm/gốc nghĩa", s:"左右, 9 nét", m:"Những bước chân lặp đi lặp lại liên tục — \"tần số, liên tục\".", c:["视频","频道","频繁","频率"]},
+  "总": {r:"纟(糸)", f:"会意 giản thể — 纟(các sợi) gộp lại thành một mối", s:"上下, 9 nét", m:"Gộp các sợi (纟) lại thành một mối chung — \"tổng, chung, luôn luôn\".", c:["总之","总是","总共","总结"]},
+  "而": {r:"而", f:"象形 — hình bộ râu cằm, mượn làm liên từ", s:"独体, 6 nét", m:"Hình bộ râu cằm được mượn làm từ nối \"mà, nhưng\".", c:["反而","而且","然而","因而"]},
+  "之": {r:"丿", f:"指事／象形 — mô phỏng bàn chân bước đi, nghĩa gốc \"đi tới\", sau mượn làm hư từ", s:"Độc thể, 3 nét", m:"Một nét như dấu chân đang bước tới, mượn làm trợ từ sở hữu \"của\".", c:["执子之手","总之","反之","之类"]},
+  "怪": {r:"忄(心)", f:"形声 — 忄 biểu ý (tâm trạng), 圣 biểu âm", s:"左右, 8 nét", m:"Trong lòng (忄) cảm thấy khác thường — \"kỳ lạ, trách\".", c:["怪不得","奇怪","难怪","责怪"]},
+  "同": {r:"口", f:"会意 — 冂(mái che chung) + 口, mọi người cùng nói dưới một mái", s:"半包围, 6 nét", m:"Mọi miệng (口) cùng nói dưới một mái che chung (冂) — ý kiến \"giống nhau, đồng lòng\".", c:["共同","同学","不同","同意"]},
+  "感": {r:"心", f:"形声 — 心 biểu ý (tâm), 咸 biểu âm", s:"上下, 13 nét", m:"Trong lòng (心) rung động — \"cảm nhận, cảm giác\".", c:["感觉","感受","感兴趣","感情"]},
+  "食": {r:"食", f:"象形 — hình cái bát đựng thức ăn có nắp đậy", s:"独体, 9 nét", m:"Hình cái bát cơm có nắp — \"thức ăn, ăn\".", c:["主食","食物","饮食","食品"]},
+  "充": {r:"儿", f:"会意 — phần trên (nuôi dưỡng) + 儿(người)", s:"上下, 6 nét", m:"Đứa trẻ (儿) được nuôi dưỡng lớn lên đầy đủ — \"đầy, bổ sung\".", c:["充电","充满","充分","补充"]},
+  "差": {r:"工", f:"会意 — tay cầm (𠂇) bó lúa (羊-biến thể) xếp không đều; cách phân tích còn tranh luận", s:"上下, 9 nét", m:"Xếp không đều nhau nên có chênh lệch — \"kém, thiếu (chà); sai biệt (chā)\".", c:["差不多","差别","出差","很差"]},
+  "头": {r:"大", f:"象形／会意 (giản thể, nét giản lược phần đầu cơ thể)", s:"独体, 5 nét", m:"Nét giản lược tượng trưng phần trên cùng cơ thể — \"đầu\".", c:["街头","头发","点头","回头"]},
+  "香": {r:"香", f:"会意 — 禾(lúa) + 日(gốc 甘: ngọt)", s:"上下, 9 nét", m:"Lúa (禾) chín có vị ngọt (日←甘) toả mùi thơm — \"thơm\".", c:["香烟","香味","香蕉","香水"]},
+  "发": {r:"又", f:"形声 — giản thể của 發 (弓 biểu ý: bắn cung, 癹 biểu âm); đồng thời gộp chữ 髮 (tóc)", s:"独体, 5 nét", m:"Gốc là bắn mũi tên (弓) đi ra — \"phát ra, phát hiện, phát triển\".", c:["发现","发展","出发","头发"]},
+  "美": {r:"王(羊)", f:"会意 — 羊(cừu lớn, béo tốt) + 大, quan niệm cổ: cừu to béo là đẹp/ngon", s:"上下, 9 nét", m:"Con cừu (羊) to lớn (大), béo tốt — theo quan niệm xưa là \"đẹp, ngon\".", c:["美食","美丽","美好","完美"]},
+  "拉": {r:"扌(手)", f:"形声 — 扌 biểu ý (tay), 立 biểu âm", s:"Trái-phải, 8 nét", m:"Dùng tay (扌) đứng thật vững (立) mà \"kéo, giật\" một vật gì đó.", c:["马拉松","拉手","拉开","拖拉"]},
+  "反": {r:"又", f:"会意 — 厂(vách dốc) + 又(bàn tay)", s:"独体, 4 nét", m:"Bàn tay (又) leo ngược lên vách đá dốc (厂) — \"trái lại, ngược lại\".", c:["反而","反对","相反","反应"]},
+  "热": {r:"灬(火)", f:"形声 — 灬 biểu ý (lửa), 埶 biểu âm", s:"Trên-dưới, 10 nét", m:"Ngọn lửa (灬) bốc lên bên dưới khiến mọi thứ trở nên \"nóng\".", c:["热身","热闹","加热","天气很热"]},
+  "量": {r:"日", f:"会意 — 日(mặt trời) + hình dụng cụ đo có vạch chia", s:"上下, 12 nét", m:"Dụng cụ đo lường có vạch chia — \"số lượng, đo lường\".", c:["质量","数量","力量","重量"]},
+  "就": {r:"尢(亠)", f:"会意 — 京(gò cao, kinh đô) + 尤(vượt trội): đến chỗ cao để ở", s:"左右, 12 nét", m:"Tìm đến chỗ cao (京) tốt nhất (尤) mà ở — \"đến gần, liền, ngay\".", c:["就是","成就","早就","一……就……"]},
+  "越": {r:"走", f:"形声 — 走 biểu ý (chạy, đi), 戉 biểu âm", s:"半包围, 12 nét", m:"Chạy (走) vượt qua chướng ngại — \"vượt; càng\" (越……越……).", c:["越来越","超越","越南","越过"]},
+  "匣": {r:"匚", f:"形声 — 匚 biểu ý (đồ đựng hình hộp), 甲 biểu âm", s:"半包围, 7 nét", m:"Cái hộp (匚) có nắp cứng như mai giáp (甲) — \"hộp nhỏ\".", c:["话匣子","木匣","匣子","铁匣"]},
+  "洗": {r:"氵(水)", f:"形声 — 氵 biểu ý (nước), 先 biểu âm", s:"左右, 9 nét", m:"Dùng nước (氵) làm sạch trước tiên (先) — \"rửa, giặt\".", c:["洗手","洗澡","洗衣机","洗耳恭听"]},
+  "耳": {r:"耳", f:"象形 — hình cái tai người", s:"独体, 6 nét", m:"Nhìn nghiêng chữ giống vành tai có lỗ tai ở giữa — \"tai\".", c:["耳朵","耳机","木耳","洗耳恭听"]},
+  "恭": {r:"㣺(心)", f:"形声 — 㣺(心) biểu ý, 共 biểu âm", s:"上下, 10 nét", m:"Tấm lòng (㣺) cùng (共) hướng về người khác — \"cung kính\".", c:["恭喜","恭敬","洗耳恭听","恭候"]},
+  "听": {r:"口", f:"形声 — 口 biểu ý, 斤 biểu âm (giản thể của 聽)", s:"左右, 7 nét", m:"Dùng miệng (口) hỏi rồi lắng tai nghe — \"nghe\".", c:["听说","好听","听力","洗耳恭听"]},
+  "南": {r:"十", f:"象形 — gốc là hình một loại nhạc cụ, mượn chỉ phương Nam (từ nguyên còn tranh luận)", s:"上下, 9 nét", m:"Nhớ: 十 + 冂 + 丷 + 干 — \"phía Nam\".", c:["南方","南边","越南","东南西北"]},
+  "北": {r:"匕", f:"会意 — hai người quay lưng vào nhau", s:"左右, 5 nét", m:"Hai người đứng quay lưng lại nhau (gốc của 背) — mượn chỉ \"phía Bắc\".", c:["北方","北京","东北","北边"]},
+  "既": {r:"旡", f:"会意 — 皀(bát thức ăn) + 旡(người quay đầu đi): đã ăn xong", s:"左右, 9 nét", m:"Ăn xong (皀) quay mặt đi (旡) — \"đã\"; nay dùng trong 既……又…… (vừa … vừa …).", c:["既然","既……又……","既往","既定"]},
+  "又": {r:"又", f:"象形 — hình bàn tay phải", s:"独体, 2 nét", m:"Bàn tay phải làm đi làm lại — \"lại, nữa; vừa\".", c:["又……又……","又是","又一次","又快又好"]},
+  "比": {r:"比", f:"会意 — hai người đứng cạnh nhau cùng hướng", s:"左右, 4 nét", m:"Hai người (匕匕) đứng sát nhau để so — \"so sánh\"; còn dùng phiên âm (比萨).", c:["比较","比赛","比如","比萨"]},
+  "萨": {r:"艹", f:"形声 — 艹 biểu ý, phần dưới (阝+产) biểu âm; chủ yếu dùng phiên âm", s:"上下, 11 nét", m:"Chữ gần như chỉ dùng để phiên âm: 比萨 (pizza), 菩萨 (Bồ Tát).", c:["比萨","菩萨","萨克斯","萨拉"]},
+  "独": {r:"犭(犬)", f:"形声 — 犭 biểu ý, 虫(giản lược từ 蜀) biểu âm", s:"左右, 9 nét", m:"Chó (犭) hay đánh nhau nên thường đi một mình — \"một mình, duy nhất\".", c:["独立","孤独","单独","独一无二"]},
+  "繁": {r:"糸", f:"形声 — 糸 biểu ý (tơ sợi), 敏 biểu âm", s:"上下, 17 nét", m:"Rất nhiều sợi tơ (糸) rối rắm — \"nhiều, phồn tạp\".", c:["频繁","繁忙","繁华","繁体字"]},
+  "言": {r:"言", f:"指事 — hình cái lưỡi thè ra khỏi miệng, vạch ngang chỉ lời nói", s:"独体, 7 nét", m:"Lời từ miệng (口) phát ra nhiều tầng (các nét ngang) — \"lời, nói\".", c:["语言","发言","留言","总而言之"]},
+  "奇": {r:"大", f:"形声／会意 — 大 + 可 (biểu âm)", s:"上下, 8 nét", m:"Lớn (大) đến mức khó tin là có thể (可) — \"lạ, kỳ\".", c:["奇怪","好奇","神奇","奇迹"]},
+  "饮": {r:"饣(食)", f:"会意／形声 — 饣(thức ăn) + 欠(người há miệng)", s:"左右, 7 nét", m:"Người há miệng (欠) uống, ăn (饣) — \"uống\".", c:["饮食","饮料","冷饮","饮水"]},
+  "补": {r:"衤(衣)", f:"形声 — 衤 biểu ý (áo), 卜 biểu âm", s:"左右, 7 nét", m:"Vá lại chỗ rách trên áo (衤) — \"vá, bổ sung\".", c:["补充","补课","弥补","补习"]},
+  "异": {r:"廾 (có từ điển xếp vào 巳)", f:"会意 — gốc hình người giơ hai tay đội vật lạ trên đầu", s:"上下, 6 nét", m:"Hình người (巳) giơ hai tay (廾) với dáng lạ — \"khác, lạ\".", c:["差异","异常","优异","大同小异"]},
+  "馒": {r:"饣(食)", f:"形声 — 饣 biểu ý (thức ăn), 曼 biểu âm", s:"左右, 14 nét", m:"Món ăn (饣) bột mềm mịn (曼) — \"bánh bao không nhân\".", c:["馒头","白馒头","蒸馒头","包子馒头"]},
+  "营": {r:"艹", f:"形声 — giản thể của 營 (宫 biểu ý: nhà ở, 熒 lược biểu âm)", s:"上下, 11 nét", m:"Trại có mái (冖) dựng lên như doanh trại — \"doanh trại, kinh doanh, dinh dưỡng\".", c:["营养","经营","营业","夏令营"]},
+  "养": {r:"羊(⺶)", f:"形声 — giản thể của 養 (食 biểu ý, 羊 biểu âm)", s:"上下, 9 nét", m:"Cho cừu (羊) ăn (食) để nuôi lớn — \"nuôi, dưỡng\".", c:["营养","养成","保养","养狗"]},
+  "价": {r:"亻(人)", f:"形声 — 亻 biểu ý, 介 biểu âm (giản thể của 價)", s:"左右, 6 nét", m:"Người (亻) làm trung gian (介) định giá hàng — \"giá cả\".", c:["价格","价值","物价","讲价"]},
+  "值": {r:"亻(人)", f:"形声 — 亻 biểu ý, 直 biểu âm", s:"左右, 10 nét", m:"Người (亻) ngay thẳng (直) thì đáng giá — \"giá trị, đáng\".", c:["价值","值得","值班","数值"]},
+  "酵": {r:"酉", f:"形声 — 酉 biểu ý (bình rượu, lên men), 孝 biểu âm", s:"左右, 14 nét", m:"Trong bình (酉) để lâu cho lên men — \"men, lên men\".", c:["发酵","酵母","酵素","酵母粉"]},
+  "芝": {r:"艹", f:"形声 — 艹 biểu ý, 之 biểu âm", s:"上下, 6 nét", m:"Loài cỏ (艹) quý — \"linh chi\"; nay dùng phiên âm: 芝士 (cheese), 芝麻 (vừng).", c:["芝士","芝麻","灵芝","芝加哥"]},
+  "士": {r:"士", f:"象形 — hình chiếc rìu/binh khí, chỉ người trai tráng (cách giải thích còn tranh luận)", s:"独体, 3 nét", m:"Nét ngang trên dài hơn nét dưới (khác 土) — \"kẻ sĩ, người\"; dùng phiên âm trong 芝士.", c:["护士","博士","女士","芝士"]},
+  "德": {r:"彳", f:"形声 — 彳 biểu ý (đi, hành vi), 悳 biểu âm kiêm ý (lòng ngay thẳng)", s:"左右, 15 nét", m:"Đi (彳) với tấm lòng (心) ngay thẳng (十+罒) — \"đạo đức\"; còn dùng phiên âm (德国, 美拉德).", c:["道德","德国","品德","美拉德反应"]},
+  "应": {r:"广", f:"形声 — giản thể của 應 (心 biểu ý, 雁 lược biểu âm)", s:"半包围, 7 nét", m:"Dưới mái nhà (广) trong lòng đáp lại — \"nên, đáp ứng, phản ứng\".", c:["应该","反应","适应","答应"]},
+  "脂": {r:"月(肉)", f:"形声 — 月(肉) biểu ý, 旨 biểu âm (旨 gốc nghĩa ngon)", s:"左右, 10 nét", m:"Phần thịt (月) béo ngậy, ngon (旨) — \"mỡ, chất béo\".", c:["脂肪","油脂","胭脂","脱脂"]},
+  "肪": {r:"月(肉)", f:"形声 — 月(肉) biểu ý, 方 biểu âm", s:"左右, 8 nét", m:"Lớp thịt (月) mỡ phủ bốn phương (方) — chỉ dùng trong 脂肪 \"mỡ\".", c:["脂肪","脂肪肝","低脂肪","体脂肪"]}
+};
+// ---- Từ vựng chính (tab 二、词语) ----
+const vocab = [
+  {id:1, hanzi:"一……就……", pinyin:"yī…jiù…", type:"Conj", meaning:"hễ … là …; vừa … liền …", example:"一看书就想睡觉。"},
+  {id:2, hanzi:"肚子", pinyin:"dùzi", type:"N", meaning:"bụng (一肚子话: cả bụng chuyện, rất nhiều điều muốn nói)", example:"一说到这个话题，我就有一肚子话要说。"},
+  {id:3, hanzi:"越……越……", pinyin:"yuè…yuè…", type:"Conj", meaning:"càng … càng …", example:"越走越快"},
+  {id:4, hanzi:"打开", pinyin:"dǎ kāi", type:"V", meaning:"mở, mở ra", example:"打开课本"},
+  {id:5, hanzi:"话匣子", pinyin:"huàxiázi", type:"N", meaning:"“hộp chuyện” — người nói nhiều; 打开话匣子: bắt đầu nói không ngừng", example:"打开话匣子"},
+  {id:6, hanzi:"洗耳恭听", pinyin:"xǐ'ěr-gōngtīng", type:"IDM", meaning:"rửa tai cung kính nghe — chăm chú, kính cẩn lắng nghe", example:"赵亮，你快说，我们洗耳恭听。"},
+  {id:7, hanzi:"南方人", pinyin:"nánfāngrén", type:"NP", meaning:"người miền Nam", example:"我是南方人，赵亮是北方人。"},
+  {id:8, hanzi:"北方人", pinyin:"běifāngrén", type:"NP", meaning:"người miền Bắc", example:"我是南方人，赵亮是北方人。"},
+  {id:9, hanzi:"既/又……又……", pinyin:"jì/yòu…yòu…", type:"Conj", meaning:"vừa … vừa …; đã … lại …", example:"我既爱吃法国菜，又爱吃中国菜。"},
+  {id:10, hanzi:"分别", pinyin:"fēnbié", type:"Adv", meaning:"lần lượt, riêng từng người/từng cái", example:"分别谈谈自己的看法"},
+  {id:11, hanzi:"代表", pinyin:"dàibiǎo", type:"V", meaning:"đại diện, thay mặt; tượng trưng cho", example:"代表自己"},
+  {id:12, hanzi:"比萨", pinyin:"bǐsà", type:"N", meaning:"bánh pizza", example:"我爱吃比萨。"},
+  {id:13, hanzi:"独一无二", pinyin:"dúyī-wú'èr", type:"IDM", meaning:"độc nhất vô nhị, có một không hai", example:"这么看来，我们每个人都是独一无二的。"},
+  {id:14, hanzi:"臭味相投", pinyin:"chòuwèi-xiāngtóu", type:"IDM", meaning:"cùng mùi hợp nhau — hợp tính, hợp sở thích (gốc mang nghĩa xấu: “ngưu tầm ngưu, mã tầm mã”; trong bài dùng đùa vui)", example:"我想起了一个成语，叫“臭味相投”。"},
+  {id:15, hanzi:"文化", pinyin:"wénhuà", type:"N", meaning:"văn hoá", example:"虽然我们的语言和文化不一样……"},
+  {id:16, hanzi:"频繁", pinyin:"pínfán", type:"A", meaning:"thường xuyên, liên tục (số lần nhiều)", example:"活动频繁"},
+  {id:17, hanzi:"总而言之", pinyin:"zǒng'éryánzhī", type:"IDM", meaning:"tóm lại, nói tóm lại", example:"总而言之，我们都喜欢中国。"}
+];
+vocab.forEach(w=>{ w.chars = w.hanzi.match(/[一-鿿]/g) || []; });
+
+// ---- Từ vựng bổ sung (101–105: tab 五 副课文; 201+: tab 六 拓展练习) ----
+const extraVocab = [
+  {id:101, hanzi:"奇怪", pinyin:"qíguài", type:"A", meaning:"kỳ lạ, lạ lùng", example:"艾玛觉得有些奇怪。"},
+  {id:102, hanzi:"同感", pinyin:"tónggǎn", type:"N", meaning:"cùng cảm nhận, đồng cảm (cùng suy nghĩ)", example:"李梅也有同感。"},
+  {id:103, hanzi:"饮食", pinyin:"yǐnshí", type:"N", meaning:"ăn uống, chế độ ăn uống", example:"他们的饮食习惯很不一样。"},
+  {id:104, hanzi:"补充", pinyin:"bǔchōng", type:"V", meaning:"bổ sung, nói thêm", example:"李梅补充说，他们既有不一样的地方，又有一样的地方。"},
+  {id:105, hanzi:"差异", pinyin:"chāyì", type:"N", meaning:"sự khác biệt, chênh lệch", example:"大家的语言和文化存在差异。"},
+  {id:201, hanzi:"馒头", pinyin:"mántou", type:"N", meaning:"bánh bao chay (bánh màn thầu, không nhân)", example:"不少中国人更喜欢吃馒头。"},
+  {id:202, hanzi:"香味", pinyin:"xiāngwèi", type:"N", meaning:"mùi thơm, hương thơm", example:"吃起来只有天然的香味。"},
+  {id:203, hanzi:"营养", pinyin:"yíngyǎng", type:"N", meaning:"dinh dưỡng", example:"烤的次数越多，面包的营养就会越少。"},
+  {id:204, hanzi:"价值", pinyin:"jiàzhí", type:"N", meaning:"giá trị", example:"营养价值也会有些不同。"},
+  {id:205, hanzi:"发酵", pinyin:"fā jiào", type:"V", meaning:"lên men, ủ men", example:"馒头和面包都要先经过发酵，然后加热。"},
+  {id:206, hanzi:"芝士", pinyin:"zhīshì", type:"N", meaning:"phô mai (cheese)", example:"还有的面包要加芝士。"},
+  {id:207, hanzi:"美拉德反应", pinyin:"Měilādé Fǎnyìng", type:"NP", meaning:"phản ứng Maillard (phản ứng tạo màu nâu và mùi thơm khi nướng)", example:"面包在烤的时候，会出现美拉德反应。"},
+  {id:208, hanzi:"热量", pinyin:"rèliàng", type:"N", meaning:"nhiệt lượng, calo", example:"面包的热量比馒头高。"},
+  {id:209, hanzi:"脂肪", pinyin:"zhīfáng", type:"N", meaning:"chất béo, mỡ", example:"面包中含有4%~10%左右的脂肪。"}
+];
+extraVocab.forEach(w=>{ w.chars = w.hanzi.match(/[一-鿿]/g) || []; });
+
+// ---- 主课文 07-2 (tab 四, tái sử dụng ở tab ⭐背诵) ----
+const mainText = [
+  {sp:"艾玛", hanzi:"我最近在公司实习，认识了一位朋友，她跟我聊天儿的时候常常说一句话。", pinyin:"Wǒ zuìjìn zài gōngsī shíxí, rènshile yí wèi péngyou, tā gēn wǒ liáotiānr de shíhou chángcháng shuō yí jù huà.", vi:"Dạo này tớ thực tập ở công ty, quen được một người bạn, lúc nói chuyện với tớ cô ấy hay nói một câu."},
+  {sp:"赵亮", hanzi:"什么话？说给我们听听。", pinyin:"Shénme huà? Shuō gěi wǒmen tīngting.", vi:"Câu gì thế? Nói cho bọn tớ nghe với."},
+  {sp:"艾玛", hanzi:"她常常会说“我们不一样”。", pinyin:"Tā chángcháng huì shuō “wǒmen bù yíyàng”.", vi:"Cô ấy hay nói “chúng ta không giống nhau”."},
+  {sp:"李梅", hanzi:"哈哈，她发现你有哪些地方跟她不一样？", pinyin:"Hāha, tā fāxiàn nǐ yǒu nǎxiē dìfang gēn tā bù yíyàng?", vi:"Haha, cô ấy phát hiện cậu có những chỗ nào không giống cô ấy?"},
+  {sp:"杰克", hanzi:"我觉得除了长得不一样，肯定还有爱好和生活习惯也不一样。", pinyin:"Wǒ juéde chúle zhǎng de bù yíyàng, kěndìng hái yǒu àihào hé shēnghuó xíguàn yě bù yíyàng.", vi:"Tớ nghĩ ngoài ngoại hình khác nhau ra, chắc chắn sở thích và thói quen sinh hoạt cũng khác nhau."},
+  {sp:"艾玛", hanzi:"我觉得杰克说的有道理。", pinyin:"Wǒ juéde Jiékè shuō de yǒu dàolǐ.", vi:"Tớ thấy Jack nói có lý."},
+  {sp:"李梅", hanzi:"其实，我们四个人就很不一样啊。", pinyin:"Qíshí, wǒmen sì ge rén jiù hěn bù yíyàng a.", vi:"Thật ra, bốn người chúng mình cũng rất khác nhau đấy."},
+  {sp:"赵亮", hanzi:"{{一}}说到这个话题，我{{就}}有一{{肚子}}话要说。", pinyin:"Yì shuōdào zhège huàtí, wǒ jiù yǒu yí dùzi huà yào shuō.", vi:"Hễ nói đến chủ đề này là tớ có cả bụng chuyện muốn nói."},
+  {sp:"杰克", hanzi:"赵亮，平时{{越}}让你说，你{{越}}不愿意说，今天怎么{{打开}}了{{话匣子}}？", pinyin:"Zhào Liàng, píngshí yuè ràng nǐ shuō, nǐ yuè bú yuànyì shuō, jīntiān zěnme dǎkāile huàxiázi?", vi:"Triệu Lượng, bình thường càng bảo cậu nói, cậu càng không chịu nói, sao hôm nay lại mở “hộp chuyện” ra thế?"},
+  {sp:"艾玛", hanzi:"那得看让他说什么了。赵亮，你快说，我们{{洗耳恭听}}。", pinyin:"Nà děi kàn ràng tā shuō shénme le. Zhào Liàng, nǐ kuài shuō, wǒmen xǐ'ěr-gōngtīng.", vi:"Thế còn phải xem bảo cậu ấy nói gì chứ. Triệu Lượng, cậu nói mau đi, bọn tớ xin rửa tai lắng nghe."},
+  {sp:"赵亮", hanzi:"我觉得用东、西、南、北就能说明我们不一样。", pinyin:"Wǒ juéde yòng dōng, xī, nán, běi jiù néng shuōmíng wǒmen bù yíyàng.", vi:"Tớ thấy dùng Đông, Tây, Nam, Bắc là có thể nói rõ chúng ta khác nhau."},
+  {sp:"杰克", hanzi:"东、西、南、北？赵亮，我怎么越听越糊涂。", pinyin:"Dōng, xī, nán, běi? Zhào Liàng, wǒ zěnme yuè tīng yuè hútu.", vi:"Đông, Tây, Nam, Bắc? Triệu Lượng, sao tớ càng nghe càng rối thế này."},
+  {sp:"李梅", hanzi:"我明白了，我是{{南方人}}，赵亮是{{北方人}}，生活习惯上就有很多不一样的地方。", pinyin:"Wǒ míngbai le, wǒ shì nánfāngrén, Zhào Liàng shì běifāngrén, shēnghuó xíguàn shang jiù yǒu hěn duō bù yíyàng de dìfang.", vi:"Tớ hiểu rồi, tớ là người miền Nam, Triệu Lượng là người miền Bắc, riêng thói quen sinh hoạt đã có nhiều chỗ khác nhau."},
+  {sp:"赵亮", hanzi:"嗯，我和李梅{{既}}可以{{分别}}{{代表}}南、北，{{又}}可以一起代表东。", pinyin:"Ńg, wǒ hé Lǐ Méi jì kěyǐ fēnbié dàibiǎo nán, běi, yòu kěyǐ yìqǐ dàibiǎo dōng.", vi:"Ừ, tớ và Lý Mai vừa có thể lần lượt đại diện cho Nam và Bắc, lại vừa có thể cùng đại diện cho phương Đông."},
+  {sp:"李梅", hanzi:"中国是亚洲国家，在东方，赵亮和我是中国人，可以代表东。", pinyin:"Zhōngguó shì Yàzhōu guójiā, zài dōngfāng, Zhào Liàng hé wǒ shì Zhōngguó rén, kěyǐ dàibiǎo dōng.", vi:"Trung Quốc là nước châu Á, ở phương Đông, Triệu Lượng và tớ là người Trung Quốc, có thể đại diện cho phương Đông."},
+  {sp:"杰克", hanzi:"我也明白了。我是美国人，艾玛是法国人，我们都是西方人，当然代表的是西。不过，我爱吃{{比萨}}，艾玛爱吃法国菜，我们的生活习惯也不一样。", pinyin:"Wǒ yě míngbai le. Wǒ shì Měiguó rén, Àimǎ shì Fǎguó rén, wǒmen dōu shì xīfāng rén, dāngrán dàibiǎo de shì xī. Búguò, wǒ ài chī bǐsà, Àimǎ ài chī Fǎguó cài, wǒmen de shēnghuó xíguàn yě bù yíyàng.", vi:"Tớ cũng hiểu rồi. Tớ là người Mỹ, Emma là người Pháp, chúng tớ đều là người phương Tây, đương nhiên là đại diện cho phương Tây. Có điều, tớ thích ăn pizza, Emma thích ăn món Pháp, thói quen sinh hoạt của chúng tớ cũng khác nhau."},
+  {sp:"艾玛", hanzi:"我既爱吃法国菜，又爱吃中国菜，还爱吃比萨。", pinyin:"Wǒ jì ài chī Fǎguó cài, yòu ài chī Zhōngguó cài, hái ài chī bǐsà.", vi:"Tớ vừa thích ăn món Pháp, vừa thích ăn món Trung Quốc, lại còn thích ăn pizza nữa."},
+  {sp:"赵亮", hanzi:"这么看来，我们每个人都是{{独一无二}}的。", pinyin:"Zhème kànlái, wǒmen měi ge rén dōu shì dúyī-wú'èr de.", vi:"Xem ra thế này thì mỗi người chúng ta đều là độc nhất vô nhị."},
+  {sp:"杰克", hanzi:"那么，为什么我们几个不一样的人却可以成为好朋友呢？", pinyin:"Nàme, wèi shénme wǒmen jǐ ge bù yíyàng de rén què kěyǐ chéngwéi hǎo péngyou ne?", vi:"Vậy thì tại sao mấy người khác nhau như chúng ta lại có thể trở thành bạn tốt nhỉ?"},
+  {sp:"李梅", hanzi:"那是因为我们既有很多不一样的地方，又有很多一样的地方。", pinyin:"Nà shì yīnwèi wǒmen jì yǒu hěn duō bù yíyàng de dìfang, yòu yǒu hěn duō yíyàng de dìfang.", vi:"Đó là vì chúng ta vừa có nhiều điểm khác nhau, lại vừa có nhiều điểm giống nhau."},
+  {sp:"杰克", hanzi:"对！比如我和赵亮爱运动，李梅和艾玛喜欢安静，但是我们四个人都一样爱吃辣。", pinyin:"Duì! Bǐrú wǒ hé Zhào Liàng ài yùndòng, Lǐ Méi hé Àimǎ xǐhuan ānjìng, dànshì wǒmen sì ge rén dōu yíyàng ài chī là.", vi:"Đúng! Ví dụ tớ và Triệu Lượng thích thể thao, Lý Mai và Emma thích yên tĩnh, nhưng bốn chúng ta đều thích ăn cay như nhau."},
+  {sp:"艾玛", hanzi:"这么一说，我想起了一个成语，叫“{{臭味相投}}”，说的就是我们四个人吧？", pinyin:"Zhème yì shuō, wǒ xiǎngqǐle yí ge chéngyǔ, jiào “chòuwèi-xiāngtóu”, shuō de jiù shì wǒmen sì ge rén ba?", vi:"Nói vậy tớ chợt nhớ ra một thành ngữ, gọi là “xú vị tương đầu” (cùng mùi hợp nhau), nói chính là bốn chúng mình nhỉ?"},
+  {sp:"赵亮", hanzi:"艾玛真是越来越会说话了，不过，我们可不“臭”啊！", pinyin:"Àimǎ zhēn shì yuèláiyuè huì shuōhuà le, búguò, wǒmen kě bú “chòu” a!", vi:"Emma đúng là càng ngày càng khéo ăn nói, có điều, chúng ta đâu có “thối” đâu nhé!"},
+  {sp:"李梅", hanzi:"哈哈！我觉得艾玛说得很对。我还觉得我们在很多方面都“臭味相投”呢。", pinyin:"Hāha! Wǒ juéde Àimǎ shuō de hěn duì. Wǒ hái juéde wǒmen zài hěn duō fāngmiàn dōu “chòuwèi-xiāngtóu” ne.", vi:"Haha! Tớ thấy Emma nói rất đúng. Tớ còn thấy chúng mình hợp nhau ở rất nhiều mặt nữa cơ."},
+  {sp:"杰克", hanzi:"这话我同意。虽然我们的语言和{{文化}}不一样，但是全世界的交流越来越{{频繁}}，我们对很多事的看法都差不多。", pinyin:"Zhè huà wǒ tóngyì. Suīrán wǒmen de yǔyán hé wénhuà bù yíyàng, dànshì quán shìjiè de jiāoliú yuèláiyuè pínfán, wǒmen duì hěn duō shì de kànfǎ dōu chàbuduō.", vi:"Câu này tớ đồng ý. Tuy ngôn ngữ và văn hoá của chúng ta khác nhau, nhưng giao lưu trên toàn thế giới ngày càng thường xuyên, cách nhìn của chúng ta về nhiều chuyện đều gần giống nhau."},
+  {sp:"赵亮", hanzi:"{{总而言之}}一句话，我们既不一样又一样。", pinyin:"Zǒng'éryánzhī yí jù huà, wǒmen jì bù yíyàng yòu yíyàng.", vi:"Tóm lại một câu: chúng ta vừa khác nhau lại vừa giống nhau."}
+];
+
+// ---- 副课文 07-3《我们不一样》 ----
+const fuText = [
+  {hanzi:"艾玛最近在一家公司实习，认识了一位朋友，她常常跟艾玛说，她们不一样。艾玛觉得有些{{奇怪}}，回到学校告诉了李梅、杰克和赵亮。这个话题一下子引起了大家的兴趣。", pinyin:"Àimǎ zuìjìn zài yì jiā gōngsī shíxí, rènshile yí wèi péngyou, tā chángcháng gēn Àimǎ shuō, tāmen bù yíyàng. Àimǎ juéde yǒuxiē qíguài, huídào xuéxiào gàosule Lǐ Méi, Jiékè hé Zhào Liàng. Zhège huàtí yíxiàzi yǐnqǐle dàjiā de xìngqù.", vi:"Dạo này Emma thực tập ở một công ty, quen được một người bạn; cô ấy hay nói với Emma rằng hai người không giống nhau. Emma thấy hơi lạ, về trường kể cho Lý Mai, Jack và Triệu Lượng. Chủ đề này lập tức khiến mọi người hứng thú."},
+  {hanzi:"李梅想知道，艾玛的朋友跟艾玛到底哪里不一样。杰克抢着回答，他认为不一样的地方太多了。首先长得不一样，还有爱好和生活习惯也都不一样。艾玛听杰克这么一说，觉得有道理，李梅也有{{同感}}。旁边的赵亮一说到这个话题，就像打开了话匣子。他认为，可以用“东、西、南、北”来说明他们的不同：李梅是南方人，自己是北方人，他们的{{饮食}}习惯很不一样，可以分别代表南和北，但他们都是中国人，可以一起代表东；而杰克是美国人，艾玛是法国人，他们都是西方人，可以代表西。", pinyin:"Lǐ Méi xiǎng zhīdào, Àimǎ de péngyou gēn Àimǎ dàodǐ nǎli bù yíyàng. Jiékè qiǎngzhe huídá, tā rènwéi bù yíyàng de dìfang tài duō le. Shǒuxiān zhǎng de bù yíyàng, hái yǒu àihào hé shēnghuó xíguàn yě dōu bù yíyàng. Àimǎ tīng Jiékè zhème yì shuō, juéde yǒu dàolǐ, Lǐ Méi yě yǒu tónggǎn. Pángbiān de Zhào Liàng yì shuōdào zhège huàtí, jiù xiàng dǎkāile huàxiázi. Tā rènwéi, kěyǐ yòng “dōng, xī, nán, běi” lái shuōmíng tāmen de bùtóng: Lǐ Méi shì nánfāngrén, zìjǐ shì běifāngrén, tāmen de yǐnshí xíguàn hěn bù yíyàng, kěyǐ fēnbié dàibiǎo nán hé běi, dàn tāmen dōu shì Zhōngguó rén, kěyǐ yìqǐ dàibiǎo dōng; ér Jiékè shì Měiguó rén, Àimǎ shì Fǎguó rén, tāmen dōu shì xīfāng rén, kěyǐ dàibiǎo xī.", vi:"Lý Mai muốn biết rốt cuộc bạn của Emma khác Emma ở chỗ nào. Jack giành trả lời, cậu cho rằng chỗ khác nhau nhiều lắm: trước hết là ngoại hình khác nhau, còn sở thích và thói quen sinh hoạt cũng đều khác. Emma nghe Jack nói vậy thấy có lý, Lý Mai cũng đồng cảm. Triệu Lượng ngồi bên cạnh hễ nói đến chủ đề này là như mở “hộp chuyện”. Cậu cho rằng có thể dùng “Đông, Tây, Nam, Bắc” để nói rõ sự khác nhau của họ: Lý Mai là người miền Nam, cậu là người miền Bắc, thói quen ăn uống rất khác nhau, có thể lần lượt đại diện cho Nam và Bắc, nhưng họ đều là người Trung Quốc, có thể cùng đại diện cho phương Đông; còn Jack là người Mỹ, Emma là người Pháp, họ đều là người phương Tây, có thể đại diện cho phương Tây."},
+  {hanzi:"李梅{{补充}}说，他们既有不一样的地方，又有一样的地方。杰克完全同意赵亮的看法，虽然大家的语言和文化存在{{差异}}，但是目前全世界的交流越来越频繁，大家对许多事情的看法都差不多。就像艾玛，她是法国人，从小就爱吃法国菜，来中国后，又爱上了中国菜，而且她和杰克一样，也爱吃比萨。", pinyin:"Lǐ Méi bǔchōng shuō, tāmen jì yǒu bù yíyàng de dìfang, yòu yǒu yíyàng de dìfang. Jiékè wánquán tóngyì Zhào Liàng de kànfǎ, suīrán dàjiā de yǔyán hé wénhuà cúnzài chāyì, dànshì mùqián quán shìjiè de jiāoliú yuèláiyuè pínfán, dàjiā duì xǔduō shìqing de kànfǎ dōu chàbuduō. Jiù xiàng Àimǎ, tā shì Fǎguó rén, cóngxiǎo jiù ài chī Fǎguó cài, lái Zhōngguó hòu, yòu àishangle Zhōngguó cài, érqiě tā hé Jiékè yíyàng, yě ài chī bǐsà.", vi:"Lý Mai nói thêm rằng họ vừa có chỗ khác nhau, lại vừa có chỗ giống nhau. Jack hoàn toàn đồng ý với ý kiến của Triệu Lượng: tuy ngôn ngữ và văn hoá của mọi người có sự khác biệt, nhưng hiện nay giao lưu trên toàn thế giới ngày càng thường xuyên, cách nhìn của mọi người về nhiều chuyện đều gần như nhau. Giống như Emma, cô là người Pháp, từ nhỏ đã thích ăn món Pháp, sang Trung Quốc lại mê món Trung Quốc, hơn nữa cô cũng giống Jack, thích ăn pizza."},
+  {hanzi:"其实，每个人都是独一无二的，杰克和赵亮爱运动，李梅和艾玛喜欢安静，但是他们都一样爱吃辣，所以他们才会成为好朋友。艾玛开玩笑说，这就叫“臭味相投”。", pinyin:"Qíshí, měi ge rén dōu shì dúyī-wú'èr de, Jiékè hé Zhào Liàng ài yùndòng, Lǐ Méi hé Àimǎ xǐhuan ānjìng, dànshì tāmen dōu yíyàng ài chī là, suǒyǐ tāmen cái huì chéngwéi hǎo péngyou. Àimǎ kāi wánxiào shuō, zhè jiù jiào “chòuwèi-xiāngtóu”.", vi:"Thật ra, mỗi người đều là độc nhất vô nhị: Jack và Triệu Lượng thích thể thao, Lý Mai và Emma thích yên tĩnh, nhưng họ đều thích ăn cay như nhau, vì vậy họ mới trở thành bạn tốt. Emma nói đùa, cái này gọi là “cùng mùi hợp nhau”."}
+];
+
+// ---- 拓展练习 阅读：馒头和面包 (băng 07-4) ----
+const readingText = [
+  {hanzi:"杰克和艾玛喜欢吃面包，来中国以后也常常买各种面包，但是他们发现不少中国人更喜欢吃{{馒头}}。杰克认为，馒头白白的，很好看，但是吃起来只有天然的{{香味}}。不过，艾玛却很喜欢，她觉得馒头的香味跟面包不一样。", pinyin:"Jiékè hé Àimǎ xǐhuan chī miànbāo, lái Zhōngguó yǐhòu yě chángcháng mǎi gè zhǒng miànbāo, dànshì tāmen fāxiàn bù shǎo Zhōngguó rén gèng xǐhuan chī mántou. Jiékè rènwéi, mántou báibái de, hěn hǎokàn, dànshì chī qǐlái zhǐ yǒu tiānrán de xiāngwèi. Búguò, Àimǎ què hěn xǐhuan, tā juéde mántou de xiāngwèi gēn miànbāo bù yíyàng.", vi:"Jack và Emma thích ăn bánh mì, sang Trung Quốc rồi cũng hay mua đủ loại bánh mì, nhưng họ phát hiện không ít người Trung Quốc thích ăn màn thầu hơn. Jack cho rằng màn thầu trắng trắng, rất đẹp mắt, nhưng ăn vào chỉ có mùi thơm tự nhiên. Có điều Emma lại rất thích, cô thấy mùi thơm của màn thầu khác bánh mì."},
+  {hanzi:"杰克和艾玛发现，馒头和面包在做法方面，既有一致的地方，又有不同的地方，当然{{营养}}{{价值}}也会有些不同。", pinyin:"Jiékè hé Àimǎ fāxiàn, mántou hé miànbāo zài zuòfǎ fāngmiàn, jì yǒu yízhì de dìfang, yòu yǒu bùtóng de dìfang, dāngrán yíngyǎng jiàzhí yě huì yǒuxiē bùtóng.", vi:"Jack và Emma phát hiện, màn thầu và bánh mì về mặt cách làm vừa có chỗ giống nhau, lại vừa có chỗ khác nhau, đương nhiên giá trị dinh dưỡng cũng sẽ có phần khác nhau."},
+  {hanzi:"馒头和面包都要先经过{{发酵}}，然后加热。做面包的时候，可以做成咸的或者甜的，还有的面包要加{{芝士}}；面包是烤出来的，温度一般在200度左右，这就是为什么面包看上去有一层颜色好看的皮；面包在烤的时候，会出现{{美拉德反应}}，所以面包才会那么香。做馒头的时候，既不放盐，也不放糖，做法十分简单；馒头是蒸熟的，温度只需要100度左右；刚蒸出来的馒头白白的、软软的。", pinyin:"Mántou hé miànbāo dōu yào xiān jīngguò fā jiào, ránhòu jiārè. Zuò miànbāo de shíhou, kěyǐ zuòchéng xián de huòzhě tián de, hái yǒu de miànbāo yào jiā zhīshì; miànbāo shì kǎo chūlái de, wēndù yìbān zài èrbǎi dù zuǒyòu, zhè jiù shì wèi shénme miànbāo kàn shàngqù yǒu yì céng yánsè hǎokàn de pí; miànbāo zài kǎo de shíhou, huì chūxiàn Měilādé Fǎnyìng, suǒyǐ miànbāo cái huì nàme xiāng. Zuò mántou de shíhou, jì bú fàng yán, yě bú fàng táng, zuòfǎ shífēn jiǎndān; mántou shì zhēngshú de, wēndù zhǐ xūyào yìbǎi dù zuǒyòu; gāng zhēng chūlái de mántou báibái de, ruǎnruǎn de.", vi:"Màn thầu và bánh mì đều phải ủ men trước, sau đó mới gia nhiệt. Khi làm bánh mì, có thể làm vị mặn hoặc ngọt, có loại còn cho thêm phô mai; bánh mì được nướng, nhiệt độ thường khoảng 200 độ, đó là lý do bánh mì có một lớp vỏ màu đẹp mắt; khi nướng sẽ xảy ra phản ứng Maillard, vì vậy bánh mì mới thơm như thế. Khi làm màn thầu thì không cho muối cũng không cho đường, cách làm rất đơn giản; màn thầu được hấp chín, nhiệt độ chỉ cần khoảng 100 độ; màn thầu vừa hấp xong trắng trắng, mềm mềm."},
+  {hanzi:"面包的{{热量}}比馒头高。有的人说，面包中含有4%~10%左右的{{脂肪}}，还有的面包中脂肪可以达到25%以上。要是你将烤过的面包多烤几次的话，烤的次数越多，面包的营养就会越少。但是，馒头不一样，它不像面包那样有很高的热量，而且营养价值似乎也比面包高一点儿。", pinyin:"Miànbāo de rèliàng bǐ mántou gāo. Yǒu de rén shuō, miànbāo zhōng hányǒu bǎi fēn zhī sì dào bǎi fēn zhī shí zuǒyòu de zhīfáng, hái yǒu de miànbāo zhōng zhīfáng kěyǐ dádào bǎi fēn zhī èrshíwǔ yǐshàng. Yàoshi nǐ jiāng kǎoguo de miànbāo duō kǎo jǐ cì dehuà, kǎo de cìshù yuè duō, miànbāo de yíngyǎng jiù huì yuè shǎo. Dànshì, mántou bù yíyàng, tā bú xiàng miànbāo nàyàng yǒu hěn gāo de rèliàng, érqiě yíngyǎng jiàzhí sìhū yě bǐ miànbāo gāo yìdiǎnr.", vi:"Nhiệt lượng của bánh mì cao hơn màn thầu. Có người nói bánh mì chứa khoảng 4%–10% chất béo, có loại bánh mì chất béo có thể lên đến hơn 25%. Nếu bạn đem bánh mì đã nướng đi nướng thêm vài lần nữa thì số lần nướng càng nhiều, dinh dưỡng của bánh mì sẽ càng ít. Nhưng màn thầu thì khác, nó không có nhiệt lượng cao như bánh mì, hơn nữa giá trị dinh dưỡng dường như cũng cao hơn bánh mì một chút."},
+  {hanzi:"杰克和艾玛想，馒头和面包，一个简单而有营养，一个做起来不容易却味道丰富。喜欢哪一个，要看吃的人自己。", pinyin:"Jiékè hé Àimǎ xiǎng, mántou hé miànbāo, yí ge jiǎndān ér yǒu yíngyǎng, yí ge zuò qǐlái bù róngyì què wèidào fēngfù. Xǐhuan nǎ yí ge, yào kàn chī de rén zìjǐ.", vi:"Jack và Emma nghĩ, màn thầu và bánh mì, một thứ đơn giản mà bổ dưỡng, một thứ làm không dễ nhưng hương vị phong phú. Thích cái nào thì tuỳ người ăn."}
+];
+
+/* =========================================================
+   TIỆN ÍCH CHUNG
+========================================================= */
+let zhVoice = null;
+function pickVoice(){
+  const voices = speechSynthesis.getVoices();
+  zhVoice = voices.find(v=>v.lang && v.lang.toLowerCase().startsWith('zh')) || null;
+}
+if('speechSynthesis' in window){
+  pickVoice();
+  speechSynthesis.onvoiceschanged = pickVoice;
+}
+function speak(text, rate){
+  if(!('speechSynthesis' in window)){ alert('Trình duyệt không hỗ trợ đọc giọng nói.'); return; }
+  const clean = text.replace(/\{\{|\}\}/g,'');
+  const u = new SpeechSynthesisUtterance(clean);
+  u.lang = 'zh-CN';
+  if(zhVoice) u.voice = zhVoice;
+  u.rate = rate || 0.9;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+function stripMarks(s){ return s.replace(/\{\{|\}\}/g,''); }
+
+document.querySelectorAll('audio.orig-audio').forEach(a=>{
+  a.addEventListener('error', ()=>{
+    a.style.display = 'none';
+    const warn = a.parentElement ? a.parentElement.querySelector('.audio-missing') : null;
+    if(warn) warn.style.display = 'inline';
+  });
+});
+function shuffleArr(a){
+  const arr = a.slice();
+  for(let i=arr.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]] = [arr[j],arr[i]];
+  }
+  return arr;
+}
+
+/* =========================================================
+   TAB SWITCHING
+========================================================= */
+document.querySelectorAll('.tab-btn').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('section.panel').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-'+btn.dataset.tab).classList.add('active');
+  });
+});
+
+/* =========================================================
+   四、主课文 — render bài khoá
+========================================================= */
+function renderMainText(){
+  const wrap = document.getElementById('mainTextWrap');
+  wrap.innerHTML = '';
+  mainText.forEach((line, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'bi-line';
+    const hanziHtml = line.hanzi.replace(/\{\{(.*?)\}\}/g, '<b style="color:var(--gold)">$1</b>');
+    div.innerHTML = `<div class="speaker">${line.sp}</div><div>
+      <div class="hanzi${line.stage ? ' stage' : ''}">${hanziHtml} <button class="sp-btn" data-idx="${idx}">🔊</button></div>
+      <div class="pinyin">${line.pinyin}</div>
+      <div class="vi">${line.vi}</div>
+    </div>`;
+    wrap.appendChild(div);
+  });
+  wrap.querySelectorAll('.sp-btn').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      const idx = b.dataset.idx;
+      speak(stripMarks(mainText[idx].hanzi), 0.85);
+    });
+  });
+}
+renderMainText();
+document.getElementById('toggleHideHanzi').addEventListener('change', e=>{
+  const w = document.getElementById('mainTextWrap');
+  w.classList.toggle('hide-hz', e.target.checked);
+  w.querySelectorAll('.hanzi.revealed').forEach(h=>h.classList.remove('revealed'));
+});
+document.getElementById('toggleHidePinyin').addEventListener('change', e=>{
+  document.getElementById('mainTextWrap').classList.toggle('hide-py', e.target.checked);
+});
+document.getElementById('toggleHideVi').addEventListener('change', e=>{
+  document.getElementById('mainTextWrap').classList.toggle('hide-vi', e.target.checked);
+});
+
+/* =========================================================
+   一、热身
+========================================================= */
+const warmupItems = [
+  {q:"1. 我们每个人都跟别人不一样，请说说你跟别人哪里不一样。", hint:"Gợi ý mẫu: 我跟别人不一样的地方挺多的。我是南方人，既爱吃辣的，又爱吃甜的；我的朋友们一看书就想睡觉，我却越看书越精神。我还特别喜欢一个人安静地画画儿，这是我独一无二的爱好。"},
+  {q:"2. 在什么时候，你会觉得自己跟别人很不一样？", hint:"Gợi ý mẫu: 刚来中国的时候，我觉得自己跟别人很不一样。中国同学吃饭用筷子，早上爱吃包子和馒头；我却习惯喝咖啡、吃面包。不过，我们认识的时间越长，我越发现我们其实有很多一样的地方。"}
+];
+function renderWarmup(){
+  const wrap = document.getElementById('warmupWrap');
+  wrap.innerHTML = '';
+  warmupItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.innerHTML = `<div>${item.q}</div>
+      <textarea class="answer-box" placeholder="Trả lời bằng tiếng Trung..."></textarea>
+      <button class="btn small secondary" data-hint="${idx}">👁 Xem gợi ý đáp án</button>
+      <div class="hint-box" id="wuhint-${idx}">${item.hint}</div>`;
+    wrap.appendChild(div);
+    div.querySelector('[data-hint]').addEventListener('click', ()=>{
+      document.getElementById('wuhint-'+idx).classList.toggle('show');
+    });
+  });
+}
+renderWarmup();
+
+/* =========================================================
+   二、词语 — VOCAB CARDS (+ thẻ bổ sung tab 五/六)
+========================================================= */
+const mastered = {};
+let vocabOrder = vocab.map(w=>w.id);
+// 副课文 补充词语 (id 101–105) ở tab 五; bài đọc 补充词语 (id 201–209) ở tab 六
+let fuOrder = extraVocab.filter(w=>w.id<200).map(w=>w.id);
+let readOrder = extraVocab.filter(w=>w.id>200).map(w=>w.id);
+
+function renderCards(containerId, dataArr, order, masteredFilterId){
+  const grid = document.getElementById(containerId);
+  const onlyUnmastered = document.getElementById(masteredFilterId).checked;
+  grid.innerHTML = '';
+  order.forEach(id=>{
+    const w = dataArr.find(x=>x.id===id);
+    if(!w) return;
+    if(onlyUnmastered && mastered[w.id]) return;
+    const card = document.createElement('div');
+    card.className = 'flip-card';
+    card.innerHTML = `
+      <div class="flip-inner">
+        <div class="flip-face front">
+          <span class="word-type">${typeLabel(w.type)}</span>
+          <span class="mastered-badge">${mastered[w.id] ? '⭐' : ''}</span>
+          <div class="card-hanzi">${w.hanzi}</div>
+          <button class="speak-btn" data-say="${w.hanzi}">🔊 Phát âm</button>
+        </div>
+        <div class="flip-face back">
+          <div class="back-pinyin pinyin">${w.pinyin}</div>
+          <div class="back-meaning">${w.meaning}</div>
+          <div class="back-example">VD: ${stripMarks(w.example)}</div>
+          <div class="card-actions">
+            <button class="mini-btn analyze-btn" data-id="${w.id}">🈶 Phân tích chữ</button>
+            <button class="mini-btn master-btn ${mastered[w.id]?'on':''}" data-id="${w.id}">${mastered[w.id] ? '✔ Đã thuộc' : 'Đánh dấu đã thuộc'}</button>
+          </div>
+        </div>
+      </div>`;
+    card.addEventListener('click', (e)=>{
+      if(e.target.closest('button')) return;
+      card.classList.toggle('flipped');
+    });
+    card.querySelector('.speak-btn').addEventListener('click', (e)=>{
+      e.stopPropagation();
+      speak(w.hanzi, 0.85);
+    });
+    card.querySelector('.analyze-btn').addEventListener('click', (e)=>{
+      e.stopPropagation();
+      openCharAnalysis(w.id);
+    });
+    card.querySelector('.master-btn').addEventListener('click', (e)=>{
+      e.stopPropagation();
+      toggleMastered(w.id);
+    });
+    grid.appendChild(card);
+  });
+  document.getElementById('masteredCount') && (document.getElementById('masteredCount').textContent =
+    `Đã thuộc: ${vocab.filter(w=>mastered[w.id]).length}/${vocab.length}`);
+}
+
+function typeLabel(t){
+  return {N:'Danh từ', V:'Động từ', A:'Tính từ', Pt:'Trợ từ', IDM:'Thành ngữ/Tục ngữ', PN:'Danh từ riêng', VO:'Động từ ly hợp', Adv:'Phó từ', Conj:'Liên từ', VP:'Cụm động từ', Prep:'Giới từ', 'A&Adv':'Tính từ/Phó từ', 'N&A':'Danh từ/Tính từ', 'N&V':'Danh từ/Động từ', 'V&N':'Động từ/Danh từ', 'A&N':'Tính từ/Danh từ', 'V&A':'Động từ/Tính từ', 'N&V&A':'Danh từ/Động từ/Tính từ', 'Adv&V':'Phó từ/Động từ', 'Pron&Adv':'Đại từ/Phó từ'}[t] || t;
+}
+
+function toggleMastered(id){
+  mastered[id] = !mastered[id];
+  renderCards('vocabGrid', vocab, vocabOrder, 'filterUnmastered');
+  renderCards('fuVocabGrid', extraVocab, fuOrder, 'filterUnmasteredFu');
+  renderCards('readVocabGrid', extraVocab, readOrder, 'filterUnmasteredRead');
+}
+
+document.getElementById('filterUnmastered').addEventListener('change', ()=> renderCards('vocabGrid', vocab, vocabOrder, 'filterUnmastered'));
+document.getElementById('filterUnmasteredFu').addEventListener('change', ()=> renderCards('fuVocabGrid', extraVocab, fuOrder, 'filterUnmasteredFu'));
+document.getElementById('filterUnmasteredRead').addEventListener('change', ()=> renderCards('readVocabGrid', extraVocab, readOrder, 'filterUnmasteredRead'));
+document.getElementById('shuffleBtn').addEventListener('click', ()=>{ vocabOrder = shuffleArr(vocabOrder); renderCards('vocabGrid', vocab, vocabOrder, 'filterUnmastered'); });
+document.getElementById('shuffleFuBtn').addEventListener('click', ()=>{ fuOrder = shuffleArr(fuOrder); renderCards('fuVocabGrid', extraVocab, fuOrder, 'filterUnmasteredFu'); });
+document.getElementById('shuffleReadBtn').addEventListener('click', ()=>{ readOrder = shuffleArr(readOrder); renderCards('readVocabGrid', extraVocab, readOrder, 'filterUnmasteredRead'); });
+
+/* =========================================================
+   二、词语 — CHẾ ĐỘ NGHE ĐOÁN CHỮ
+========================================================= */
+let quizOrder = [];
+let quizIdx = 0;
+let quizScore = {correct:0, total:0};
+let quizAnswered = false;
+
+function startQuizMode(){
+  quizOrder = shuffleArr(vocab.map(w=>w.id));
+  quizIdx = 0;
+  quizScore = {correct:0, total:0};
+  document.getElementById('vocabGrid').style.display = 'none';
+  document.getElementById('quizModeWrap').style.display = 'block';
+  renderQuizQuestion();
+}
+function endQuizMode(){
+  document.getElementById('vocabGrid').style.display = '';
+  document.getElementById('quizModeWrap').style.display = 'none';
+}
+function renderQuizQuestion(){
+  quizAnswered = false;
+  if(quizIdx >= quizOrder.length){
+    document.getElementById('quizProgress').textContent = `Xong! Điểm: ${quizScore.correct}/${quizScore.total}`;
+    document.getElementById('quizPlayBtn').style.display = 'none';
+    document.getElementById('quizOptions').innerHTML = '';
+    document.getElementById('quizFeedback').textContent = '';
+    document.getElementById('quizNextBtn').style.display = '';
+    document.getElementById('quizNextBtn').textContent = '🔁 Làm lại';
+    document.getElementById('quizNextBtn').onclick = startQuizMode;
+    return;
+  }
+  const word = vocab.find(w=>w.id===quizOrder[quizIdx]);
+  document.getElementById('quizPlayBtn').style.display = '';
+  document.getElementById('quizProgress').textContent = `Câu ${quizIdx+1}/${quizOrder.length} — Điểm: ${quizScore.correct}/${quizScore.total}`;
+  document.getElementById('quizPlayBtn').onclick = ()=> speak(word.hanzi, 0.8);
+  setTimeout(()=> speak(word.hanzi, 0.8), 200);
+
+  const others = vocab.filter(w=>w.id!==word.id);
+  const distractors = shuffleArr(others.map(w=>w.id)).slice(0,3).map(id=>others.find(w=>w.id===id));
+  const opts = shuffleArr([word, ...distractors]);
+  const optWrap = document.getElementById('quizOptions');
+  optWrap.innerHTML = '';
+  opts.forEach(opt=>{
+    const b = document.createElement('button');
+    b.className = 'choice-btn';
+    b.style.display = 'block';
+    b.style.width = '100%';
+    b.style.textAlign = 'left';
+    b.style.marginBottom = '8px';
+    b.textContent = opt.hanzi;
+    b.addEventListener('click', ()=>{
+      if(quizAnswered) return;
+      quizAnswered = true;
+      quizScore.total++;
+      const isCorrect = opt.id === word.id;
+      if(isCorrect) quizScore.correct++;
+      optWrap.querySelectorAll('.choice-btn').forEach(bb=>{
+        if(bb.textContent === word.hanzi) bb.classList.add('correct');
+        else if(bb === b) bb.classList.add('wrong');
+      });
+      const fb = document.getElementById('quizFeedback');
+      fb.textContent = isCorrect ? `✓ Chính xác! — ${word.pinyin} — ${word.meaning}` : `✗ Sai rồi. Đáp án: ${word.hanzi} (${word.pinyin}) — ${word.meaning}`;
+      fb.style.color = isCorrect ? '#2f7d32' : 'var(--red)';
+      document.getElementById('quizProgress').textContent = `Câu ${quizIdx+1}/${quizOrder.length} — Điểm: ${quizScore.correct}/${quizScore.total}`;
+      document.getElementById('quizNextBtn').style.display = '';
+    });
+    optWrap.appendChild(b);
+  });
+  document.getElementById('quizFeedback').textContent = '';
+  document.getElementById('quizNextBtn').style.display = 'none';
+  document.getElementById('quizNextBtn').textContent = 'Câu tiếp theo →';
+  document.getElementById('quizNextBtn').onclick = ()=>{ quizIdx++; renderQuizQuestion(); };
+}
+document.getElementById('btnCardMode').addEventListener('click', ()=>{
+  document.getElementById('btnCardMode').classList.add('mode-active');
+  document.getElementById('btnQuizMode').classList.remove('mode-active');
+  endQuizMode();
+});
+document.getElementById('btnQuizMode').addEventListener('click', ()=>{
+  document.getElementById('btnQuizMode').classList.add('mode-active');
+  document.getElementById('btnCardMode').classList.remove('mode-active');
+  startQuizMode();
+});
+
+/* =========================================================
+   MODAL PHÂN TÍCH CHỮ HÁN + HANZIWRITER
+========================================================= */
+let currentWriters = {};
+
+function openCharAnalysis(wordId){
+  const word = vocab.find(w=>w.id===wordId) || extraVocab.find(w=>w.id===wordId);
+  if(!word) return;
+  const uniqueChars = [...new Set(word.chars)];
+  document.getElementById('modalTitle').textContent = `🈶 Phân tích chữ — ${word.hanzi} (${word.pinyin})`;
+  const grid = document.getElementById('modalGrid');
+  grid.innerHTML = '';
+  currentWriters = {};
+
+  uniqueChars.forEach((ch, idx)=>{
+    const info = charDict[ch];
+    const key = ch + '_' + idx;
+    const block = document.createElement('div');
+    block.className = 'char-block';
+    if(!info){
+      block.innerHTML = `<div class="char-writer-row">
+        <div class="writer-target" id="w-${key}" style="display:flex;align-items:center;justify-content:center;font-size:2.4rem;font-family:'Noto Serif SC',serif;">${ch}</div>
+        <div class="char-info"><p><i>Chưa có dữ liệu phân tích cho chữ này trong charDict.</i></p></div>
+      </div>`;
+      grid.appendChild(block);
+      return;
+    }
+    block.innerHTML = `<div class="char-writer-row">
+        <div class="writer-target" id="w-${key}"></div>
+        <div class="char-info">
+          <dl>
+            <dt>部首 (Bộ thủ)</dt><dd>${info.r}</dd>
+            <dt>造字法</dt><dd>${info.f}</dd>
+            <dt>结构 & số nét</dt><dd>${info.s}</dd>
+            <dt>💡 Mẹo nhớ</dt><dd>${info.m}</dd>
+            <dt>4 từ ghép thông dụng</dt><dd>${info.c.join('、')}</dd>
+          </dl>
+          <button class="replay-btn" data-key="${key}">↻ Xem lại nét</button>
+        </div>
+      </div>`;
+    grid.appendChild(block);
+  });
+
+  document.getElementById('charModal').classList.add('show');
+
+  uniqueChars.forEach((ch, idx)=>{
+    if(!charDict[ch]) return;
+    const key = ch + '_' + idx;
+    setTimeout(()=>{
+      try{
+        const targetEl = document.getElementById('w-'+key);
+        const size = (targetEl && targetEl.clientWidth) ? targetEl.clientWidth : 110;
+        const pad = Math.max(4, Math.round(size * 0.055));
+        const writer = HanziWriter.create('w-'+key, ch, {
+          width: size, height: size, padding: pad,
+          strokeAnimationSpeed: 1, delayBetweenStrokes: 180,
+          showOutline: true,
+          charDataLoader: function(char, onComplete){
+            fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(char)}.json`)
+              .then(res=>{ if(!res.ok) throw new Error('no data'); return res.json(); })
+              .then(onComplete)
+              .catch(()=>{ onLoadFail(key, ch); });
+          },
+          onLoadCharDataError: function(){ onLoadFail(key, ch); }
+        });
+        currentWriters[key] = writer;
+        setTimeout(()=>{ try{ writer.animateCharacter(); }catch(e){} }, 80);
+      }catch(err){ onLoadFail(key, ch); }
+    }, idx * 350);
+  });
+
+  grid.querySelectorAll('.replay-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const key = btn.dataset.key;
+      const w = currentWriters[key];
+      if(w){ w.animateCharacter(); }
+    });
+  });
+}
+
+function onLoadFail(key, ch){
+  const el = document.getElementById('w-'+key);
+  if(el){
+    el.style.display = 'flex';
+    el.style.alignItems = 'center';
+    el.style.justifyContent = 'center';
+    el.style.fontSize = '2.4rem';
+    el.style.fontFamily = "'Noto Serif SC',serif";
+    el.textContent = ch;
+  }
+}
+
+document.getElementById('closeModalBtn').addEventListener('click', ()=>{
+  document.getElementById('charModal').classList.remove('show');
+});
+document.getElementById('charModal').addEventListener('click', (e)=>{
+  if(e.target.id === 'charModal') document.getElementById('charModal').classList.remove('show');
+});
+
+/* =========================================================
+   TIỆN ÍCH: trắc nghiệm chung (dùng cho nhiều bài tập có đáp án cố định)
+   items: [{q, options:[...], answer:<chuỗi đáp án đúng>, explain?, say?}]
+========================================================= */
+function renderMCList(wrapId, items, opts){
+  opts = opts || {};
+  const wrap = document.getElementById(wrapId);
+  wrap.innerHTML = '';
+  items.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    const sayBtn = item.say ? ` <button class="speak-btn">🔊 ${opts.sayLabel || 'Nghe'}</button>` : '';
+    div.innerHTML = `<div>${item.q}${sayBtn}</div>
+      ${item.img ? `<img src="${item.img}" alt="" style="max-width:100%;width:180px;border-radius:10px;border:1px solid var(--moss-200);margin:6px 0;">` : ''}
+      <div class="mc-opts"></div>
+      <div class="explain-box"></div>`;
+    wrap.appendChild(div);
+    if(item.say) div.querySelector('.speak-btn').addEventListener('click', ()=> speak(item.say, opts.rate || 0.85));
+    const optsWrap = div.querySelector('.mc-opts');
+    shuffleArr(item.options).forEach(opt=>{
+      const b = document.createElement('button');
+      b.className = 'choice-btn';
+      if(opts.block){ b.style.display = 'block'; b.style.width = '100%'; b.style.textAlign = 'left'; b.style.marginBottom = '6px'; }
+      b.textContent = opt;
+      b.addEventListener('click', ()=>{
+        optsWrap.querySelectorAll('.choice-btn').forEach(x=>x.classList.remove('selected'));
+        b.classList.add('selected');
+        div.dataset.selected = opt;
+      });
+      optsWrap.appendChild(b);
+    });
+  });
+}
+function checkMCList(wrapId, items, scoreId){
+  let correct = 0;
+  const divs = document.querySelectorAll('#'+wrapId+' > .ex-item');
+  items.forEach((item, idx)=>{
+    const div = divs[idx];
+    const sel = div.dataset.selected;
+    div.querySelectorAll('.choice-btn').forEach(b=>{
+      b.classList.remove('correct','wrong');
+      if(b.textContent === item.answer) b.classList.add('correct');
+      else if(b.textContent === sel) b.classList.add('wrong');
+    });
+    if(sel === item.answer) correct++;
+    const exp = div.querySelector('.explain-box');
+    exp.textContent = (sel === item.answer ? '✓ Đúng. ' : `✗ Đáp án đúng: ${item.answer}. `) + (item.explain || '');
+    exp.classList.add('show');
+  });
+  document.getElementById(scoreId).textContent = `Điểm: ${correct}/${items.length}`;
+}
+
+/* =========================================================
+   二、词语 — 词语活动 1 (6 câu mô tả)
+========================================================= */
+const wordAct1Items = [
+  {q:"(1) 因为兴趣（一般指不好的）相同而互相欣赏", answer:"臭味相投", options:["臭味相投","独一无二","洗耳恭听","总而言之"]},
+  {q:"(2) 特别爱说话", answer:"话匣子", options:["话匣子","肚子","比萨","文化"]},
+  {q:"(3) 找不到第二个一样的", answer:"独一无二", options:["独一无二","臭味相投","频繁","分别"]},
+  {q:"(4) 经常的；次数很多", answer:"频繁", options:["频繁","分别","代表","打开"]},
+  {q:"(5) 非常认真地听", answer:"洗耳恭听", options:["洗耳恭听","打开","总而言之","臭味相投"]},
+  {q:"(6) 各自", answer:"分别", options:["分别","代表","频繁","文化"]}
+];
+renderMCList('wordAct1', wordAct1Items);
+document.getElementById('checkWordAct1').addEventListener('click', ()=> checkMCList('wordAct1', wordAct1Items, 'wordAct1Score'));
+document.querySelectorAll('#panel-tab2 .compare-table .sp-btn').forEach(b=>{
+  b.addEventListener('click', ()=> speak(b.dataset.say, 0.8));
+});
+
+/* =========================================================
+   二、词语 — ⭐ BÀI TẬP ĐIỀN TỪ (17 câu)
+   Cặp quan hệ từ: nhiều chỗ trống "____"; chọn ở ô đầu, các vế sau tự hiện.
+========================================================= */
+const fillVocabItems = [
+  {sentence:"我____到家____给你打电话，别担心。", answer:"一……就……"},
+  {sentence:"中午没吃饭，现在____饿得咕咕叫。", answer:"肚子"},
+  {sentence:"这本小说太有意思了，我____看____想看。", answer:"越……越……"},
+  {sentence:"房间里太热了，请把窗户____吧。", answer:"打开"},
+  {sentence:"奶奶一见到孙子，就打开了____，说个不停。", answer:"话匣子"},
+  {sentence:"你有什么好办法？快说吧，我们____。", answer:"洗耳恭听"},
+  {sentence:"他是广州人，是地地道道的____，不太习惯北方的冬天。", answer:"南方人"},
+  {sentence:"很多____喜欢吃饺子和面条。", answer:"北方人"},
+  {sentence:"这家饭馆的菜____便宜____好吃，每天都有很多客人。", answer:"既/又……又……"},
+  {sentence:"老师让我们____谈谈自己的看法。", answer:"分别"},
+  {sentence:"这次比赛，她____我们学校参加。", answer:"代表"},
+  {sentence:"周末我们点个____吧，再加一杯可乐。", answer:"比萨"},
+  {sentence:"每个人的指纹都是____的。", answer:"独一无二"},
+  {sentence:"他们俩都爱打游戏、不爱学习，真是____。", answer:"臭味相投"},
+  {sentence:"学一门语言，也要了解那个国家的____。", answer:"文化"},
+  {sentence:"最近两个城市之间的交流越来越____。", answer:"频繁"},
+  {sentence:"____，这次旅行我们玩儿得非常开心。", answer:"总而言之"}
+];
+const fillVocabOptions = fillVocabItems.map(i=>i.answer);
+function fvPieces(ans){ return ans.replace(/^.*\//,'').split('……').filter(s=>s); }
+
+function renderFillVocab(){
+  const wrap = document.getElementById('fillVocabWrap');
+  wrap.innerHTML = '';
+  fillVocabItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    const parts = item.sentence.split('____');
+    const opts = shuffleArr(fillVocabOptions);
+    let optHtml = '<option value="">--Chọn từ--</option>' + opts.map(o=>`<option value="${o}">${o}</option>`).join('');
+    let html = `<span>${idx+1}. ${parts[0]}</span><select class="blank-select" data-idx="${idx}">${optHtml}</select>`;
+    for(let k=1;k<parts.length;k++){
+      if(k>1) html += `<span class="fv-mirror" data-k="${k-1}" style="color:var(--moss-800);font-weight:700;border-bottom:1.5px solid var(--moss-400);padding:0 6px;">＿＿</span>`;
+      html += `<span>${parts[k]}</span>`;
+    }
+    html += `<span class="explain-box" id="fillVocabExp${idx}"></span>`;
+    div.innerHTML = html;
+    const sel = div.querySelector('select');
+    sel.addEventListener('change', ()=>{
+      const pcs = fvPieces(sel.value);
+      div.querySelectorAll('.fv-mirror').forEach(m=>{
+        m.textContent = pcs[parseInt(m.dataset.k)] || '＿＿';
+      });
+    });
+    wrap.appendChild(div);
+  });
+}
+renderFillVocab();
+
+document.getElementById('checkFillVocab').addEventListener('click', ()=>{
+  let correct = 0;
+  fillVocabItems.forEach((item, idx)=>{
+    const sel = document.querySelector(`#fillVocabWrap select[data-idx="${idx}"]`);
+    const exp = document.getElementById('fillVocabExp'+idx);
+    if(sel.value === item.answer){
+      correct++;
+      sel.style.borderColor = '#5b9c5b';
+      exp.textContent = '✓ Đúng';
+      exp.style.color = '#2f7d32';
+    } else {
+      sel.style.borderColor = '#a83c34';
+      exp.textContent = `✗ Đáp án đúng: ${item.answer}`;
+      exp.style.color = '#a83c34';
+    }
+    exp.classList.add('show');
+  });
+  document.getElementById('fillVocabScore').textContent = `Điểm: ${correct}/${fillVocabItems.length}`;
+});
+
+/* =========================================================
+   三、语言点 — 关联词语 (3)
+========================================================= */
+// 语法活动 — xếp mảnh từ (bỏ dấu câu khi so sánh, chấp nhận nhiều trật tự đúng)
+const reorderItems = [
+  {q:"(1) 昨天小王回家告诉了妈妈，他买到了电影票。（一……就……）", tiles:["昨天","小王","一","回家","就","告诉了妈妈","他买到了电影票"],
+   accept:["昨天小王一回家就告诉了妈妈他买到了电影票","小王昨天一回家就告诉了妈妈他买到了电影票"], show:"昨天小王一回家就告诉了妈妈，他买到了电影票。"},
+  {q:"(2) 学校新建的图书馆很大，很漂亮。（既/又……又……）", tiles:["学校新建的","图书馆","既","大","又","漂亮"],
+   accept:["学校新建的图书馆既大又漂亮"], show:"学校新建的图书馆既大又漂亮。（也可以说：……又大又漂亮。）"},
+  {q:"(3) 学习汉语的时间长，汉语水平才会高。（越……越……）", tiles:["学习汉语的时间","越","长","汉语水平","就","越","高"],
+   accept:["学习汉语的时间越长汉语水平就越高"], show:"学习汉语的时间越长，汉语水平就越高。（也可以不用“就”：……越长，汉语水平越高。）"},
+  {q:"(4) 周末的时候，公园里有很多人。（一……就……）", tiles:["一","到周末","公园里","就","有很多人"],
+   accept:["一到周末公园里就有很多人","公园里一到周末就有很多人"], show:"一到周末，公园里就有很多人。（也可以说：公园里一到周末就有很多人。）"}
+];
+function renderReorder(){
+  const wrap = document.getElementById('reorderWrap');
+  wrap.innerHTML = '';
+  reorderItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.innerHTML = `<div>${item.q}</div>
+      <div class="tiles-wrap ro-answer" style="background:#fff;border:1.5px dashed var(--moss-300);"></div>
+      <div class="tiles-wrap ro-pool"></div>
+      <button class="btn small secondary ro-reset">↺ Xếp lại</button>
+      <div class="explain-box" id="roexp-${idx}"></div>`;
+    wrap.appendChild(div);
+    const pool = div.querySelector('.ro-pool');
+    const ans = div.querySelector('.ro-answer');
+    shuffleArr(item.tiles.map((t,i)=>i)).forEach(ti=>{
+      const t = document.createElement('span');
+      t.className = 'tile';
+      t.textContent = item.tiles[ti];
+      t.addEventListener('click', ()=>{
+        if(t.parentElement === pool) ans.appendChild(t); else pool.appendChild(t);
+      });
+      pool.appendChild(t);
+    });
+    div.querySelector('.ro-reset').addEventListener('click', ()=>{
+      ans.querySelectorAll('.tile').forEach(t=>pool.appendChild(t));
+      ans.style.borderColor = '';
+    });
+  });
+}
+renderReorder();
+document.getElementById('checkReorder').addEventListener('click', ()=>{
+  let correct = 0;
+  document.querySelectorAll('#reorderWrap > .ex-item').forEach((div, idx)=>{
+    const item = reorderItems[idx];
+    const ans = div.querySelector('.ro-answer');
+    const got = [...ans.querySelectorAll('.tile')].map(t=>t.textContent).join('');
+    const ok = item.accept.includes(got);
+    if(ok) correct++;
+    ans.style.borderColor = ok ? '#5b9c5b' : '#a83c34';
+    const exp = document.getElementById('roexp-'+idx);
+    exp.textContent = (ok ? '✓ Đúng. ' : '✗ Đáp án gợi ý: ') + item.show;
+    exp.classList.add('show');
+  });
+  document.getElementById('reorderScore').textContent = `Điểm: ${correct}/${reorderItems.length}`;
+});
+
+const grammarMCItems = [
+  {q:"(1) Câu nào đúng?", answer:"他既聪明又勤劳。", options:["他既聪明又勤劳。","既他聪明又勤劳。","他既聪明又他勤劳。","他聪明既又勤劳。"], explain:"既、又 là phó từ, đứng sau chủ ngữ, trước tính từ/động từ."},
+  {q:"(2) 我____看书____想睡觉。", answer:"一……就……", options:["一……就……","越……越……","既……又……","又……又……"], explain:"Hễ cầm sách lên đọc là buồn ngủ — một hành động vừa xảy ra thì hành động kia xảy ra ngay."},
+  {q:"(3) Câu nào đúng?", answer:"汉语越来越难了。", options:["汉语越来越难了。","汉语越来越很难了。","汉语越来越非常难了。","汉语越难越来越了。"], explain:"Sau 越来越 không dùng 很、非常."},
+  {q:"(4) 雨____下____大，我们没办法回家。", answer:"越……越……", options:["越……越……","一……就……","既……又……","又……就……"], explain:"Mưa càng lúc càng to — mức độ thay đổi theo hành động: 越下越大."},
+  {q:"(5) Câu nào đúng?", answer:"我一到家就给你打电话。", options:["我一到家就给你打电话。","我一到家给你打电话就。","一我到家就给你打电话。","我到家一就给你打电话。"], explain:"Chủ ngữ + 一 + V₁, (chủ ngữ) + 就 + V₂; không được bỏ 就."},
+  {q:"(6) Câu nào dùng 又……又…… tự nhiên nhất?", answer:"这家店的饺子又便宜又好吃。", options:["这家店的饺子又便宜又好吃。","这家店的饺子又好吃又很贵。","这家店又饺子又面条。","这家店的饺子又又好吃。"], explain:"又……又…… nối hai đặc điểm cùng chiều đánh giá (đều tốt); không nối danh từ."},
+  {q:"(7) “经济越发展，我们越应该重视环境保护” có nghĩa là:", answer:"Kinh tế càng phát triển, chúng ta càng nên coi trọng bảo vệ môi trường.", options:["Kinh tế càng phát triển, chúng ta càng nên coi trọng bảo vệ môi trường.","Kinh tế đã phát triển nên không cần bảo vệ môi trường.","Kinh tế vừa phát triển vừa bảo vệ môi trường.","Hễ kinh tế phát triển là môi trường bị phá hoại."], explain:"越A越B: B thay đổi theo mức độ của A."},
+  {q:"(8) Dịch: “Tớ vừa thích ăn món Pháp, vừa thích ăn món Trung Quốc.”", answer:"我既爱吃法国菜，又爱吃中国菜。", options:["我既爱吃法国菜，又爱吃中国菜。","我又爱法国菜又中国菜。","我既爱吃法国菜，就爱吃中国菜。","既我爱吃法国菜，又我爱吃中国菜。"], explain:"Câu trong bài khoá; sau 既/又 phải là động từ (爱吃), không nối thẳng danh từ."}
+];
+renderMCList('grammarMCWrap', grammarMCItems, {block:true});
+document.getElementById('checkGrammarMC').addEventListener('click', ()=> checkMCList('grammarMCWrap', grammarMCItems, 'grammarMCScore'));
+
+/* =========================================================
+   二、词语活动 2 (07-1) + 四、主课文 课文活动 1-3
+========================================================= */
+const wordAct2Items = [
+  {q:"(1)", say:"一说到这个话题，我就有一肚子话要说。",
+   answer:"Hễ nói đến chủ đề này là tôi có rất nhiều điều muốn nói.",
+   options:["Hễ nói đến chủ đề này là tôi có rất nhiều điều muốn nói.","Vừa nói đến chủ đề này là tôi đau bụng.","Tôi không muốn nói về chủ đề này."]},
+  {q:"(2)", say:"赵亮，平时越让你说，你越不愿意说，今天怎么打开了话匣子？",
+   answer:"Triệu Lượng, bình thường càng bảo cậu nói cậu càng không chịu nói, sao hôm nay lại nói nhiều thế?",
+   options:["Triệu Lượng, bình thường càng bảo cậu nói cậu càng không chịu nói, sao hôm nay lại nói nhiều thế?","Triệu Lượng, hôm nay sao cậu mở cái hộp ra thế?","Triệu Lượng, bình thường cậu nói rất nhiều, sao hôm nay im lặng thế?"]},
+  {q:"(3)", say:"我既爱吃法国菜，又爱吃中国菜，还爱吃比萨。",
+   answer:"Tôi vừa thích ăn món Pháp, vừa thích món Trung Quốc, lại còn thích pizza.",
+   options:["Tôi vừa thích ăn món Pháp, vừa thích món Trung Quốc, lại còn thích pizza.","Tôi chỉ thích ăn món Pháp, không thích pizza.","Tôi thích món Trung Quốc hơn món Pháp và pizza."]},
+  {q:"(4)", say:"东、西、南、北？赵亮，我怎么越听越糊涂？",
+   answer:"Đông, Tây, Nam, Bắc? Triệu Lượng, sao tôi càng nghe càng rối?",
+   options:["Đông, Tây, Nam, Bắc? Triệu Lượng, sao tôi càng nghe càng rối?","Đông, Tây, Nam, Bắc? Triệu Lượng, tôi nghe hiểu hết rồi.","Triệu Lượng, cậu đi hướng nào vậy?"]},
+  {q:"(5)", say:"我觉得我们既有很多不一样的地方，又有很多一样的地方。",
+   answer:"Tôi thấy chúng ta vừa có nhiều điểm khác nhau, lại vừa có nhiều điểm giống nhau.",
+   options:["Tôi thấy chúng ta vừa có nhiều điểm khác nhau, lại vừa có nhiều điểm giống nhau.","Tôi thấy chúng ta chẳng có điểm nào giống nhau.","Tôi thấy chúng ta sống ở nhiều nơi khác nhau."]},
+  {q:"(6)", say:"全世界的交流越来越频繁，我们对很多事的看法都差不多。",
+   answer:"Giao lưu toàn thế giới ngày càng thường xuyên, cách nhìn của chúng ta về nhiều chuyện đều gần giống nhau.",
+   options:["Giao lưu toàn thế giới ngày càng thường xuyên, cách nhìn của chúng ta về nhiều chuyện đều gần giống nhau.","Giao lưu toàn thế giới ngày càng ít, cách nhìn của chúng ta rất khác nhau.","Chúng ta thường xuyên đi du lịch khắp thế giới."]},
+  {q:"(7)", say:"艾玛真是越来越会说话了，不过，我们可不“臭”啊！",
+   answer:"Emma đúng là ngày càng khéo ăn nói, có điều chúng ta đâu có “thối”!",
+   options:["Emma đúng là ngày càng khéo ăn nói, có điều chúng ta đâu có “thối”!","Emma nói ngày càng nhiều, chúng ta thấy rất mệt.","Emma ngày càng biết nói tiếng Trung, nhưng còn nói sai."]}
+];
+renderMCList('wordAct2', wordAct2Items, {block:true, sayLabel:'Nghe (giọng tổng hợp)'});
+document.getElementById('checkWordAct2').addEventListener('click', ()=>{
+  checkMCList('wordAct2', wordAct2Items, 'wordAct2Score');
+  document.querySelectorAll('#wordAct2 > .ex-item').forEach((div, idx)=>{
+    div.querySelector('.explain-box').textContent += ` 原句：${wordAct2Items[idx].say}`;
+  });
+});
+
+const textQAItems = [
+  {q:"(1) 艾玛在公司实习认识的一个朋友最近常常说的一句话是什么？", answer:"“我们不一样。”",
+   options:["“我们不一样。”","“我们一样。”","“我们是好朋友。”","“我们洗耳恭听。”"]},
+  {q:"(2) 杰克觉得艾玛跟公司的朋友哪里不一样？", answer:"除了长得不一样，爱好和生活习惯也不一样。",
+   options:["除了长得不一样，爱好和生活习惯也不一样。","只是长得不一样。","语言和文化不一样。","她们对很多事的看法不一样。"]},
+  {q:"(3) 赵亮对什么话题有一肚子话要说？", answer:"他们四个人有什么不一样（“我们不一样”）这个话题。",
+   options:["他们四个人有什么不一样（“我们不一样”）这个话题。","吃比萨的话题。","在公司实习的话题。","运动的话题。"]},
+  {q:"(4) 为什么说他们四个人既有一样的地方，又有不一样的地方？", answer:"他们来自东、西、南、北，爱好和习惯不同；但都爱吃辣，对很多事的看法也差不多。",
+   options:["他们来自东、西、南、北，爱好和习惯不同；但都爱吃辣，对很多事的看法也差不多。","因为他们都是中国人。","因为他们都喜欢安静。","因为他们都在公司实习。"]},
+  {q:"(5) 谁不爱吃辣的？谁喜欢运动？", answer:"四个人都爱吃辣（没有人不爱吃辣）；杰克和赵亮喜欢运动。",
+   options:["四个人都爱吃辣（没有人不爱吃辣）；杰克和赵亮喜欢运动。","艾玛不爱吃辣；李梅喜欢运动。","杰克不爱吃辣；艾玛和李梅喜欢运动。","赵亮不爱吃辣；杰克喜欢运动。"]}
+];
+renderMCList('textQA', textQAItems, {block:true});
+document.getElementById('checkTextQA').addEventListener('click', ()=> checkMCList('textQA', textQAItems, 'textQAScore'));
+
+const choiceFillItems = [
+  {parts:["李梅是","人，赵亮是","人，他们的生活","上就有很多不一样的地方。"],
+   bank:["南方","习惯","北方"], answers:["南方","北方","习惯"]},
+  {parts:["虽然我们的语言和","不一样，但是全世界的","越来越","，我们对很多事的","都差不多。"],
+   bank:["文化","频繁","看法","交流"], answers:["文化","交流","频繁","看法"]},
+  {parts:["杰克、艾玛、李梅和赵亮，他们每个人都是","的，但是他们又有很多地方是一样的，这叫“","”。"],
+   bank:["臭味相投","独一无二"], answers:["独一无二","臭味相投"]}
+];
+function renderChoiceFill(){
+  const wrap = document.getElementById('choiceFillWrap');
+  wrap.innerHTML = '';
+  choiceFillItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    let html = `<div>(${idx+1}) ${item.parts[0]}`;
+    item.answers.forEach((_, bi)=>{
+      let optHtml = '<option value="">--选择--</option>' + item.bank.map(o=>`<option value="${o}">${o}</option>`).join('');
+      html += `<select class="blank-select" data-idx="${idx}" data-bi="${bi}">${optHtml}</select>${item.parts[bi+1]}`;
+    });
+    html += `</div><div class="tag-note">（${item.bank.join('、')}）</div><span class="explain-box" id="cfexp-${idx}"></span>`;
+    div.innerHTML = html;
+    wrap.appendChild(div);
+  });
+}
+renderChoiceFill();
+document.getElementById('checkChoiceFill').addEventListener('click', ()=>{
+  let correct = 0, total = 0;
+  choiceFillItems.forEach((item, idx)=>{
+    const div = document.querySelectorAll('#choiceFillWrap .ex-item')[idx];
+    const selects = div.querySelectorAll('select');
+    let allOk = true;
+    item.answers.forEach((ans, bi)=>{
+      total++;
+      if(selects[bi].value === ans){ correct++; selects[bi].style.borderColor = '#5b9c5b'; }
+      else { selects[bi].style.borderColor = '#a83c34'; allOk = false; }
+    });
+    const exp = document.getElementById('cfexp-'+idx);
+    exp.textContent = allOk ? '✓ Đúng' : `✗ Đáp án đúng: ${item.answers.join('、')}`;
+    exp.style.color = allOk ? '#2f7d32' : '#a83c34';
+    exp.classList.add('show');
+  });
+  document.getElementById('choiceFillScore').textContent = `Điểm: ${correct}/${total}`;
+});
+
+document.getElementById('courseAct3HintBtn').addEventListener('click', ()=>{
+  document.getElementById('courseAct3Hint').classList.toggle('show');
+});
+
+/* =========================================================
+   ⭐ 背诵 (主课文 / 副课文 / 拓展阅读)
+========================================================= */
+const recitationSets = {
+  main: { data: mainText, audio:'17-2', label:'Băng gốc 07-2 (toàn bài)' },
+  fu: { data: fuText, audio:'17-3', label:'Băng gốc 07-3 (toàn bài)' },
+  reading: { data: readingText, audio:'17-4', label:'Băng gốc 07-4' }
+};
+let activeRecKey = 'main';
+
+function setRecAudioTrack(code, label){
+  const a = document.getElementById('recAudio');
+  const warn = document.getElementById('recAudioMissing');
+  const row = document.getElementById('recAudioRow');
+  const labelEl = document.getElementById('recAudioLabel');
+  if(!code){
+    row.style.display = 'none';
+    return;
+  }
+  row.style.display = '';
+  a.style.display = '';
+  warn.style.display = 'none';
+  labelEl.textContent = `🎧 ${label}:`;
+  a.dataset.code = code;
+  warn.dataset.for = code;
+  a.src = `audio/${code}.mp3`;
+  a.load();
+}
+
+function renderMemorize(pct){
+  const wrap = document.getElementById('memorizeWrap');
+  wrap.innerHTML = '';
+  const data = recitationSets[activeRecKey].data;
+  data.forEach((line, idx)=>{
+    if(line.stage) return;
+    const clean = stripMarks(line.hanzi);
+    const div = document.createElement('div');
+    div.className = 'bi-line';
+    let chars = clean.split('').map((ch)=>{
+      const hide = Math.random()*100 < pct && !/[，。！？：；、""''（）()～\s\dA-Za-z《》“”‘’—…]/.test(ch);
+      if(hide){
+        return `<span class="reveal-word" data-ch="${ch}">${ch}</span>`;
+      }
+      return `<span>${ch}</span>`;
+    }).join('');
+    div.innerHTML = `<div class="speaker">${line.sp||''}</div><div>
+      <div class="hanzi">${chars} <button class="sp-btn" data-idx="${idx}">🔊</button></div>
+    </div>`;
+    wrap.appendChild(div);
+  });
+  wrap.querySelectorAll('.reveal-word').forEach(el=>{
+    el.addEventListener('click', ()=>{ el.classList.toggle('shown'); });
+  });
+  wrap.querySelectorAll('.sp-btn').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      const idx = b.dataset.idx;
+      const rate = parseFloat(document.getElementById('rateSelect').value);
+      speak(stripMarks(recitationSets[activeRecKey].data[idx].hanzi), rate);
+    });
+  });
+}
+
+document.getElementById('readAllBtn').addEventListener('click', ()=>{
+  const rate = parseFloat(document.getElementById('rateSelect').value);
+  const data = recitationSets[activeRecKey].data;
+  const fullText = data.filter(l=>!l.stage).map(l=>stripMarks(l.hanzi)).join('，');
+  speak(fullText, rate);
+});
+
+document.querySelectorAll('.hide-pct').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.hide-pct').forEach(b=>b.classList.remove('active-pct'));
+    btn.classList.add('active-pct');
+    renderMemorize(parseInt(btn.dataset.pct));
+  });
+});
+
+document.querySelectorAll('.subrec-nav button').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.subrec-nav button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    activeRecKey = btn.dataset.rec;
+    const set = recitationSets[activeRecKey];
+    setRecAudioTrack(set.audio, set.label);
+    document.querySelectorAll('.hide-pct').forEach(b=>b.classList.remove('active-pct'));
+    document.querySelector('.hide-pct[data-pct="0"]').classList.add('active-pct');
+    renderMemorize(0);
+    document.getElementById('dictationInput').value = '';
+    document.getElementById('dictationScore').textContent = '';
+    document.getElementById('dictationDiff').innerHTML = '';
+  });
+});
+
+renderMemorize(0);
+setRecAudioTrack(recitationSets.main.audio, recitationSets.main.label);
+
+document.getElementById('checkDictation').addEventListener('click', ()=>{
+  const data = recitationSets[activeRecKey].data;
+  const original = data.filter(l=>!l.stage).map(l=>stripMarks(l.hanzi)).join('');
+  const input = document.getElementById('dictationInput').value.replace(/\s+/g,'');
+  const maxLen = Math.max(original.length, input.length);
+  let html = '';
+  let matchCount = 0;
+  for(let i=0;i<maxLen;i++){
+    const oc = original[i];
+    const ic = input[i];
+    if(ic === undefined){
+      if(oc !== undefined) html += `<span class="diff-char diff-missing">${oc}</span>`;
+    } else if(oc === ic){
+      html += `<span class="diff-char diff-ok">${ic}</span>`;
+      matchCount++;
+    } else {
+      html += `<span class="diff-char diff-bad">${ic}</span>`;
+    }
+  }
+  const pct = original.length ? Math.round((matchCount/original.length)*100) : 0;
+  document.getElementById('dictationScore').textContent = `Độ chính xác: ${pct}% (${matchCount}/${original.length} chữ đúng vị trí)`;
+  document.getElementById('dictationDiff').innerHTML = html;
+});
+
+/* =========================================================
+   五、副课文 + 六、拓展练习
+========================================================= */
+renderCards('vocabGrid', vocab, vocabOrder, 'filterUnmastered');
+renderCards('fuVocabGrid', extraVocab, fuOrder, 'filterUnmasteredFu');
+renderCards('readVocabGrid', extraVocab, readOrder, 'filterUnmasteredRead');
+
+function renderFuText(){
+  const wrap = document.getElementById('fuTextWrap');
+  wrap.innerHTML = '';
+  fuText.forEach((line, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'bi-line';
+    const hanziHtml = line.hanzi.replace(/\{\{(.*?)\}\}/g, '<b style="color:var(--gold)">$1</b>');
+    div.innerHTML = `<div></div><div>
+      <div class="hanzi">${hanziHtml} <button class="sp-btn" data-idx="${idx}">🔊</button></div>
+      <div class="pinyin">${line.pinyin}</div>
+      <div class="vi">${line.vi}</div>
+    </div>`;
+    wrap.appendChild(div);
+  });
+  wrap.querySelectorAll('.sp-btn').forEach(b=>{
+    b.addEventListener('click', ()=> speak(stripMarks(fuText[b.dataset.idx].hanzi), 0.85));
+  });
+}
+renderFuText();
+document.getElementById('toggleHideHanziFu').addEventListener('change', e=>{
+  const w = document.getElementById('fuTextWrap');
+  w.classList.toggle('hide-hz', e.target.checked);
+  w.querySelectorAll('.hanzi.revealed').forEach(h=>h.classList.remove('revealed'));
+});
+document.getElementById('toggleHidePinyinFu').addEventListener('change', e=>{
+  document.getElementById('fuTextWrap').classList.toggle('hide-py', e.target.checked);
+});
+document.getElementById('toggleHideViFu').addEventListener('change', e=>{
+  document.getElementById('fuTextWrap').classList.toggle('hide-vi', e.target.checked);
+});
+
+const tfItems = [
+  {q:"(1) 艾玛最近在公司实习，有个朋友很奇怪。", answer:false, explain:"Sai — bài không nói người bạn đó kỳ lạ; mà là người bạn hay nói “她们不一样”, nên 艾玛觉得有些奇怪."},
+  {q:"(2) 艾玛的话引起了大家的兴趣，赵亮一说到这个话题，就像打开了话匣子。", answer:true, explain:"Đúng — 这个话题一下子引起了大家的兴趣……赵亮一说到这个话题，就像打开了话匣子。"},
+  {q:"(3) 李梅是南方人，赵亮是北方人，但是他们的饮食习惯一样。", answer:false, explain:"Sai — 他们的饮食习惯很不一样。"},
+  {q:"(4) 艾玛既爱吃法国菜，又爱吃中国菜，还爱吃比萨。", answer:true, explain:"Đúng — 艾玛从小就爱吃法国菜，来中国后又爱上了中国菜，而且她和杰克一样，也爱吃比萨。"},
+  {q:"(5) 赵亮用“东、西、南、北”说明他们四个人的不同。", answer:true, explain:"Đúng — 他认为，可以用“东、西、南、北”来说明他们的不同。"},
+  {q:"(6) 艾玛用“臭味相投”形容他们四个人的关系。", answer:true, explain:"Đúng — 艾玛开玩笑说，这就叫“臭味相投”。"}
+];
+function renderTF(){
+  const wrap = document.getElementById('tfWrap');
+  wrap.innerHTML = '';
+  tfItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.innerHTML = `<div>${item.q}</div>
+      <div>
+        <button class="choice-btn" data-val="true">对</button>
+        <button class="choice-btn" data-val="false">错</button>
+      </div>
+      <div class="explain-box" id="tfexp-${idx}">${item.explain}</div>`;
+    wrap.appendChild(div);
+    div.querySelectorAll('.choice-btn').forEach(b=>{
+      b.addEventListener('click', ()=>{
+        div.querySelectorAll('.choice-btn').forEach(x=>x.classList.remove('selected'));
+        b.classList.add('selected');
+        div.dataset.selected = b.dataset.val;
+      });
+    });
+  });
+}
+renderTF();
+document.getElementById('checkTF').addEventListener('click', ()=>{
+  let correct = 0;
+  tfItems.forEach((item, idx)=>{
+    const div = document.querySelectorAll('#tfWrap .ex-item')[idx];
+    const sel = div.dataset.selected;
+    const isCorrect = (sel === String(item.answer));
+    div.querySelectorAll('.choice-btn').forEach(b=>{
+      if((b.dataset.val === 'true') === item.answer) b.classList.add('correct');
+      else if(b.dataset.val === sel) b.classList.add('wrong');
+    });
+    if(isCorrect) correct++;
+    document.getElementById('tfexp-'+idx).classList.add('show');
+  });
+  document.getElementById('tfScore').textContent = `Điểm: ${correct}/${tfItems.length}`;
+});
+
+const dictFillItems = [
+  {parts:["赵亮一说到这个（","），就像打开了（","）。"], answers:["话题","话匣子"], audio:"赵亮一说到这个话题，就像打开了话匣子。"},
+  {parts:["李梅是南方人，赵亮是北方人，（","）习惯很不一样，可以分别（","）南和北。"], answers:["饮食","代表"], audio:"李梅是南方人，赵亮是北方人，饮食习惯很不一样，可以分别代表南和北。"},
+  {parts:["李梅（","）说，他们既有不一样的地方，又有一样的地方。杰克完全同意赵亮的看法，虽然大家的语言和文化存在（","），但是目前全世界的交流越来越频繁，大家对许多事情的看法都差不多。"], answers:["补充","差异"], audio:"李梅补充说，他们既有不一样的地方，又有一样的地方。杰克完全同意赵亮的看法，虽然大家的语言和文化存在差异，但是目前全世界的交流越来越频繁，大家对许多事情的看法都差不多。"}
+];
+function renderDictFill(){
+  const wrap = document.getElementById('dictFillWrap');
+  wrap.innerHTML = '';
+  dictFillItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    let bodyHtml = item.parts[0];
+    item.answers.forEach((ans, k)=>{
+      bodyHtml += `<input type="text" maxlength="8" class="blank-select" style="width:80px" data-k="${k}"/>` + item.parts[k+1];
+    });
+    div.innerHTML = `<div>(${idx+1}) <button class="speak-btn" data-say="${item.audio}">🔊 Nghe câu</button></div>
+      <div style="margin-top:6px;">${bodyHtml}</div>
+      <div class="explain-box" id="dfexp-${idx}"></div>`;
+    wrap.appendChild(div);
+    div.querySelector('.speak-btn').addEventListener('click', ()=> speak(item.audio, 0.8));
+  });
+}
+renderDictFill();
+document.getElementById('checkDictFill').addEventListener('click', ()=>{
+  let correct = 0, total = 0;
+  dictFillItems.forEach((item, idx)=>{
+    const div = document.querySelectorAll('#dictFillWrap .ex-item')[idx];
+    const inputs = div.querySelectorAll('input');
+    item.answers.forEach((ans, k)=>{
+      total++;
+      const val = inputs[k].value.trim();
+      if(val === ans){ correct++; inputs[k].style.borderColor = '#5b9c5b'; }
+      else inputs[k].style.borderColor = '#a83c34';
+    });
+    document.getElementById('dfexp-'+idx).textContent = `Đáp án: ${item.answers.join('、')}`;
+    document.getElementById('dfexp-'+idx).classList.add('show');
+  });
+  document.getElementById('dictFillScore').textContent = `Điểm: ${correct}/${total}`;
+});
+
+function renderReading(){
+  const wrap = document.getElementById('readingWrap');
+  wrap.innerHTML = '';
+  readingText.forEach((line, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'bi-line';
+    const hanziHtml = line.hanzi.replace(/\{\{(.*?)\}\}/g, '<b style="color:var(--gold)">$1</b>');
+    div.innerHTML = `<div></div><div>
+      <div class="hanzi">${hanziHtml} <button class="sp-btn" data-idx="${idx}">🔊</button></div>
+      <div class="pinyin">${line.pinyin}</div>
+      <div class="vi">${line.vi}</div>
+    </div>`;
+    wrap.appendChild(div);
+  });
+  wrap.querySelectorAll('.sp-btn').forEach(b=>{
+    b.addEventListener('click', ()=> speak(stripMarks(readingText[b.dataset.idx].hanzi), 0.85));
+  });
+}
+renderReading();
+document.getElementById('readAllReading').addEventListener('click', ()=>{
+  speak(readingText.map(l=>stripMarks(l.hanzi)).join(''), 0.85);
+});
+document.getElementById('toggleHideHanziReading').addEventListener('change', e=>{
+  const w = document.getElementById('readingWrap');
+  w.classList.toggle('hide-hz', e.target.checked);
+  w.querySelectorAll('.hanzi.revealed').forEach(h=>h.classList.remove('revealed'));
+});
+document.getElementById('toggleHidePinyinReading').addEventListener('change', e=>{
+  document.getElementById('readingWrap').classList.toggle('hide-py', e.target.checked);
+});
+document.getElementById('toggleHideViReading').addEventListener('change', e=>{
+  document.getElementById('readingWrap').classList.toggle('hide-vi', e.target.checked);
+});
+
+const listenQItems = [
+  {q:"(1) 杰克和艾玛对中国的馒头有什么不同的看法？", say:"杰克认为，馒头白白的，很好看，但是吃起来只有天然的香味。不过，艾玛却很喜欢，她觉得馒头的香味跟面包不一样。",
+   answer:"杰克觉得馒头好看，但吃起来只有天然的香味；艾玛却很喜欢，觉得馒头的香味跟面包不一样。", options:["杰克觉得馒头好看，但吃起来只有天然的香味；艾玛却很喜欢，觉得馒头的香味跟面包不一样。","杰克很喜欢馒头，艾玛觉得馒头不好看。","他们都不喜欢吃馒头，只喜欢面包。","他们都觉得馒头比面包香。"]},
+  {q:"(2) 做馒头和面包有什么一样和不一样的地方？", say:"馒头和面包都要先经过发酵，然后加热。面包是烤出来的，温度一般在200度左右；馒头是蒸熟的，温度只需要100度左右。",
+   answer:"都要先发酵再加热；面包是烤的（约200度），可以加盐、糖、芝士，馒头是蒸的（约100度），不放盐也不放糖。", options:["都要先发酵再加热；面包是烤的（约200度），可以加盐、糖、芝士，馒头是蒸的（约100度），不放盐也不放糖。","都是烤出来的，温度都是200度左右。","面包要发酵，馒头不用发酵。","馒头要加芝士，面包不放盐也不放糖。"]},
+  {q:"(3) 烤面包的时候会出现美拉德反应，是什么意思？", say:"面包在烤的时候，会出现美拉德反应，所以面包才会那么香。",
+   answer:"面包在烤的时候发生的一种变化，所以面包才会那么香（皮的颜色也好看）。", options:["面包在烤的时候发生的一种变化，所以面包才会那么香（皮的颜色也好看）。","面包发酵的时候变大了。","馒头蒸熟以后变白了、变软了。","面包放的时间长了会变坏。"], explain:"Bổ sung kiến thức (ngoài sách): phản ứng Maillard là phản ứng giữa đường và protein khi gặp nhiệt độ cao, làm thực phẩm có màu nâu và mùi thơm đặc trưng."},
+  {q:"(4) 烤好的面包再多烤几次会怎么样？", say:"要是你将烤过的面包多烤几次的话，烤的次数越多，面包的营养就会越少。",
+   answer:"烤的次数越多，面包的营养就越少。", options:["烤的次数越多，面包的营养就越少。","烤的次数越多，面包越有营养。","面包会越来越软。","面包的热量会变低。"]}
+];
+renderMCList('listenQWrap', listenQItems, {block:true, sayLabel:'Nghe đoạn liên quan'});
+document.getElementById('checkListenQ').addEventListener('click', ()=> checkMCList('listenQWrap', listenQItems, 'listenQScore'));
+
+const speakActItems = [
+  {q:"(1) 杰克认为馒头怎么样？", words:"白白的、好看、天然、香味", hint:"杰克认为，馒头白白的，很好看，但是吃起来只有天然的香味。"},
+  {q:"(2) 馒头和面包在做法方面，既有一致的地方，又有不同的地方。你可不可以说说看？", words:"发酵、加热、烤、美拉德效应（反应）、蒸", hint:"馒头和面包都要先经过发酵，然后加热。不同的是，面包是烤出来的，温度一般在200度左右，烤的时候会出现美拉德反应，所以特别香；馒头是蒸熟的，温度只要100度左右，既不放盐也不放糖。"},
+  {q:"(3) 馒头和面包的营养怎么样？", words:"热量、脂肪、越……越……", hint:"面包的热量比馒头高，有的面包中脂肪可以达到25%以上；而且面包烤的次数越多，营养就越少。馒头的热量不高，营养价值似乎也比面包高一点儿。"}
+];
+function renderSpeakAct(){
+  const wrap = document.getElementById('speakActWrap');
+  wrap.innerHTML = '';
+  speakActItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.innerHTML = `<div>${item.q}</div>
+      <div class="tag-note">Từ gợi ý: ${item.words}</div>
+      <textarea class="answer-box" placeholder="Viết/nói câu trả lời của bạn..."></textarea>
+      <button class="btn small secondary" data-hint="${idx}">👁 Xem gợi ý đáp án</button>
+      <div class="hint-box" id="sahint-${idx}">${item.hint}</div>`;
+    wrap.appendChild(div);
+    div.querySelector('[data-hint]').addEventListener('click', ()=>{
+      document.getElementById('sahint-'+idx).classList.toggle('show');
+    });
+  });
+}
+renderSpeakAct();
+
+/* =========================================================
+   ⭐ 造句 — Đặt câu với từ mới (3 câu/từ: 1 câu trong sách + 2 câu giao tiếp HSK4)
+   src: nơi lấy câu trong sách (null = câu tự soạn)
+========================================================= */
+const zaojuData = [
+  {w:1, items:[
+    {src:"主课文", vi:"Hễ nói đến chủ đề này là tớ có cả bụng chuyện muốn nói.", zh:"{{一}}说到这个话题，我{{就}}有一肚子话要说。", py:"Yì shuōdào zhège huàtí, wǒ jiù yǒu yí dùzi huà yào shuō."},
+    {src:null, vi:"Hễ đến mùa hè là tôi không muốn ra ngoài.", zh:"{{一}}到夏天，我{{就}}不想出门。", py:"Yí dào xiàtiān, wǒ jiù bù xiǎng chū mén."},
+    {src:null, vi:"Tan học xong là mình về nhà ngay, không đi chơi đâu.", zh:"我{{一}}下课{{就}}回家，不出去玩儿。", py:"Wǒ yí xià kè jiù huí jiā, bù chūqù wánr."}
+  ]},
+  {w:2, items:[
+    {src:"主课文", vi:"Hễ nói đến chủ đề này là tớ có cả bụng chuyện muốn nói.", zh:"一说到这个话题，我就有一{{肚子}}话要说。", py:"Yì shuōdào zhège huàtí, wǒ jiù yǒu yí dùzi huà yào shuō."},
+    {src:null, vi:"Hôm qua ăn đồ lạnh nhiều quá, bụng tôi hơi đau.", zh:"昨天吃了太多凉的东西，我{{肚子}}有点儿疼。", py:"Zuótiān chīle tài duō liáng de dōngxi, wǒ dùzi yǒudiǎnr téng."},
+    {src:null, vi:"Bụng đói rồi, chúng ta đi ăn gì đó đi.", zh:"{{肚子}}饿了，我们去吃点儿东西吧。", py:"Dùzi è le, wǒmen qù chī diǎnr dōngxi ba."}
+  ]},
+  {w:3, items:[
+    {src:"主课文", vi:"Đông, Tây, Nam, Bắc? Sao tớ càng nghe càng rối thế này.", zh:"东、西、南、北？我怎么{{越}}听{{越}}糊涂。", py:"Dōng, xī, nán, běi? Wǒ zěnme yuè tīng yuè hútu."},
+    {src:null, vi:"Tiếng Trung càng học càng thấy thú vị.", zh:"汉语{{越}}学{{越}}有意思。", py:"Hànyǔ yuè xué yuè yǒu yìsi."},
+    {src:null, vi:"Thời tiết càng ngày càng lạnh, nhớ mặc thêm áo nhé.", zh:"天气{{越来越}}冷了，记得多穿点儿衣服。", py:"Tiānqì yuèláiyuè lěng le, jìde duō chuān diǎnr yīfu."}
+  ]},
+  {w:4, items:[
+    {src:"主课文", vi:"Bình thường càng bảo cậu nói cậu càng không chịu, sao hôm nay lại mở “hộp chuyện” ra thế?", zh:"平时越让你说，你越不愿意说，今天怎么{{打开}}了话匣子？", py:"Píngshí yuè ràng nǐ shuō, nǐ yuè bú yuànyì shuō, jīntiān zěnme dǎkāile huàxiázi?"},
+    {src:null, vi:"Các em mở sách ra trang 75.", zh:"同学们，请{{打开}}课本，翻到第75页。", py:"Tóngxuémen, qǐng dǎkāi kèběn, fāndào dì qīshíwǔ yè."},
+    {src:null, vi:"Trong phòng nóng quá, mở cửa sổ ra được không?", zh:"房间里太热了，可以{{打开}}窗户吗？", py:"Fángjiān li tài rè le, kěyǐ dǎkāi chuānghu ma?"}
+  ]},
+  {w:5, items:[
+    {src:"副课文", vi:"Triệu Lượng hễ nói đến chủ đề này là như mở “hộp chuyện”.", zh:"赵亮一说到这个话题，就像打开了{{话匣子}}。", py:"Zhào Liàng yì shuōdào zhège huàtí, jiù xiàng dǎkāile huàxiázi."},
+    {src:null, vi:"Ông tôi vừa uống chút rượu là bắt đầu nói không ngừng.", zh:"我爷爷一喝点儿酒，就打开了{{话匣子}}。", py:"Wǒ yéye yì hē diǎnr jiǔ, jiù dǎkāile huàxiázi."},
+    {src:null, vi:"Cô ấy là một người rất nói nhiều, đi đâu cũng có chuyện để kể.", zh:"她是个{{话匣子}}，走到哪儿都有话说。", py:"Tā shì ge huàxiázi, zǒudào nǎr dōu yǒu huà shuō."}
+  ]},
+  {w:6, items:[
+    {src:"主课文", vi:"Triệu Lượng, cậu nói mau đi, bọn tớ xin rửa tai lắng nghe.", zh:"赵亮，你快说，我们{{洗耳恭听}}。", py:"Zhào Liàng, nǐ kuài shuō, wǒmen xǐ'ěr-gōngtīng."},
+    {src:null, vi:"Anh có ý kiến hay gì cứ nói, chúng tôi xin chăm chú lắng nghe.", zh:"你有什么好意见就说吧，我们{{洗耳恭听}}。", py:"Nǐ yǒu shénme hǎo yìjiàn jiù shuō ba, wǒmen xǐ'ěr-gōngtīng."},
+    {src:null, vi:"Thầy giảng bài, cả lớp đều kính cẩn lắng nghe.", zh:"老师讲课的时候，同学们都{{洗耳恭听}}。", py:"Lǎoshī jiǎng kè de shíhou, tóngxuémen dōu xǐ'ěr-gōngtīng."}
+  ]},
+  {w:7, items:[
+    {src:"主课文", vi:"Tớ là người miền Nam, Triệu Lượng là người miền Bắc.", zh:"我是{{南方人}}，赵亮是北方人。", py:"Wǒ shì nánfāngrén, Zhào Liàng shì běifāngrén."},
+    {src:null, vi:"Nhiều người miền Nam thích ăn cơm hơn ăn mì.", zh:"很多{{南方人}}比起面条更喜欢吃米饭。", py:"Hěn duō nánfāngrén bǐqǐ miàntiáo gèng xǐhuan chī mǐfàn."},
+    {src:null, vi:"Là người miền Nam, tôi chưa từng thấy tuyết.", zh:"我是{{南方人}}，从来没见过雪。", py:"Wǒ shì nánfāngrén, cónglái méi jiànguo xuě."}
+  ]},
+  {w:8, items:[
+    {src:"主课文", vi:"Tớ là người miền Nam, Triệu Lượng là người miền Bắc, thói quen sinh hoạt có nhiều chỗ khác nhau.", zh:"我是南方人，赵亮是{{北方人}}，生活习惯上就有很多不一样的地方。", py:"Wǒ shì nánfāngrén, Zhào Liàng shì běifāngrén, shēnghuó xíguàn shang jiù yǒu hěn duō bù yíyàng de dìfang."},
+    {src:null, vi:"Người miền Bắc Tết thường ăn sủi cảo.", zh:"{{北方人}}过春节的时候一般吃饺子。", py:"Běifāngrén guò Chūnjié de shíhou yìbān chī jiǎozi."},
+    {src:null, vi:"Anh ấy là người miền Bắc, nói chuyện rất thẳng thắn.", zh:"他是{{北方人}}，说话很直接。", py:"Tā shì běifāngrén, shuōhuà hěn zhíjiē."}
+  ]},
+  {w:9, items:[
+    {src:"主课文", vi:"Tớ vừa thích ăn món Pháp, vừa thích ăn món Trung Quốc, lại còn thích pizza.", zh:"我{{既}}爱吃法国菜，{{又}}爱吃中国菜，还爱吃比萨。", py:"Wǒ jì ài chī Fǎguó cài, yòu ài chī Zhōngguó cài, hái ài chī bǐsà."},
+    {src:null, vi:"Căn phòng này vừa sáng vừa yên tĩnh, tôi rất thích.", zh:"这个房间{{又}}亮{{又}}安静，我很喜欢。", py:"Zhège fángjiān yòu liàng yòu ānjìng, wǒ hěn xǐhuan."},
+    {src:null, vi:"Đi xe đạp vừa rèn luyện sức khoẻ, vừa bảo vệ môi trường.", zh:"骑自行车{{既}}能锻炼身体，{{又}}能保护环境。", py:"Qí zìxíngchē jì néng duànliàn shēntǐ, yòu néng bǎohù huánjìng."}
+  ]},
+  {w:10, items:[
+    {src:"主课文", vi:"Tớ và Lý Mai vừa có thể lần lượt đại diện cho Nam và Bắc, lại có thể cùng đại diện cho phương Đông.", zh:"我和李梅既可以{{分别}}代表南、北，又可以一起代表东。", py:"Wǒ hé Lǐ Méi jì kěyǐ fēnbié dàibiǎo nán, běi, yòu kěyǐ yìqǐ dàibiǎo dōng."},
+    {src:null, vi:"Hai anh em lần lượt học ở Bắc Kinh và Thượng Hải.", zh:"兄弟俩{{分别}}在北京和上海上大学。", py:"Xiōngdì liǎ fēnbié zài Běijīng hé Shànghǎi shàng dàxué."},
+    {src:null, vi:"Mời mọi người lần lượt nói ý kiến của mình.", zh:"请大家{{分别}}谈谈自己的看法。", py:"Qǐng dàjiā fēnbié tántan zìjǐ de kànfǎ."}
+  ]},
+  {w:11, items:[
+    {src:"主课文", vi:"Trung Quốc ở phương Đông, Triệu Lượng và tớ là người Trung Quốc, có thể đại diện cho phương Đông.", zh:"中国在东方，赵亮和我是中国人，可以{{代表}}东。", py:"Zhōngguó zài dōngfāng, Zhào Liàng hé wǒ shì Zhōngguó rén, kěyǐ dàibiǎo dōng."},
+    {src:null, vi:"Tôi chỉ đại diện cho bản thân, không đại diện cho công ty.", zh:"我只{{代表}}自己，不{{代表}}公司。", py:"Wǒ zhǐ dàibiǎo zìjǐ, bú dàibiǎo gōngsī."},
+    {src:null, vi:"Màu đỏ ở Trung Quốc tượng trưng cho may mắn.", zh:"红色在中国{{代表}}吉利。", py:"Hóngsè zài Zhōngguó dàibiǎo jílì."}
+  ]},
+  {w:12, items:[
+    {src:"主课文", vi:"Tớ thích ăn pizza, Emma thích ăn món Pháp.", zh:"我爱吃{{比萨}}，艾玛爱吃法国菜。", py:"Wǒ ài chī bǐsà, Àimǎ ài chī Fǎguó cài."},
+    {src:null, vi:"Tối nay lười nấu cơm quá, gọi một cái pizza đi.", zh:"今天晚上不想做饭，点个{{比萨}}吧。", py:"Jīntiān wǎnshang bù xiǎng zuò fàn, diǎn ge bǐsà ba."},
+    {src:null, vi:"Pizza của tiệm này nhiều phô mai, rất ngon.", zh:"这家店的{{比萨}}芝士很多，特别好吃。", py:"Zhè jiā diàn de bǐsà zhīshì hěn duō, tèbié hǎochī."}
+  ]},
+  {w:13, items:[
+    {src:"主课文", vi:"Xem ra thế này thì mỗi người chúng ta đều là độc nhất vô nhị.", zh:"这么看来，我们每个人都是{{独一无二}}的。", py:"Zhème kànlái, wǒmen měi ge rén dōu shì dúyī-wú'èr de."},
+    {src:null, vi:"Món quà này là mẹ tự tay làm, độc nhất vô nhị.", zh:"这个礼物是妈妈亲手做的，{{独一无二}}。", py:"Zhège lǐwù shì māma qīnshǒu zuò de, dúyī-wú'èr."},
+    {src:null, vi:"Trong lòng tôi, cậu là người bạn có một không hai.", zh:"在我心里，你是{{独一无二}}的好朋友。", py:"Zài wǒ xīnli, nǐ shì dúyī-wú'èr de hǎo péngyou."}
+  ]},
+  {w:14, items:[
+    {src:"主课文", vi:"Tớ nhớ ra một thành ngữ, gọi là “xú vị tương đầu”, nói chính là bốn chúng mình nhỉ?", zh:"我想起了一个成语，叫“{{臭味相投}}”，说的就是我们四个人吧？", py:"Wǒ xiǎngqǐle yí ge chéngyǔ, jiào “chòuwèi-xiāngtóu”, shuō de jiù shì wǒmen sì ge rén ba?"},
+    {src:null, vi:"Hai đứa nó đều lười học, thích chơi game, đúng là cá mè một lứa.", zh:"他们俩都不爱学习，只爱打游戏，真是{{臭味相投}}。", py:"Tāmen liǎ dōu bú ài xuéxí, zhǐ ài dǎ yóuxì, zhēn shì chòuwèi-xiāngtóu."},
+    {src:null, vi:"Chúng tôi đều mê bóng đá, vừa gặp đã hợp nhau ngay (nói đùa).", zh:"我们都是足球迷，一见面就{{臭味相投}}了。", py:"Wǒmen dōu shì zúqiú mí, yí jiànmiàn jiù chòuwèi-xiāngtóu le."}
+  ]},
+  {w:15, items:[
+    {src:"主课文", vi:"Tuy ngôn ngữ và văn hoá của chúng ta khác nhau…", zh:"虽然我们的语言和{{文化}}不一样……", py:"Suīrán wǒmen de yǔyán hé wénhuà bù yíyàng……"},
+    {src:null, vi:"Học tiếng Trung, tôi cũng rất hứng thú với văn hoá Trung Quốc.", zh:"学汉语以后，我对中国{{文化}}也很感兴趣。", py:"Xué Hànyǔ yǐhòu, wǒ duì Zhōngguó wénhuà yě hěn gǎn xìngqù."},
+    {src:null, vi:"Văn hoá ẩm thực của mỗi nước đều khác nhau.", zh:"每个国家的饮食{{文化}}都不一样。", py:"Měi ge guójiā de yǐnshí wénhuà dōu bù yíyàng."}
+  ]},
+  {w:16, items:[
+    {src:"主课文", vi:"Giao lưu trên toàn thế giới ngày càng thường xuyên.", zh:"全世界的交流越来越{{频繁}}。", py:"Quán shìjiè de jiāoliú yuèláiyuè pínfán."},
+    {src:null, vi:"Gần đây anh ấy đi công tác rất thường xuyên, ít khi ở nhà.", zh:"他最近出差很{{频繁}}，很少在家。", py:"Tā zuìjìn chūchāi hěn pínfán, hěn shǎo zài jiā."},
+    {src:null, vi:"Hoạt động của câu lạc bộ này rất thường xuyên, mỗi tuần đều có.", zh:"这个俱乐部活动{{频繁}}，每个星期都有。", py:"Zhège jùlèbù huódòng pínfán, měi ge xīngqī dōu yǒu."}
+  ]},
+  {w:17, items:[
+    {src:"主课文", vi:"Tóm lại một câu: chúng ta vừa khác nhau lại vừa giống nhau.", zh:"{{总而言之}}一句话，我们既不一样又一样。", py:"Zǒng'éryánzhī yí jù huà, wǒmen jì bù yíyàng yòu yíyàng."},
+    {src:null, vi:"Tóm lại, chuyến du lịch lần này chúng tôi chơi rất vui.", zh:"{{总而言之}}，这次旅行我们玩儿得很开心。", py:"Zǒng'éryánzhī, zhè cì lǚxíng wǒmen wánr de hěn kāixīn."},
+    {src:null, vi:"Tóm lại, học ngoại ngữ phải luyện tập mỗi ngày.", zh:"{{总而言之}}，学外语要每天练习。", py:"Zǒng'éryánzhī, xué wàiyǔ yào měi tiān liànxí."}
+  ]}
+];
+
+let zjMixed = false;   // true = trộn tất cả câu, không nhóm theo từ
+let zjOrder = [];
+
+function zjItemHtml(it, key, num, wordHint){
+  const zhHtml = it.zh.replace(/\{\{(.+?)\}\}/g, '<b>$1</b>');
+  const badge = it.src ? `<span class="src-badge book">📖 ${it.src}</span>` : `<span class="src-badge">💬 Giao tiếp</span>`;
+  return `<div class="zj-item${it.src ? ' is-book' : ''}">
+    <div class="zj-vi"><span class="zj-num">${num}.</span>${it.vi} ${badge}${wordHint ? ` <span class="zj-hint">— dùng từ: <b>${wordHint}</b></span>` : ''}</div>
+    <input class="zj-input" type="text" placeholder="Viết câu tiếng Trung…" autocomplete="off">
+    <div class="zj-row"><button class="btn small secondary zj-toggle" data-key="${key}">👁 Đáp án</button></div>
+    <div class="zj-ans" id="zj-ans-${key}">
+      <div class="zj-zh">${zhHtml} <button class="sp-btn" data-say="${stripMarks(it.zh)}" title="Nghe">🔊</button></div>
+      <div class="pinyin">${it.py}</div>
+    </div>
+  </div>`;
+}
+
+function renderZaoju(){
+  const wrap = document.getElementById('zaojuWrap');
+  const filter = document.getElementById('zjWordFilter').value;
+  let html = '';
+  if(zjMixed){
+    zjOrder.forEach((ref, i)=>{
+      const g = zaojuData[ref.g];
+      if(filter !== 'all' && String(g.w) !== filter) return;
+      const w = vocab.find(v=>v.id===g.w);
+      html += zjItemHtml(g.items[ref.i], `${ref.g}-${ref.i}`, i+1, w.hanzi);
+    });
+  } else {
+    zaojuData.forEach((g, gi)=>{
+      if(filter !== 'all' && String(g.w) !== filter) return;
+      const w = vocab.find(v=>v.id===g.w);
+      html += `<div class="zj-word">
+        <div class="zj-head"><span class="zj-hz">${w.hanzi}</span><span class="pinyin">${w.pinyin}</span><span class="zj-mean">— ${w.meaning}</span>
+          <button class="sp-btn" data-say="${w.hanzi}" title="Nghe">🔊</button></div>
+        ${g.items.map((it, ii)=> zjItemHtml(it, `${gi}-${ii}`, ii+1, null)).join('')}
+      </div>`;
+    });
+  }
+  wrap.innerHTML = html;
+}
+
+(function initZaoju(){
+  const sel = document.getElementById('zjWordFilter');
+  sel.innerHTML = '<option value="all">Tất cả (' + zaojuData.length + ' từ)</option>' +
+    zaojuData.map(g=>{ const w = vocab.find(v=>v.id===g.w); return `<option value="${g.w}">${g.w}. ${w.hanzi}</option>`; }).join('');
+  sel.addEventListener('change', renderZaoju);
+  document.getElementById('zjHideBook').addEventListener('change', e=>{
+    document.getElementById('zaojuWrap').classList.toggle('zj-hide-book', e.target.checked);
+  });
+  document.getElementById('zjShowAll').addEventListener('click', ()=>{
+    document.querySelectorAll('#zaojuWrap .zj-ans').forEach(a=>a.classList.add('show'));
+  });
+  document.getElementById('zjHideAll').addEventListener('click', ()=>{
+    document.querySelectorAll('#zaojuWrap .zj-ans').forEach(a=>a.classList.remove('show'));
+  });
+  const shuffleBtn = document.getElementById('zjShuffle');
+  shuffleBtn.addEventListener('click', ()=>{
+    zjMixed = true;
+    const refs = [];
+    zaojuData.forEach((g, gi)=> g.items.forEach((_, ii)=> refs.push({g:gi, i:ii})));
+    zjOrder = shuffleArr(refs);
+    document.getElementById('zjGroupBtn').style.display = '';
+    renderZaoju();
+  });
+  document.getElementById('zjGroupBtn').addEventListener('click', e=>{
+    zjMixed = false;
+    e.target.style.display = 'none';
+    renderZaoju();
+  });
+  document.getElementById('zaojuWrap').addEventListener('click', e=>{
+    const t = e.target.closest('.zj-toggle');
+    if(t){ document.getElementById('zj-ans-'+t.dataset.key).classList.toggle('show'); return; }
+    const sp = e.target.closest('.sp-btn[data-say]');
+    if(sp) speak(sp.dataset.say, 0.85);
+  });
+  renderZaoju();
+})();
+
+/* =========================================================
+   ⭐ 综合测试
+========================================================= */
+const finalTestBank = [
+  {type:'mc', q:'“洗耳恭听”是什么意思？', options:['非常认真地听','用水洗耳朵','听不清楚','不想听'], answer:0},
+  {type:'mc', q:'“臭味相投”是什么意思？', options:['因为兴趣相同而互相欣赏','东西的味道很臭','互相不喜欢','每个人都不一样'], answer:0},
+  {type:'mc', q:'“独一无二”的意思是：', options:['找不到第二个一样的','只有一个人','有两个','不重要'], answer:0},
+  {type:'mc', q:'“打开话匣子”的意思最接近：', options:['开始说很多话','打开一个盒子','不想说话','打电话'], answer:0},
+  {type:'mc', q:'“频繁”的意思是：', options:['经常的；次数很多','很少','各自','麻烦'], answer:0},
+  {type:'mc', q:'“分别”在“分别代表南、北”里的意思是：', options:['各自','一起','离开','区别'], answer:0},
+  {type:'mc', q:'“差异”的意思是：', options:['不同的地方','差不多','一样','错误'], answer:0},
+  {type:'mc', q:'完成句子：____，我们既不一样又一样。', options:['总而言之','独一无二','洗耳恭听','臭味相投'], answer:0},
+  {type:'mc', q:'完成句子：虽然我们的语言和____不一样……', options:['文化','比萨','肚子','话匣子'], answer:0},
+  {type:'mc', q:'完成句子：一说到这个话题，我就有一____话要说。', options:['肚子','话匣子','比萨','文化'], answer:0},
+  {type:'mc', q:'选择正确的关联词：太阳____出来，我的心情____好起来了。', options:['一……就……','越……越……','既……又……','又……又……'], answer:0},
+  {type:'mc', q:'选择正确的关联词：现在，李小华的生意____做____大了。', options:['越……越……','一……就……','既……又……','又……就……'], answer:0},
+  {type:'mc', q:'选择正确的关联词：这个地方的人____聪明，____勤劳。', options:['既……又……','一……就……','越……越……','就……又……'], answer:0},
+  {type:'mc', q:'哪个句子是对的？', options:['他越说越快。','他越来越说越快。','他越说越很快。','越他说越快。'], answer:0},
+  {type:'mc', q:'哪个句子是对的？', options:['那个图书馆一到周末人就特别多。','一那个图书馆到周末人就特别多。','那个图书馆一到周末人特别多就。','那个图书馆就到周末人一特别多。'], answer:0},
+  {type:'mc', q:'根据主课文，赵亮用什么说明他们不一样？', options:['东、西、南、北','吃的东西','说的语言','喜欢的运动'], answer:0},
+  {type:'mc', q:'根据主课文，谁是北方人？', options:['赵亮','李梅','杰克','艾玛'], answer:0},
+  {type:'tf', q:'根据主课文，杰克是法国人，艾玛是美国人。', answer:false, explain:'我是美国人，艾玛是法国人。'},
+  {type:'tf', q:'根据主课文，他们四个人都一样爱吃辣。', answer:true, explain:'但是我们四个人都一样爱吃辣。'},
+  {type:'tf', q:'根据副课文，李梅也有同感。', answer:true, explain:'艾玛听杰克这么一说，觉得有道理，李梅也有同感。'},
+  {type:'mc', q:'根据拓展阅读，面包是怎么做熟的？', options:['烤出来的，温度一般在200度左右','蒸熟的，温度100度左右','煮熟的','不用加热'], answer:0},
+  {type:'tf', q:'根据拓展阅读，馒头的热量比面包高。', answer:false, explain:'面包的热量比馒头高。'},
+  {type:'tf', q:'根据拓展阅读，面包烤的次数越多，营养就会越少。', answer:true, explain:'烤的次数越多，面包的营养就会越少。'}
+];
+
+function startFinalTest(){
+  const order = shuffleArr(finalTestBank.map((_,i)=>i));
+  const wrap = document.getElementById('finalTestWrap');
+  wrap.innerHTML = '';
+  order.forEach((qi, idx)=>{
+    const item = finalTestBank[qi];
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.dataset.qi = qi;
+    if(item.type === 'mc'){
+      const optIdxArr = shuffleArr(item.options.map((_,i)=>i));
+      let optsHtml = optIdxArr.map(oi=>`<button class="choice-btn" data-oi="${oi}">${item.options[oi]}</button>`).join('');
+      div.innerHTML = `<div>${idx+1}. ${item.q}</div><div>${optsHtml}</div><div class="explain-box" id="ft-exp-${idx}"></div>`;
+    } else {
+      div.innerHTML = `<div>${idx+1}. ${item.q}</div>
+        <div><button class="choice-btn" data-val="true">对</button><button class="choice-btn" data-val="false">错</button></div>
+        <div class="explain-box" id="ft-exp-${idx}"></div>`;
+    }
+    wrap.appendChild(div);
+    div.querySelectorAll('.choice-btn').forEach(b=>{
+      b.addEventListener('click', ()=>{
+        div.querySelectorAll('.choice-btn').forEach(x=>x.classList.remove('selected'));
+        b.classList.add('selected');
+        div.dataset.selected = (item.type==='mc') ? b.dataset.oi : b.dataset.val;
+      });
+    });
+  });
+  document.getElementById('finalTestScore').innerHTML = '';
+  document.getElementById('checkFinalTest').style.display = '';
+}
+document.getElementById('startFinalTest').addEventListener('click', startFinalTest);
+document.getElementById('checkFinalTest').addEventListener('click', ()=>{
+  let correct = 0;
+  const items = document.querySelectorAll('#finalTestWrap .ex-item');
+  items.forEach((div, idx)=>{
+    const qi = parseInt(div.dataset.qi);
+    const item = finalTestBank[qi];
+    const sel = div.dataset.selected;
+    let isCorrect = false;
+    if(item.type === 'mc'){
+      isCorrect = (sel !== undefined && parseInt(sel) === item.answer);
+      div.querySelectorAll('.choice-btn').forEach(b=>{
+        if(parseInt(b.dataset.oi) === item.answer) b.classList.add('correct');
+        else if(b.dataset.oi === sel) b.classList.add('wrong');
+      });
+    } else {
+      isCorrect = (sel === String(item.answer));
+      div.querySelectorAll('.choice-btn').forEach(b=>{
+        if((b.dataset.val === 'true') === item.answer) b.classList.add('correct');
+        else if(b.dataset.val === sel) b.classList.add('wrong');
+      });
+    }
+    if(isCorrect) correct++;
+    if(item.explain){
+      const exp = document.getElementById('ft-exp-'+idx);
+      exp.textContent = item.explain;
+      exp.classList.add('show');
+    }
+  });
+  const pct = items.length ? Math.round((correct/items.length)*100) : 0;
+  document.getElementById('finalTestScore').innerHTML = `<div class="final-score-big">Kết quả: ${correct}/${items.length} (${pct}%)</div>`;
+});
+
+/* ===== 写作训练 + 聚宝盆 ===== */
+(function(){
+  const box = document.getElementById('writingBox');
+  const cnt = document.getElementById('writingCount');
+  const upd = ()=>{ cnt.textContent = 'Số chữ Hán: ' + ((box.value.match(/[一-鿿]/g)||[]).length) + ' (yêu cầu 150~200)'; };
+  box.addEventListener('input', upd); upd();
+  document.getElementById('writingHintBtn').addEventListener('click', ()=> document.getElementById('writingHint').classList.toggle('show'));
+  const jb = document.getElementById('jubaopenBox');
+  try{ jb.value = localStorage.getItem('bai17-jubaopen') || ''; }catch(e){}
+  jb.addEventListener('input', ()=>{ try{ localStorage.setItem('bai17-jubaopen', jb.value); }catch(e){} });
+})();
+
+/* ===== Ẩn chữ Hán: click ô mờ để hiện lại câu đó ===== */
+document.addEventListener('click', function(ev){
+  const hz = ev.target.closest ? ev.target.closest('.hanzi') : null;
+  if(!hz) return;
+  if(ev.target.closest('.sp-btn')) return;          /* nút loa vẫn phát audio */
+  const wrap = hz.closest('.hide-hz');
+  if(!wrap) return;
+  hz.classList.toggle('revealed');
+}, {capture:false});
+/* data-hz-reveal */
+</script>
+</body>
+</html>
