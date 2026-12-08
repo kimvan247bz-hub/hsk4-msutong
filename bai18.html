@@ -1,0 +1,2212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第八课 · 你想怎么支付 — Bài 8: HSK4 速通汉语 中级2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&family=Zilla+Slab:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.7/dist/hanzi-writer.min.js"></script>
+<style>
+  :root{
+    --moss-900:#0a3d34;
+    --moss-800:#0e5c4d;
+    --moss-700:#128a71;
+    --moss-600:#1aa084;
+    --moss-500:#2bb896;
+    --moss-400:#6ecfb2;
+    --moss-300:#a8e2cd;
+    --moss-200:#d6f0e4;
+    --moss-100:#eef8f3;
+    --cream:#f6efdf;
+    --paper:#fffcf3;
+    --ink:#2c2a22;
+    --gold:#c9962f;
+    --red:#b8412f;
+    --gray:#8a8578;
+    --accent-2:#d9723c;
+    --accent-3:#2f7f92;
+    --accent-4:#c69a2e;
+    --accent-5:#b8586b;
+    --accent-6:#1f6b4a;
+    --accent-7:#6b5090;
+    font-size:16px;
+  }
+  *{box-sizing:border-box;}
+  html{ max-width:100%; overflow-x:hidden; }
+  body{
+    margin:0;
+    max-width:100%;
+    overflow-x:hidden;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Noto Sans SC',sans-serif;
+    line-height:1.6;
+    padding-bottom:60px;
+  }
+  img{ max-width:100%; height:auto; }
+  h1,h2,h3,h4{ font-family:'Noto Serif SC',serif; color:var(--moss-900); margin:0 0 .5em; }
+  .pinyin{ font-family:'Zilla Slab',serif; font-style:italic; color:var(--moss-600); }
+  a{ color:var(--moss-700); }
+  .topbar{
+    background:linear-gradient(135deg,var(--moss-800),var(--moss-600));
+    color:#fff; padding:14px 20px; display:flex; align-items:center; gap:16px; flex-wrap:wrap;
+    position:sticky; top:0; z-index:50; box-shadow:0 2px 8px rgba(0,0,0,.15);
+  }
+  .home-btn{
+    background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.4); color:#fff;
+    padding:6px 14px; border-radius:20px; text-decoration:none; font-size:.9rem; white-space:nowrap;
+  }
+  .home-btn:hover{ background:rgba(255,255,255,.3); }
+  .topbar .titles{ flex:1; min-width:200px; }
+  .topbar h1{ color:#fff; font-size:1.3rem; margin:0; }
+  .topbar .sub{ font-size:.85rem; opacity:.9; }
+  nav.tabs{
+    display:flex; flex-wrap:wrap; gap:6px; padding:10px 16px; background:var(--moss-100);
+    position:sticky; top:64px; z-index:40; border-bottom:2px solid var(--moss-300);
+  }
+  nav.tabs button{
+    font-family:'Noto Serif SC',serif; font-weight:700; cursor:pointer;
+    background:var(--paper); border:1.5px solid var(--moss-300); color:var(--moss-800);
+    padding:8px 14px; border-radius:10px 10px 0 0; font-size:.92rem;
+  }
+  nav.tabs button.active{ background:var(--moss-700); color:#fff; border-color:var(--moss-700); }
+  /* Màu nhấn theo tab: 一~六 theo sách, ⭐ = ôn luyện bổ sung */
+  nav.tabs button[data-tab="tab2"].active{ background:var(--accent-2); border-color:var(--accent-2); }
+  nav.tabs button[data-tab="tab3"].active{ background:var(--accent-3); border-color:var(--accent-3); }
+  nav.tabs button[data-tab="tab5"].active{ background:var(--accent-4); border-color:var(--accent-4); }
+  nav.tabs button[data-tab="tab6"].active{ background:var(--accent-6); border-color:var(--accent-6); }
+  nav.tabs button[data-tab="tab7"].active{ background:var(--gold); border-color:var(--gold); }
+  nav.tabs button[data-tab="tab8"].active{ background:var(--accent-5); border-color:var(--accent-5); }
+  nav.tabs button[data-tab="tab9"].active{ background:var(--accent-7); border-color:var(--accent-7); }
+  nav.tabs button.tab-extra{ border-style:dashed; }
+  nav.tabs .tab-sep{ width:1px; align-self:stretch; background:var(--moss-300); margin:0 4px; }
+  #panel-tab2 h2{ color:var(--accent-2); }
+  #panel-tab3 h2{ color:var(--accent-3); }
+  #panel-tab5 h2{ color:var(--accent-4); }
+  #panel-tab6 h2{ color:var(--accent-6); }
+  #panel-tab7 h2{ color:var(--gold); }
+  #panel-tab8 h2{ color:var(--accent-5); }
+  #panel-tab9 h2{ color:var(--accent-7); }
+  #panel-tab3 .grammar-formula{ background:var(--accent-3); color:#fff5ec; }
+  #panel-tab8 .hide-pct.active-pct{ background:var(--accent-5); border-color:var(--accent-5); }
+  .book-guide{ margin:0 0 14px; }
+  .extra-badge{ display:inline-block; font-size:.72rem; font-family:'Noto Sans SC',sans-serif; font-weight:700; color:#fff; background:var(--gold); padding:1px 8px; border-radius:10px; vertical-align:middle; margin-right:4px; }
+
+  /* ⭐ 造句 */
+  .zj-word{ border:1px solid var(--moss-200); border-radius:12px; padding:12px 14px; margin-bottom:14px; background:#fff; }
+  .zj-head{ display:flex; flex-wrap:wrap; align-items:baseline; gap:8px; margin-bottom:8px; }
+  .zj-head .zj-hz{ font-family:'Noto Serif SC',serif; font-weight:700; font-size:1.3rem; color:var(--moss-900); }
+  .zj-head .zj-mean{ color:#555; font-size:.9rem; }
+  .zj-item{ padding:10px 12px; background:var(--moss-100); border-radius:10px; margin-bottom:8px; }
+  .zj-vi{ font-size:1rem; margin-bottom:6px; overflow-wrap:break-word; }
+  .zj-vi .zj-num{ font-weight:700; color:var(--moss-700); margin-right:4px; }
+  .src-badge{ display:inline-block; font-size:.7rem; padding:0 7px; border-radius:10px; background:var(--moss-200); color:var(--moss-800); margin-left:4px; vertical-align:middle; white-space:nowrap; }
+  .src-badge.book{ background:var(--gold); color:#fff; }
+  .zj-input{ width:100%; border:1px solid var(--moss-300); border-radius:8px; padding:6px 8px; font-family:'Noto Serif SC',serif; font-size:1rem; }
+  .zj-row{ display:flex; gap:6px; align-items:center; margin-top:6px; flex-wrap:wrap; }
+  .zj-hint{ font-size:.8rem; color:var(--gray); }
+  .zj-ans{ display:none; margin-top:6px; padding:8px 10px; border:1px dashed var(--gold); background:#fff8e6; border-radius:8px; }
+  .zj-ans.show{ display:block; }
+  .zj-ans .zj-zh{ font-family:'Noto Serif SC',serif; font-size:1.08rem; overflow-wrap:break-word; }
+  .zj-ans .zj-zh b{ color:var(--red); }
+  .zj-ans .pinyin{ font-size:.9rem; overflow-wrap:break-word; }
+  .zj-hide-book .zj-item.is-book{ display:none; }
+  #zaojuWrap .sp-btn{ background:none; border:none; cursor:pointer; font-size:1rem; color:var(--moss-600); }
+  main{ max-width:980px; margin:0 auto; padding:18px 16px 60px; }
+  section.panel{ display:none; animation:fade .25s ease; }
+  section.panel.active{ display:block; }
+  @keyframes fade{ from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);} }
+  .card-block{ background:var(--paper); border:1px solid var(--moss-200); border-radius:14px; padding:18px 20px; margin-bottom:18px; box-shadow:0 1px 4px rgba(60,77,49,.08); }
+  .toolbar{ display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:14px; }
+  .btn{
+    font-family:'Noto Sans SC',sans-serif; cursor:pointer; border:none; border-radius:8px;
+    padding:8px 16px; font-size:.9rem; font-weight:500; background:var(--moss-600); color:#fff;
+  }
+  .btn:hover{ background:var(--moss-700); }
+  .btn.secondary{ background:var(--moss-200); color:var(--moss-900); }
+  .btn.secondary:hover{ background:var(--moss-300); }
+  .btn.secondary.mode-active{ background:var(--moss-600); color:#fff; }
+  .btn.small{ padding:4px 10px; font-size:.8rem; }
+  label.chk{ font-size:.88rem; display:flex; align-items:center; gap:6px; cursor:pointer; }
+
+  .cards-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:16px; }
+  .flip-card{ perspective:1200px; height:190px; }
+  .flip-inner{ position:relative; width:100%; height:100%; transition:transform .5s; transform-style:preserve-3d; }
+  .flip-card.flipped .flip-inner{ transform:rotateY(180deg); }
+  .flip-face{
+    position:absolute; inset:0; backface-visibility:hidden; border-radius:12px;
+    padding:14px; display:flex; flex-direction:column; overflow:hidden;
+    background:var(--paper); border:2px dashed var(--moss-400);
+  }
+  .flip-face.front{ align-items:center; justify-content:center; text-align:center; background:linear-gradient(160deg,#fff,var(--moss-100)); }
+  .flip-face.back{ transform:rotateY(180deg); background:var(--moss-100); justify-content:flex-start; overflow-y:auto; }
+  .flip-face.front::before,.flip-face.front::after{
+    content:''; position:absolute; width:16px; height:16px; background:var(--cream);
+    border:2px dashed var(--moss-400); border-radius:50%; top:50%; transform:translateY(-50%);
+  }
+  .flip-face.front::before{ left:-9px; } .flip-face.front::after{ right:-9px; }
+  .word-type{ position:absolute; top:8px; left:10px; font-size:.68rem; background:var(--moss-500); color:#fff; padding:1px 7px; border-radius:10px; }
+  .mastered-badge{ position:absolute; top:8px; right:10px; font-size:.9rem; }
+  .card-hanzi{ font-family:'Noto Serif SC',serif; font-weight:700; font-size:1.7rem; color:var(--moss-900); margin-top:8px; word-break:break-word; line-height:1.25; padding:0 4px; }
+  .speak-btn{ margin-top:8px; background:none; border:1px solid var(--moss-400); border-radius:20px; padding:3px 12px; cursor:pointer; font-size:.85rem; color:var(--moss-700); }
+  .speak-btn:hover{ background:var(--moss-200); }
+  .back-pinyin{ font-size:1.05rem; margin-bottom:2px; }
+  .back-meaning{ font-weight:700; color:var(--moss-800); margin-bottom:6px; }
+  .back-example{ font-size:.82rem; color:#555; flex:1; overflow:auto; }
+  .card-actions{ display:flex; gap:6px; margin-top:6px; flex-wrap:wrap; }
+  .mini-btn{ font-size:.72rem; padding:3px 8px; border-radius:6px; border:1px solid var(--moss-400); background:#fff; cursor:pointer; color:var(--moss-800); }
+  .mini-btn.on{ background:var(--gold); color:#fff; border-color:var(--gold); }
+
+  .modal-overlay{ position:fixed; inset:0; background:rgba(30,35,20,.6); display:none; align-items:flex-start; justify-content:center; z-index:100; padding:30px 12px; overflow:auto; }
+  .modal-overlay.show{ display:flex; }
+  .modal-box{ background:var(--paper); border-radius:16px; max-width:820px; width:100%; padding:22px 24px; position:relative; }
+  .modal-close{ position:absolute; top:14px; right:16px; font-size:1.3rem; background:none; border:none; cursor:pointer; color:var(--moss-700); }
+  .char-analysis-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; margin-top:12px; }
+  .char-block{ border:1px solid var(--moss-200); border-radius:12px; padding:14px; background:var(--moss-100); }
+  .char-writer-row{ display:flex; gap:14px; align-items:flex-start; }
+  .writer-target{ width:110px; height:110px; background:#fff; border:1px solid var(--moss-300); border-radius:8px; flex:none; overflow:hidden; }
+  .char-info{ flex:1; font-size:.85rem; }
+  .char-info dt{ font-weight:700; color:var(--moss-800); margin-top:6px; }
+  .char-info dd{ margin:0 0 2px; }
+  .replay-btn{ margin-top:6px; font-size:.75rem; padding:3px 10px; border-radius:6px; border:1px solid var(--moss-500); background:#fff; cursor:pointer; color:var(--moss-700); }
+
+  .grammar-formula{ background:var(--moss-900); color:var(--moss-100); font-family:'Zilla Slab',serif; padding:10px 14px; border-radius:8px; display:inline-block; margin:8px 0; font-size:1.05rem; }
+  .hl{ color:var(--red); font-weight:700; background:#fbe8d8; padding:0 2px; border-radius:3px; }
+  .ex-line{ margin:6px 0; font-size:1.02rem; }
+  .plane-box{ border-left:4px solid var(--moss-500); padding:6px 14px; margin:10px 0; background:var(--moss-100); border-radius:0 8px 8px 0; }
+  .plane-box h4{ margin-bottom:4px; color:var(--moss-700); }
+  .tiles-wrap{ display:flex; flex-wrap:wrap; gap:8px; min-height:44px; padding:10px; background:var(--moss-100); border-radius:8px; margin:8px 0; }
+  .tile{ background:#fff; border:1.5px solid var(--moss-500); padding:6px 12px; border-radius:8px; cursor:pointer; font-size:1rem; font-family:'Noto Serif SC',serif; }
+  .tile.used{ opacity:.3; pointer-events:none; }
+  .built-sentence{ min-height:40px; border-bottom:2px solid var(--moss-400); padding:8px; font-size:1.1rem; font-family:'Noto Serif SC',serif; cursor:pointer; }
+  .error-list li{ margin-bottom:8px; }
+  .compare-table{ width:100%; border-collapse:collapse; font-size:.9rem; margin:10px 0; }
+  .compare-table th, .compare-table td{ border:1px solid var(--moss-200); padding:6px 10px; text-align:left; }
+  .compare-table th{ background:var(--moss-100); color:var(--moss-800); }
+
+  .ex-item{ margin-bottom:14px; padding:10px 12px; background:var(--moss-100); border-radius:10px; }
+  select.blank-select{ font-family:'Noto Sans SC',sans-serif; padding:4px 8px; border-radius:6px; border:1px solid var(--moss-400); background:#fff; margin:0 4px; }
+  .choice-btn{ padding:5px 12px; border-radius:8px; border:1.5px solid var(--moss-400); background:#fff; cursor:pointer; margin:3px 4px 0 0; }
+  .choice-btn.selected{ background:var(--moss-500); color:#fff; }
+  .choice-btn.correct{ background:#5b9c5b !important; color:#fff !important; border-color:#5b9c5b; }
+  .choice-btn.wrong{ background:var(--red) !important; color:#fff !important; border-color:var(--red); }
+  .score-box{ font-weight:700; margin-top:10px; color:var(--moss-800); }
+  textarea.answer-box{ width:100%; min-height:70px; border:1px solid var(--moss-300); border-radius:8px; padding:8px; font-family:'Noto Sans SC',sans-serif; }
+  .hint-box{ display:none; background:#fff8e6; border:1px dashed var(--gold); padding:8px 10px; border-radius:8px; margin-top:6px; font-size:.9rem; }
+  .hint-box.show{ display:block; }
+  .explain-box{ font-size:.82rem; color:var(--moss-700); margin-top:4px; display:none; }
+  .explain-box.show{ display:block; }
+
+  .bi-line{ display:grid; grid-template-columns:26px minmax(0,1fr); gap:10px; padding:10px 0; border-bottom:1px solid var(--moss-200); }
+  .bi-line > div{ min-width:0; }
+  .bi-line .speaker{ font-weight:700; color:var(--moss-700); font-size:.85rem; }
+  .bi-line .hanzi{ font-family:'Noto Serif SC',serif; font-size:1.12rem; margin-bottom:2px; overflow-wrap:break-word; word-break:break-word; }
+  .bi-line .pinyin{ font-size:.92rem; overflow-wrap:break-word; word-break:break-word; }
+  .bi-line .vi{ font-size:.92rem; color:#555; overflow-wrap:break-word; word-break:break-word; }
+  .bi-line .stage{ font-style:italic; color:var(--gray); }
+  .bi-line .sp-btn{ background:none; border:none; cursor:pointer; font-size:1.1rem; color:var(--moss-600); }
+  .hide-py .pinyin{ display:none; }
+  .hide-vi .vi{ display:none; }
+  /* Ẩn chữ Hán — click vào ô mờ để hiện lại từng câu */
+  .hide-hz .bi-line .hanzi{
+    background:var(--moss-200) !important; color:transparent !important;
+    border-radius:6px; cursor:pointer; user-select:none;
+    transition:background .15s, color .15s;
+  }
+  .hide-hz .bi-line .hanzi b{ color:transparent !important; }
+  .hide-hz .bi-line .hanzi .sp-btn{ color:var(--moss-600) !important; }
+  .hide-hz .bi-line .hanzi.revealed{
+    background:transparent !important; color:var(--ink) !important; cursor:default;
+  }
+  .hide-hz .bi-line .hanzi.revealed b{ color:var(--gold) !important; }
+  .hide-hz .bi-line .hanzi.stage.revealed{ color:var(--gray) !important; }
+
+  .diff-char{ padding:0 1px; }
+  .diff-ok{ color:#2f7d32; }
+  .diff-bad{ color:var(--red); text-decoration:underline; }
+  .diff-missing{ color:var(--gray); }
+  .rate-select{ padding:4px 8px; border-radius:6px; border:1px solid var(--moss-400); }
+  .reveal-word{ background:var(--moss-300); color:var(--moss-300); border-radius:4px; cursor:pointer; padding:0 2px; }
+  .reveal-word.shown{ background:transparent; color:var(--ink); }
+  .hide-pct.active-pct{ background:var(--moss-700); color:#fff; border-color:var(--moss-700); }
+
+  .step-dots{ display:flex; gap:6px; margin-bottom:10px; }
+  .step-dot{ width:10px; height:10px; border-radius:50%; background:var(--moss-300); }
+  .step-dot.active{ background:var(--accent-4); }
+  .step-indicator{ font-weight:700; color:var(--accent-4); margin-bottom:14px; font-size:.95rem; }
+
+  .subrec-nav{ display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap; }
+  .subrec-nav button{ padding:6px 14px; border-radius:20px; border:1.5px solid var(--accent-5); background:#fff; color:var(--accent-5); cursor:pointer; font-weight:700; font-size:.88rem; }
+  .subrec-nav button.active{ background:var(--accent-5); color:#fff; }
+
+  .quiz-progress{ font-size:.92rem; color:var(--moss-700); margin-bottom:10px; font-weight:700; }
+
+  .final-score-big{ font-size:1.4rem; font-weight:700; color:var(--moss-900); margin-top:14px; }
+
+  footer{ text-align:center; font-size:.8rem; color:var(--gray); padding:24px; }
+  .tag-note{ font-size:.82rem; color:var(--gray); font-style:italic; }
+  .audio-row{ display:flex; align-items:center; gap:10px; margin:8px 0 14px; flex-wrap:wrap; }
+  .audio-row audio{ height:34px; max-width:280px; }
+  .audio-row .audio-label{ font-size:.85rem; color:var(--moss-700); font-weight:700; white-space:nowrap; }
+  .audio-missing{ font-size:.8rem; color:var(--red); display:none; }
+  .quiz-img{ max-width:220px; border-radius:10px; border:1px solid var(--moss-300); display:block; margin:8px 0; }
+
+  @media (max-width: 640px){
+    html{ font-size:15px; }
+    .topbar{ position:static; padding:10px 12px; gap:8px; box-shadow:none; }
+    .topbar h1{ font-size:1.08rem; }
+    .topbar .sub{ font-size:.75rem; }
+    .home-btn{ padding:5px 10px; font-size:.8rem; }
+    nav.tabs{ position:sticky; top:0; padding:8px 8px; gap:4px; }
+    nav.tabs button{ padding:6px 9px; font-size:.78rem; }
+    main{ padding:12px 10px 40px; }
+    .card-block{ padding:14px 12px; margin-bottom:14px; }
+    .btn{ padding:7px 12px; font-size:.85rem; }
+    .btn.small{ padding:4px 8px; font-size:.76rem; }
+    .toolbar{ gap:8px; }
+    .toolbar label{ font-size:.85rem; }
+    .rate-select{ font-size:.82rem; padding:4px 6px; }
+    .cards-grid{ grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
+    .flip-card{ height:250px; }
+    .card-hanzi{ font-size:1.3rem; }
+    .back-pinyin{ font-size:.95rem; }
+    .back-meaning{ font-size:.92rem; }
+    .back-example{ font-size:.78rem; }
+    .modal-overlay{ padding:14px 6px; }
+    .modal-box{ padding:16px 14px; max-width:100%; }
+    .char-analysis-grid{ grid-template-columns:1fr; gap:12px; }
+    .char-writer-row{ flex-wrap:wrap; }
+    .writer-target{ width:90px; height:90px; }
+    .grammar-formula{ font-size:.92rem; padding:8px 10px; }
+    .tiles-wrap{ gap:6px; padding:8px; }
+    .tile{ padding:5px 9px; font-size:.9rem; }
+    .bi-line{ grid-template-columns:22px minmax(0,1fr); gap:6px; }
+    .bi-line .hanzi{ font-size:1rem; }
+    #dictationDiff{ font-size:.95rem !important; line-height:1.8 !important; }
+    .audio-row{ gap:6px; }
+    .audio-row audio{ max-width:100%; flex:1 1 100%; }
+    .ex-item{ padding:8px 10px; }
+    .choice-btn{ padding:4px 9px; font-size:.9rem; }
+    .subrec-nav button{ padding:5px 10px; font-size:.8rem; }
+    nav.tabs .tab-sep{ display:none; }
+    .zj-word{ padding:10px; }
+    .zj-head .zj-hz{ font-size:1.15rem; }
+    .compare-table{ font-size:.8rem; }
+  }
+  @media (max-width: 380px){
+    .cards-grid{ grid-template-columns:1fr 1fr; }
+  }
+  .photo-pair{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:6px auto 12px; max-width:560px; }
+  .photo-pair figure{ margin:0; text-align:center; }
+  .photo-pair img{ width:100%; border-radius:10px; display:block; }
+  .photo-pair figcaption{ font-family:'Noto Serif SC',serif; font-size:.9rem; margin-top:4px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="home-btn" href="index.html">← Trang chủ</a>
+  <div class="titles">
+    <h1>第八课 · 你想怎么支付</h1>
+    <div class="sub">速通汉语 中级2 · Bài 8 — Bạn muốn thanh toán thế nào</div>
+  </div>
+</div>
+
+<nav class="tabs">
+  <button class="tab-btn active" data-tab="tab1">一、热身</button>
+  <button class="tab-btn" data-tab="tab2">二、词语</button>
+  <button class="tab-btn" data-tab="tab3">三、语言点</button>
+  <button class="tab-btn" data-tab="tab4">四、主课文</button>
+  <button class="tab-btn" data-tab="tab5">五、副课文</button>
+  <button class="tab-btn" data-tab="tab6">六、拓展练习</button>
+  <span class="tab-sep" aria-hidden="true"></span>
+  <button class="tab-btn tab-extra" data-tab="tab7">⭐ 造句</button>
+  <button class="tab-btn tab-extra" data-tab="tab8">⭐ 背诵</button>
+  <button class="tab-btn tab-extra" data-tab="tab9">⭐ 综合测试</button>
+</nav>
+
+<main>
+
+<p class="tag-note book-guide">📘 Các tab <b>一 → 六</b> đi đúng thứ tự mục trong sách (热身 → 词语 → 语言点 → 主课文 → 副课文 → 拓展练习). Các tab <b>⭐</b> là phần ôn luyện bổ sung ngoài sách. Mục đánh dấu <span class="extra-badge">⭐ Bổ sung</span> là bài tập tự soạn thêm.</p>
+
+<!-- ========== 一、热身 ========== -->
+<section class="panel active" id="panel-tab1">
+  <div class="card-block">
+    <h2>一、热身 — Khởi động</h2>
+    <div id="warmupWrap"></div>
+  </div>
+</section>
+
+<!-- ========== 二、词语 ========== -->
+<section class="panel" id="panel-tab2">
+  <div class="card-block">
+    <h2>二、词语 — Từ mới (23 từ)</h2>
+    <p class="tag-note">Mục 4 và 7 là cặp quan hệ từ (关联词语) — cũng chính là điểm ngữ pháp của bài, xem tab 三、语言点.</p>
+    <div class="toolbar">
+      <button class="btn small secondary mode-active" id="btnCardMode">🔠 Lật thẻ</button>
+      <button class="btn small secondary" id="btnQuizMode">🎧 Nghe đoán chữ</button>
+      <label class="chk"><input type="checkbox" id="filterUnmastered"> Chỉ hiện từ chưa thuộc</label>
+      <button class="btn secondary" id="shuffleBtn">🔀 Xáo trộn</button>
+      <span class="tag-note" id="masteredCount"></span>
+    </div>
+    <div class="cards-grid" id="vocabGrid"></div>
+    <div id="quizModeWrap" class="card-block" style="display:none; background:var(--moss-100); box-shadow:none;">
+      <div class="quiz-progress" id="quizProgress"></div>
+      <button class="btn secondary" id="quizPlayBtn">🔊 Nghe từ</button>
+      <p class="tag-note">Nghe rồi chọn đúng chữ Hán tương ứng bên dưới:</p>
+      <div id="quizOptions"></div>
+      <div class="explain-box show" id="quizFeedback" style="min-height:20px;"></div>
+      <button class="btn" id="quizNextBtn" style="display:none; margin-top:8px;">Câu tiếp theo →</button>
+    </div>
+  </div>
+
+  <div class="card-block">
+    <h3>专有名词 / 常用词 — Tên riêng & từ đáng chú ý trong bài</h3>
+    <div style="overflow-x:auto;">
+      <table class="compare-table">
+        <tr><th>Chữ Hán</th><th>Pinyin</th><th>Nghĩa</th></tr>
+        <tr><td>微信 <button class="sp-btn" data-say="微信">🔊</button></td><td class="pinyin">Wēixìn</td><td>WeChat (微信支付: thanh toán bằng WeChat Pay)</td></tr>
+        <tr><td>零钱 <button class="sp-btn" data-say="零钱">🔊</button></td><td class="pinyin">língqián</td><td>tiền lẻ — 找零: thối tiền lẻ</td></tr>
+        <tr><td>智能手机 <button class="sp-btn" data-say="智能手机">🔊</button></td><td class="pinyin">zhìnéng shǒujī</td><td>điện thoại thông minh</td></tr>
+        <tr><td>一部手机走天下 <button class="sp-btn" data-say="一部手机走天下">🔊</button></td><td class="pinyin">yí bù shǒujī zǒu tiānxià</td><td>một chiếc điện thoại đi khắp thiên hạ</td></tr>
+        <tr><td>怪不得 <button class="sp-btn" data-say="怪不得">🔊</button></td><td class="pinyin">guàibude</td><td>thảo nào, hèn gì</td></tr>
+        <tr><td>音乐剧 <button class="sp-btn" data-say="音乐剧">🔊</button></td><td class="pinyin">yīnyuèjù</td><td>nhạc kịch</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card-block">
+    <h3>词语活动 1 — 看下面的文字和图片，根据文字和图片的意思，说一说是你学习的哪个词语，然后写在后面的括号里</h3>
+    <div id="wordAct1"></div>
+    <button class="btn" id="checkWordAct1">✅ Kiểm tra</button>
+    <div class="score-box" id="wordAct1Score"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>词语活动 2 — 听句子，将你听懂的意思说出来 (08-1)</h3>
+      <p class="tag-note">听句子，将你听懂的意思说出来。Nghe từng câu rồi chọn nghĩa tiếng Việt đúng.</p>
+      <div class="audio-row">
+        <span class="audio-label">🎧 Băng gốc 08-1:</span>
+        <audio class="orig-audio" data-code="18-1" controls preload="metadata" src="audio/18-1.mp3"></audio>
+        <span class="audio-missing" data-for="18-1">⚠️ Chưa tìm thấy audio/18-1.mp3</span>
+      </div>
+      <div id="wordAct2"></div>
+      <button class="btn" id="checkWordAct2">✅ Kiểm tra</button>
+      <div class="score-box" id="wordAct2Score"></div>
+  </div>
+
+  <div class="card-block">
+    <h3><span class="extra-badge">⭐ Bổ sung</span> Bài tập điền từ (23 câu)</h3>
+    <p class="tag-note">Chọn từ đúng để hoàn thành câu giao tiếp hằng ngày (tự soạn, ngoài sách). Với cặp quan hệ từ (连……都…… / 只有……才……), chọn ở ô đầu, vế sau tự hiện ra.</p>
+    <div id="fillVocabWrap"></div>
+    <button class="btn" id="checkFillVocab">✅ Kiểm tra</button>
+    <div class="score-box" id="fillVocabScore"></div>
+  </div>
+</section>
+
+<!-- ========== 三、语言点 ========== -->
+<section class="panel" id="panel-tab3">
+  <div class="card-block">
+    <h2>三、语言点 — 关联词语 (4)：连……都/也……、不管……都/也……、只有……才……</h2>
+    <p>Bài này học tiếp <b>quan hệ từ (关联词语)</b>. Ba cấu trúc đều là dạng “khung” — vế sau bắt buộc có phó từ <b>都 / 也 / 才</b> đứng <b>sau chủ ngữ</b>. Đây là điểm rất hay ra trong phần sắp xếp câu và điền từ của HSK4.</p>
+
+    <h3>1. 连……都/也…… — ngay cả … cũng …</h3>
+    <div class="grammar-formula">(主语) + 连 + 极端成分 (N / V / 主语…) + 都 / 也 + V / Adj</div>
+    <p>Biểu thị <b>đến trường hợp không điển hình (ít ai ngờ tới) cũng đã như vậy, thì trường hợp điển hình càng khỏi phải nói</b>. Phần sau 连 là phần được nhấn mạnh.</p>
+    <div class="ex-line">① 那时候，<span class="hl">连</span>手机<span class="hl">都</span>还没有。 <span class="tag-note">(Hồi đó đến điện thoại di động còn chưa có.)</span></div>
+    <div class="ex-line">② 现在我奶奶<span class="hl">连</span>买个面包<span class="hl">也</span>喜欢用手机支付呢。 <span class="tag-note">(Bây giờ bà tôi đến mua cái bánh mì cũng thích trả bằng điện thoại.)</span></div>
+    <div class="ex-line">📖 Trong bài khoá: 我<span class="hl">连</span>钱包<span class="hl">都</span>不带了 / 其实<span class="hl">连</span>银行卡<span class="hl">也</span>可以不带 / <span class="hl">连</span>买烤红薯<span class="hl">都</span>可以微信支付 / <span class="hl">连</span>我家80多岁的爷爷、奶奶<span class="hl">都</span>学会了微信支付。</div>
+
+    <h3>2. 不管……都/也…… — dù / bất kể … đều / cũng …</h3>
+    <div class="grammar-formula">不管 + 疑问代词 / 正反形式 / A还是B，(主语) + 都 / 也 + V</div>
+    <p>Biểu thị <b>trong bất kỳ điều kiện / tình huống nào thì kết quả vẫn như nhau</b>. Vế sau 不管 phải chứa <b>yếu tố “không xác định”</b>: đại từ nghi vấn (谁、什么、哪儿、怎么、多…), dạng chính phản (去不去), hoặc A还是B.</p>
+    <div class="ex-line">③ <span class="hl">不管</span>多贵，只要她喜欢，她爸爸<span class="hl">都</span>会买给她。 <span class="tag-note">(Dù đắt đến mấy, chỉ cần cô ấy thích, bố cô ấy đều sẽ mua cho.)</span></div>
+    <div class="ex-line">④ <span class="hl">不管</span>你问他什么问题，他<span class="hl">也</span>不会回答。 <span class="tag-note">(Dù bạn hỏi anh ta câu gì, anh ta cũng sẽ không trả lời.)</span></div>
+    <div class="ex-line">📖 Trong bài khoá: 我<span class="hl">不管</span>去哪儿，<span class="hl">都</span>习惯带一点儿钱 / <span class="hl">不管</span>买便宜的东西还是很贵的东西，<span class="hl">都</span>可以自由选择支付方式 / <span class="hl">不管</span>我怎么小心，<span class="hl">也</span>还是丢了两三次。</div>
+
+    <h3>3. 只有……才…… — chỉ có … mới … / chỉ khi … mới …</h3>
+    <div class="grammar-formula">只有 + 条件 (唯一的条件)，(主语) + 才 + 结果</div>
+    <p>Biểu thị <b>chỉ dưới một điều kiện nhất định (điều kiện duy nhất, bắt buộc) mới có được kết quả tương ứng</b>; thiếu điều kiện đó thì không có kết quả.</p>
+    <div class="ex-line">⑤ <span class="hl">只有</span>等太阳出来，<span class="hl">才</span>能看到雨后的彩虹 (cǎihóng)。 <span class="tag-note">(Chỉ khi đợi mặt trời ló ra mới có thể thấy cầu vồng sau mưa.)</span></div>
+    <div class="ex-line">⑥ <span class="hl">只有</span>这样，我们的生活<span class="hl">才</span>会越来越美好。 <span class="tag-note">(Chỉ có như vậy, cuộc sống của chúng ta mới ngày càng tốt đẹp.)</span></div>
+    <div class="ex-line">📖 Trong bài khoá: <span class="hl">只有</span>我自己提出用现金，<span class="hl">才</span>会用到 / <span class="hl">只有</span>自己相信了，<span class="hl">才</span>会有行动。</div>
+
+    <div class="plane-box"><h4>① Cú pháp (syntax)</h4><b>都 / 也 / 才</b> là phó từ, luôn đứng <b>sau chủ ngữ, trước động từ</b> của vế sau: 不管你去不去，<b>我都</b>去 (không nói “<s>都我去</s>”); 只有你去，<b>我才</b>去. <b>连</b> là giới từ, đặt ngay trước phần được nhấn mạnh, phần này có thể là tân ngữ đảo lên (连钱包都不带), chủ ngữ (连爷爷奶奶都会), hoặc cụm động từ (连买烤红薯都可以…). <b>不管、只有</b> thì có thể đứng trước hoặc sau chủ ngữ vế đầu: 我不管去哪儿 / 不管我去哪儿.</div>
+    <div class="plane-box"><h4>② Ngữ nghĩa (semantics)</h4><b>连……都/也……</b>: nêu <b>trường hợp cực đoan</b> để suy ra các trường hợp khác (đến A còn thế, huống chi B). <b>不管……都……</b>: điều kiện <b>gì cũng được</b> — kết quả không đổi (vô điều kiện). <b>只有……才……</b>: điều kiện <b>duy nhất, cần thiết</b> — thiếu là không được. So sánh: <b>只要……就……</b> là điều kiện <b>đủ</b> — có điều kiện này là được, nhưng không loại trừ điều kiện khác.</div>
+    <div class="plane-box"><h4>③ Ngữ dụng (pragmatics)</h4><b>连……都……</b> mang sắc thái <b>ngạc nhiên / nhấn mạnh</b> (连爷爷奶奶都会用微信支付！), rất hay dùng trong khẩu ngữ để kể chuyện, khoe hoặc phàn nàn. <b>不管……都……</b> dùng để khẳng định thói quen, lập trường kiên quyết (不管多忙，我都每天学汉语). <b>只有……才……</b> mang giọng <b>khuyên nhủ, nêu điều kiện tiên quyết</b> — rất hữu dụng trong bài viết nghị luận HSK4 (只有多练习，才能学好汉语).</div>
+
+    <h3>语法活动 — 请用括号里的关联词语改写下面的句子，不要改变句子的意思</h3>
+    <p class="tag-note">例：这个菜不辣。小孩子可以吃。（连……都/也……）→ 这个菜不辣，连小孩子都可以吃。<br>Bấm các mảnh từ theo đúng thứ tự để viết lại câu (dấu câu không cần xếp).</p>
+    <div id="reorderWrap"></div>
+    <button class="btn" id="checkReorder">✅ Kiểm tra</button>
+    <div class="score-box" id="reorderScore"></div>
+
+    <h3><span class="extra-badge">⭐ Bổ sung</span> Chọn câu / từ đúng</h3>
+    <div id="grammarMCWrap"></div>
+    <button class="btn" id="checkGrammarMC">✅ Kiểm tra</button>
+    <div class="score-box" id="grammarMCScore"></div>
+
+    <h3><span class="extra-badge">⭐ Bổ sung</span> ⚠️ Dự đoán 6 lỗi học sinh Việt hay gặp</h3>
+    <ol class="error-list">
+      <li><b>Quên 都/也 sau 连</b> (tiếng Việt “đến ví cũng không mang” dễ dịch thiếu): "<s>我连钱包不带了</s>" → 我连钱包<b>都</b>不带了. 连 không đứng một mình, bắt buộc có 都/也 ở sau.</li>
+      <li><b>Sau 不管 dùng câu trần thuật xác định</b>: "<s>不管天气很冷，他都去跑步</s>" → 不管天气<b>多</b>冷 / 不管天气<b>冷不冷</b>，他都去跑步. Nếu muốn nói “dù (thực tế) trời rất lạnh” thì dùng 虽然……但是…… hoặc 即使……也…….</li>
+      <li><b>Ghép 不管 với 但是</b> theo kiểu “dù … nhưng …”: "<s>不管你说什么，但是我不同意</s>" → 不管你说什么，我<b>都</b>不同意. 不管 đi với 都/也, không đi với 但是.</li>
+      <li><b>Đặt 都 / 才 trước chủ ngữ vế sau</b>: "<s>只有你去，才我去</s>", "<s>不管去哪儿，都我带钱</s>" → 只有你去，<b>我才</b>去 / 不管去哪儿，<b>我都</b>带钱.</li>
+      <li><b>Lẫn 只有……才…… với 只要……就……</b>: "<s>只有多练习，就能学好</s>" / "<s>只要多练习，才能学好</s>" → 只有……<b>才</b>…… (điều kiện duy nhất) / 只要……<b>就</b>…… (điều kiện đủ). Không đảo cặp.</li>
+      <li><b>Nhầm 只有 (chỉ có — điều kiện) với 只 (chỉ — giới hạn số lượng)</b>: "Tôi chỉ có một em trai" → 我<b>只有</b>一个弟弟 (只有 = chỉ + có, động từ), khác với "<s>只有我有一个弟弟</s>" (= chỉ mình tôi có một em trai). Khi làm cặp quan hệ từ, 只有 đứng đầu vế điều kiện, vế sau phải có 才.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== 四、主课文 ========== -->
+<section class="panel" id="panel-tab4">
+  <div class="card-block">
+    <h2>四、主课文 — 你想怎么支付 (08-2)</h2>
+    <p class="tag-note">Chữ Hán — Pinyin — Nghĩa tiếng Việt, đối chiếu từng lượt thoại. Bấm 🔊 để nghe lại (giọng tổng hợp). Từ mới tô màu vàng.</p>
+    <div class="audio-row">
+      <span class="audio-label">🎧 Băng gốc 08-2 (toàn bài):</span>
+      <audio class="orig-audio" data-code="18-2" controls preload="metadata" src="audio/18-2.mp3"></audio>
+      <span class="audio-missing" data-for="18-2">⚠️ Chưa tìm thấy audio/18-2.mp3</span>
+    </div>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="toggleHideHanzi"> Ẩn chữ Hán</label>
+      <label class="chk"><input type="checkbox" id="toggleHidePinyin"> Ẩn pinyin</label>
+      <label class="chk"><input type="checkbox" id="toggleHideVi"> Ẩn nghĩa tiếng Việt</label>
+    </div>
+    <div id="mainTextWrap"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 1 — 分角色朗读课文，然后回答下面的问题</h3>
+      <p class="tag-note">分角色朗读课文，然后回答下面的问题。Chọn câu trả lời đúng theo bài khoá.</p>
+      <div id="textQA"></div>
+      <button class="btn" id="checkTextQA">✅ Kiểm tra</button>
+      <div class="score-box" id="textQAScore"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 2 — 根据你读的课文，试着不看课文，选词填空</h3>
+      <div id="choiceFillWrap"></div>
+      <button class="btn" id="checkChoiceFill">✅ Kiểm tra</button>
+      <div class="score-box" id="choiceFillScore"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 3 — 请跟你的同桌讨论一下你们俩在中国购物时的支付方式</h3>
+      <p class="tag-note">表达中请试着用“连……都/也……”“不管……都/也……”“只有……才……”。</p>
+      <textarea class="answer-box" id="courseAct3Box" placeholder="Trả lời bằng tiếng Trung..." style="min-height:110px"></textarea>
+      <button class="btn small secondary" id="courseAct3HintBtn">👁 Xem gợi ý đáp án</button>
+      <div class="hint-box" id="courseAct3Hint">Gợi ý mẫu：A：你在中国买东西一般怎么支付？<br>B：我基本不用现金了，不管买什么，都用微信支付。连在路边买烤红薯，我也是用手机付钱的。你呢？<br>A：我刚来的时候只有银行卡，没有微信账号，只有刷卡或者付现金，才能买东西，很不方便。后来我绑定了银行卡，现在出门连钱包都不带了。<br>B：不过手机支付也要小心，只有设置了支付密码，才比较安全。</div>
+  </div>
+</section>
+
+<!-- ========== 五、副课文 ========== -->
+<section class="panel" id="panel-tab5">
+  <div class="card-block">
+    <h2>五、副课文 — 你想怎么支付？ (08-3)</h2>
+    <h3>补充词语 — Từ bổ sung của 副课文</h3>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="filterUnmasteredFu"> Chỉ hiện từ chưa thuộc</label>
+      <button class="btn secondary" id="shuffleFuBtn">🔀 Xáo trộn</button>
+    </div>
+    <div class="cards-grid" id="fuVocabGrid"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>副课文 song ngữ</h3>
+    <div class="audio-row">
+      <span class="audio-label">🎧 Băng gốc 08-3 (toàn bài):</span>
+      <audio class="orig-audio" data-code="18-3" controls preload="metadata" src="audio/18-3.mp3"></audio>
+      <span class="audio-missing" data-for="18-3">⚠️ Chưa tìm thấy audio/18-3.mp3</span>
+    </div>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="toggleHideHanziFu"> Ẩn chữ Hán</label>
+      <label class="chk"><input type="checkbox" id="toggleHidePinyinFu"> Ẩn pinyin</label>
+      <label class="chk"><input type="checkbox" id="toggleHideViFu"> Ẩn nghĩa tiếng Việt</label>
+    </div>
+    <div id="fuTextWrap"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 1 — 读两遍课文，然后两人一组，复述课文的意思，说给对方听</h3>
+    <p class="tag-note">Đọc kỹ bài ở trên hai lần rồi kể lại nội dung bằng lời của mình (luyện nói với bạn học, không chấm điểm).</p>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 2 — 判断下面句子的对错，做这个练习的时候，最好不看课文</h3>
+    <div id="tfWrap"></div>
+    <button class="btn" id="checkTF">✅ Kiểm tra</button>
+    <div class="score-box" id="tfScore"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>课文活动 3 — 听课文，在下面句子中的空格上填上你听到的词语 (08-3)</h3>
+    <p class="tag-note">Nghe rồi gõ chữ Hán (sách cho phép viết pinyin, nhưng ở đây chỉ chấm chữ Hán) vào chỗ trống; có thể nghe lại câu bằng nút 🔊.</p>
+    <div id="dictFillWrap"></div>
+    <button class="btn" id="checkDictFill">✅ Kiểm tra</button>
+    <div class="score-box" id="dictFillScore"></div>
+  </div>
+</section>
+
+<!-- ========== 六、拓展练习 ========== -->
+<section class="panel" id="panel-tab6">
+  <div class="card-block">
+    <h2>六、拓展练习</h2>
+    <h3>1. 听两遍课文，完成听力练习 (08-4)</h3>
+    <div class="audio-row">
+      <span class="audio-label">🎧 Băng gốc 08-4:</span>
+      <audio class="orig-audio" data-code="18-4" controls preload="metadata" src="audio/18-4.mp3"></audio>
+      <span class="audio-missing" data-for="18-4">⚠️ Chưa tìm thấy audio/18-4.mp3</span>
+    </div>
+    <p class="tag-note">Nghe băng gốc rồi chọn đáp án. Sách để câu hỏi mở; đáp án ở đây lấy theo nội dung bài đọc《刷脸支付》ở mục 2 bên dưới. Nút 🔊 cạnh mỗi câu đọc lại đoạn liên quan bằng giọng tổng hợp.</p>
+    <div id="listenQWrap"></div>
+    <button class="btn" id="checkListenQ">✅ Kiểm tra</button>
+    <div class="score-box" id="listenQScore"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>2. 阅读《刷脸支付》，回答问题 (song ngữ toàn văn)</h3>
+    <button class="btn secondary" id="readAllReading">🔊 Đọc lại bằng giọng tổng hợp</button>
+    <div class="toolbar" style="margin-top:10px;">
+      <label class="chk"><input type="checkbox" id="toggleHideHanziReading"> Ẩn chữ Hán</label>
+      <label class="chk"><input type="checkbox" id="toggleHidePinyinReading"> Ẩn pinyin</label>
+      <label class="chk"><input type="checkbox" id="toggleHideViReading"> Ẩn nghĩa tiếng Việt</label>
+    </div>
+    <div id="readingWrap" style="margin-top:10px;"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>补充词语 — Từ bổ sung của bài đọc</h3>
+    <div class="toolbar">
+      <label class="chk"><input type="checkbox" id="filterUnmasteredRead"> Chỉ hiện từ chưa thuộc</label>
+      <button class="btn secondary" id="shuffleReadBtn">🔀 Xáo trộn</button>
+    </div>
+    <div class="cards-grid" id="readVocabGrid"></div>
+    <h3 style="margin-top:14px;">专有名词</h3>
+    <div style="overflow-x:auto;">
+      <table class="compare-table">
+        <tr><th>Chữ Hán</th><th>Pinyin</th><th>Nghĩa</th></tr>
+        <tr><td>亚马逊 <button class="sp-btn" data-say="亚马逊">🔊</button></td><td class="pinyin">Yàmǎxùn</td><td>Amazon</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="card-block">
+    <h3>活动 — 读课文后回答问题。两人一组，回答的一方要用括号里的词说完整的句子</h3>
+    <div id="speakActWrap"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>3. 写作训练（课后练习）— 我的支付方式</h3>
+    <p>说到买东西，你在中国一般怎样支付？有没有让你印象比较深的购物支付经历？跟你身边的朋友聊一聊这个话题，写一篇 150~200 字的作文，题目可以自己定。请使用“连……都/也……”“不管……都/也……”“只有……才……”。</p>
+    <textarea class="answer-box" id="writingBox" placeholder="Viết bài 150~200 chữ..." style="min-height:160px"></textarea>
+    <div class="tag-note" id="writingCount">Số chữ Hán: 0</div>
+    <button class="btn small secondary" id="writingHintBtn">👁 Xem bài mẫu</button>
+    <div class="hint-box" id="writingHint">《一个烤红薯》<br>在越南的时候，我不管去哪儿，都要带钱包，因为很多小店只收现金。来中国以后，我发现这里的支付方式很不一样。<br>我印象最深的是第一个冬天。那天晚上很冷，我想买一个烤红薯，可是我连一块钱现金都没带。我正着急的时候，卖红薯的老奶奶笑着说：“没关系，扫一下就行！”原来，连路边的小摊都可以用微信支付。<br>从那以后，我赶快绑定了银行卡，也设置了支付密码。现在我出门基本不带现金了，买东西、点外卖、给朋友转账，都用手机，真是方便极了。不过我也明白，只有保护好自己的手机和密码，手机支付才会安全。<br><span class="tag-note">(≈190 chữ · dùng 不管……都……、连……都……、只有……才……)</span></div>
+  </div>
+
+  <div class="card-block">
+    <h3>七、聚宝盆 — 写下这一课新学会的词语和句子</h3>
+    <p class="tag-note">Ghi lại từ và câu hay của bài này (lưu tạm trong trình duyệt của bạn).</p>
+    <textarea class="answer-box" id="jubaopenBox" placeholder="例：一部手机走天下、怪不得、出门在外、连钱包都不带了、只有自己相信了，才会有行动、不管我怎么小心，也还是丢了" style="min-height:110px"></textarea>
+  </div>
+</section>
+
+<!-- ========== ⭐ 造句 ========== -->
+<section class="panel" id="panel-tab7">
+  <div class="card-block">
+    <h2>⭐ 造句 — Đặt câu với từ mới</h2>
+    <p class="tag-note">Mỗi từ mới có 3 câu tiếng Việt: câu <span class="src-badge book">📖 Sách</span> lấy từ nội dung bài học, 2 câu <span class="src-badge">💬 Giao tiếp</span> ở trình độ HSK4. Tự dịch sang tiếng Trung (gõ vào ô hoặc nói ra), rồi bấm 👁 để so đáp án.</p>
+    <div class="toolbar">
+      <label>Từ:
+        <select class="rate-select" id="zjWordFilter"></select>
+      </label>
+      <label class="chk"><input type="checkbox" id="zjHideBook"> Ẩn câu trong sách</label>
+      <button class="btn small secondary" id="zjShowAll">👁 Hiện tất cả đáp án</button>
+      <button class="btn small secondary" id="zjHideAll">🙈 Ẩn tất cả</button>
+      <button class="btn small secondary" id="zjShuffle">🔀 Trộn câu</button>
+      <button class="btn small secondary" id="zjGroupBtn" style="display:none;">↩ Nhóm theo từ</button>
+    </div>
+    <div id="zaojuWrap"></div>
+  </div>
+</section>
+
+<!-- ========== ⭐ 背诵 ========== -->
+<section class="panel" id="panel-tab8">
+  <div class="card-block">
+    <h2>⭐ 背诵 — Học thuộc lòng</h2>
+    <div class="subrec-nav">
+      <button class="active" data-rec="main">主课文</button>
+      <button data-rec="fu">副课文</button>
+      <button data-rec="reading">拓展阅读（刷脸支付）</button>
+    </div>
+    <div class="toolbar">
+      <label>Tốc độ đọc:
+        <select class="rate-select" id="rateSelect">
+          <option value="0.6">Chậm (0.6x)</option>
+          <option value="0.8" selected>Vừa (0.8x)</option>
+          <option value="1">Bình thường (1.0x)</option>
+          <option value="1.2">Nhanh (1.2x)</option>
+        </select>
+      </label>
+      <button class="btn" id="readAllBtn">🔊 Đọc cả bài (giọng tổng hợp)</button>
+    </div>
+    <div class="audio-row" id="recAudioRow">
+      <span class="audio-label" id="recAudioLabel">🎧 Băng gốc 08-2 (toàn bài):</span>
+      <audio class="orig-audio" id="recAudio" data-code="18-2" controls preload="metadata" src="audio/18-2.mp3"></audio>
+      <span class="audio-missing" id="recAudioMissing" data-for="18-2">⚠️ Chưa tìm thấy file audio</span>
+    </div>
+  </div>
+
+  <div class="card-block">
+    <h3>🙈 Học thuộc lòng — ẩn dần theo %</h3>
+    <div class="toolbar">
+      <span>Mức ẩn:</span>
+      <button class="btn small secondary hide-pct active-pct" data-pct="0">0%</button>
+      <button class="btn small secondary hide-pct" data-pct="30">30%</button>
+      <button class="btn small secondary hide-pct" data-pct="60">60%</button>
+      <button class="btn small secondary hide-pct" data-pct="100">100%</button>
+    </div>
+    <p class="tag-note">Bấm vào từ được che (nền xanh) để tự kiểm tra từng chữ.</p>
+    <div id="memorizeWrap"></div>
+  </div>
+
+  <div class="card-block">
+    <h3>✍️ Gõ lại toàn bài từ trí nhớ</h3>
+    <textarea class="answer-box" id="dictationInput" placeholder="Gõ lại phần bạn nhớ được..." style="min-height:120px"></textarea>
+    <button class="btn" id="checkDictation">✅ So sánh với bản gốc</button>
+    <div class="score-box" id="dictationScore"></div>
+    <div id="dictationDiff" style="margin-top:10px; font-family:'Noto Serif SC',serif; font-size:1.1rem; line-height:2;"></div>
+  </div>
+</section>
+
+<!-- ========== ⭐ 综合测试 ========== -->
+<section class="panel" id="panel-tab9">
+  <div class="card-block">
+    <h2>⭐ 综合测试 — Test tổng hợp cuối bài</h2>
+    <p class="tag-note">Câu hỏi trắc nghiệm/đúng-sai trộn ngẫu nhiên: nghĩa từ vựng, từ trọng tâm theo ngữ cảnh, quan hệ từ 连……都/也…… / 不管……都/也…… / 只有……才……, hiểu bài khoá chính, 副课文 và bài đọc《刷脸支付》. Bấm "Làm lại" để đổi thứ tự câu hỏi và luyện lại nhiều lần.</p>
+    <button class="btn" id="startFinalTest">🎯 Bắt đầu / Làm lại</button>
+    <div id="finalTestWrap" style="margin-top:14px;"></div>
+    <button class="btn" id="checkFinalTest" style="display:none;">✅ Nộp bài</button>
+    <div class="score-box" id="finalTestScore"></div>
+  </div>
+</section>
+
+</main>
+
+
+<footer>速通汉语 中级2 · 第八课 · Tài liệu học tập nội bộ</footer>
+
+<div class="modal-overlay" id="charModal">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModalBtn">✕</button>
+    <h3 id="modalTitle">🈶 Phân tích chữ</h3>
+    <div class="char-analysis-grid" id="modalGrid"></div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   DATA
+========================================================= */
+
+const charDict = {
+  "随": {r:"阝(阜)", f:"形声 — 辶 biểu ý (đi theo), 隋 biểu âm", s:"左右, 11 nét", m:"Đi theo (辶) sát gót người khác — \"đi theo, tuỳ ý\".", c:["随手","跟随","随时","随便"]},
+  "身": {r:"身", f:"象形 — hình dáng người đứng nghiêng, bụng hơi ưỡn ra", s:"Độc thể, 7 nét", m:"Hình một người đứng nghiêng, thân hơi cong về phía trước — chỉ \"thân thể, người\".", c:["身体","身材","健身","本身"]},
+  "现": {r:"王(玉)", f:"形声 — 王(玉) biểu ý, 见 biểu âm kiêm ý (nhìn thấy)", s:"左右, 8 nét", m:"Ánh ngọc (王) hiện ra cho người nhìn thấy (见) — \"hiện, hiện tại\".", c:["现象","现实","现在","发现"]},
+  "金": {r:"金", f:"形声 — 《说文》: 今 biểu âm (hình chữ cổ có các chấm chỉ quặng kim loại; cách phân tích còn tranh luận)", s:"独体, 8 nét", m:"Dưới mái (人) có vàng ngọc (王) lấp lánh hai đốm — \"vàng, kim loại, tiền\".", c:["现金","黄金","奖金","金色"]},
+  "出": {r:"凵", f:"会意 — gốc: bàn chân bước ra khỏi hố", s:"独体, 5 nét", m:"Hai ngọn núi (山) chồng lên — bước \"ra\" ngoài.", c:["出生","出去","出现","出发"]},
+  "门": {r:"门", f:"象形 — hình cánh cửa (phồn thể 門 là hai cánh cửa)", s:"独体, 3 nét", m:"Một chấm như núm cửa + khung cửa — \"cửa\".", c:["出门","门口","开门","专门"]},
+  "连": {r:"辶", f:"会意 — 辶 (đi) + 车 (xe): xe nối đuôi nhau mà đi", s:"半包围, 7 nét", m:"Những chiếc xe (车) nối nhau trên đường (辶) — \"liền, nối, ngay cả\".", c:["连……都","连续","接连","连忙"]},
+  "都": {r:"阝(右耳 = 邑)", f:"形声 — 阝(邑, thành ấp) biểu ý, 者 biểu âm", s:"左右, 10 nét", m:"Nơi (阝) tụ tập rất nhiều người (者) — \"kinh đô\" (dū); mượn làm \"đều\" (dōu).", c:["都是","全都","首都","都市"]},
+  "也": {r:"乙(乛)", f:"象形 (nguồn gốc hình chữ còn tranh luận), mượn làm phó từ", s:"独体, 3 nét", m:"Ba nét uốn lượn, viết theo thứ tự 乛 → 丨 → 乚 — \"cũng\".", c:["也是","也许","再也","也好"]},
+  "钱": {r:"钅(金)", f:"形声 — 钅 biểu ý (kim loại), 戋 biểu âm", s:"左右, 10 nét", m:"Tiền xưa đúc bằng kim loại (钅), nhỏ mỏng (戋) — \"tiền\".", c:["钱包","零钱","花钱","价钱"]},
+  "包": {r:"勹", f:"象形 — hình bào thai (巳) được bọc trong bụng mẹ (勹)", s:"半包围, 5 nét", m:"Lớp bọc (勹) ôm lấy thứ bên trong — \"bao, gói, túi\".", c:["包装","书包","面包","包括"]},
+  "基": {r:"土", f:"形声 — 土 biểu ý, 其 biểu âm", s:"上下, 11 nét", m:"Phần đất (土) đặt dưới cùng làm nền — \"nền móng, cơ bản\".", c:["基本","基础","基地","基金"]},
+  "本": {r:"木", f:"指事 — nét ngang ngắn đánh dấu phần gốc của cây (木)", s:"独体, 5 nét", m:"Cây (木) có vạch ở gốc — \"gốc, vốn, bản\".", c:["基本","本来","日本","笔记本"]},
+  "只": {r:"口", f:"会意 (trợ từ ngữ khí gốc: 口 + hơi thoát ra; nay là giản thể gộp 隻 và 衹 — cách phân tích còn tranh luận)", s:"上下, 5 nét", m:"Cái miệng (口) với hai nét toả xuống — \"chỉ\" (zhǐ); lượng từ \"con, chiếc\" (zhī).", c:["只有","只是","只要","一只"]},
+  "有": {r:"月", f:"会意 — 𠂇 (tay) cầm 月 (肉, miếng thịt): có trong tay", s:"半包围(左上包), 6 nét", m:"Bàn tay (𠂇) cầm miếng thịt (月) — \"có\".", c:["有用","没有","只有","有名"]},
+  "才": {r:"一 (theo 新华字典; có từ điển xếp bộ 丿)", f:"象形 — mầm cây vừa nhú khỏi mặt đất (theo 《说文》)", s:"独体, 3 nét", m:"Mầm non (亅 + 丿) xuyên qua mặt đất (一) — \"tài, mới, mới… (muộn)\".", c:["刚才","人才","才能","只有……才……"]},
+  "提": {r:"扌(手)", f:"形声 — 扌 biểu ý (tay), 是 biểu âm", s:"左右, 12 nét", m:"Dùng tay (扌) nhấc lên — \"xách\"; mở rộng: \"nhắc đến\" (提起).", c:["提起","提高","提出","提问"]},
+  "银": {r:"钅(金)", f:"形声 — 钅 biểu ý, 艮 biểu âm", s:"左右, 11 nét", m:"Kim loại (钅) màu trắng — \"bạc\"; 银行: \"ngân hàng\".", c:["银行","银行卡","银色","收银台"]},
+  "行": {r:"行", f:"象形 — hình ngã tư đường", s:"独体, 6 nét", m:"Hình ngã tư đường có thể đi theo nhiều hướng — \"đi, thực hiện, được\" (xíng); cũng đọc háng nghĩa \"hàng, dòng\".", c:["行万里路","不行","旅行","银行"]},
+  "卡": {r:"卜", f:"会意 — 上 + 下: kẹt ở giữa, lên không được xuống không được (qiǎ); kǎ là phiên âm \"card\"", s:"上下, 5 nét", m:"Nửa trên của 上 ghép nửa dưới của 下 — bị \"kẹt\" ở giữa; mượn âm làm \"thẻ\".", c:["银行卡","刷卡","卡片","信用卡"]},
+  "支": {r:"支", f:"会意 — 十(nhánh cây) + 又(tay cầm)", s:"独体, 4 nét", m:"Tay (又) cầm một cành cây (十) — \"chi nhánh, chi trả, chống đỡ\".", c:["支付","支持","支票","分支"]},
+  "付": {r:"亻(人)", f:"会意 — 亻(người) + 寸(bàn tay/tấc)", s:"左右, 5 nét", m:"Người (亻) đưa tay (寸) trao vật cho người khác — \"trả, giao phó\".", c:["支付","付款","对付","应付"]},
+  "宝": {r:"宀", f:"会意 — 宀 (nhà) + 玉 (ngọc): ngọc quý cất trong nhà (giản thể của 寶)", s:"上下, 8 nét", m:"Viên ngọc (玉) cất dưới mái nhà (宀) — \"báu vật, quý\".", c:["宝贝","宝宝","宝贵","支付宝"]},
+  "营": {r:"艹", f:"形声 — giản thể của 營 (宫 biểu ý: nhà ở, 熒 lược biểu âm)", s:"上下, 11 nét", m:"Trại có mái (冖) dựng lên như doanh trại — \"doanh trại, kinh doanh, dinh dưỡng\".", c:["营养","经营","营业","夏令营"]},
+  "业": {r:"一", f:"象形 (giản thể từ 業, hình cái giá treo chuông/khánh có răng cưa)", s:"Độc thể, 5 nét", m:"Hình giá đỡ có răng cưa dùng treo nhạc cụ thời xưa — về sau mang nghĩa \"sự nghiệp, nghề nghiệp\".", c:["业余","职业","毕业","专业"]},
+  "员": {r:"口", f:"会意 — gốc là 口 (hình tròn) trên 鼎 (vạc), nghĩa \"tròn\"; nay dùng chỉ người (giản thể của 員; cách phân tích còn tranh luận)", s:"上下, 7 nét", m:"Cái miệng (口) trên tiền (贝) — người làm công ăn lương: \"nhân viên, thành viên\".", c:["营业员","服务员","演员","员工"]},
+  "当": {r:"⺌", f:"形声 (giản thể của 當) — nghĩa gốc là ruộng tương xứng", s:"上下, 6 nét", m:"Hai bên cân xứng nhau — \"tương đương, đáng, làm\".", c:["适当","当然","当时","相当"]},
+  "时": {r:"日", f:"形声 — 日 biểu ý, 寸 biểu âm (giản thể của 時)", s:"左右, 7 nét", m:"Đo mặt trời (日) từng tấc (寸) — \"thời gian, giờ\".", c:["时代","时光","时候","时间"]},
+  "刷": {r:"刂(刀)", f:"形声 — 刂 biểu ý, 㕞 (lược bớt) biểu âm", s:"左右, 8 nét", m:"Lấy vật (刂) chà qua chà lại như chải tấm vải (巾) — \"chải, quét, quẹt\".", c:["刷卡","刷牙","刷脸","牙刷"]},
+  "红": {r:"纟", f:"形声 — 纟 biểu ý (tơ lụa), 工 biểu âm", s:"Trái-phải, 6 nét", m:"Sợi tơ (纟) được nhuộm thành màu \"đỏ\" (红).", c:["西红柿","红色","红茶","脸红"]},
+  "薯": {r:"艹", f:"形声 — 艹 biểu ý, 署 biểu âm", s:"上下, 16 nét", m:"Loài cây (艹) có củ — \"khoai\".", c:["红薯","白薯","薯条","马铃薯"]},
+  "接": {r:"扌", f:"形声 — 扌 biểu ý (tay), 妾 biểu âm", s:"左右, 11 nét", m:"Đưa tay (扌) ra đón lấy — \"đón, tiếp, nhận\".", c:["接待","接受","迎接","直接"]},
+  "受": {r:"又", f:"会意 — hình hai tay trao và nhận một vật", s:"独体, 8 nét", m:"Hai tay trao-nhận một vật — \"nhận lấy, chịu đựng\".", c:["感受","接受","受到","难受"]},
+  "设": {r:"讠(言)", f:"形声 — 讠 biểu ý (lời nói), 殳 biểu âm kiêm ý (dụng cụ, hành động)", s:"左右, 6 nét", m:"Dùng lời nói (讠) và công cụ (殳) để dựng nên — \"thiết lập, bày ra\".", c:["设计","建设","设备","假设"]},
+  "置": {r:"罒(网)", f:"形声 — 罒 biểu ý, 直 biểu âm", s:"上下, 13 nét", m:"Giăng lưới (罒) cho ngay ngắn (直) — \"đặt, bố trí, thiết lập\".", c:["设置","位置","布置","放置"]},
+  "密": {r:"宀", f:"形声 — 宀 biểu ý (mái nhà, kín đáo), 必 biểu âm", s:"上下, 11 nét", m:"Trong nhà (宀) cất giữ chắc chắn (必) điều gì đó — \"kín, bí mật\".", c:["秘密","密码","亲密","密切"]},
+  "码": {r:"石", f:"形声 — 石 biểu ý, 马 biểu âm", s:"左右, 8 nét", m:"Hòn đá (石) dùng làm quả cân/đếm số — \"mã số, con số\".", c:["密码","号码","页码","二维码"]},
+  "赶": {r:"走", f:"形声 — 走 biểu ý, 干 biểu âm", s:"半包围, 10 nét", m:"Chạy (走) cho kịp — \"đuổi, kịp, vội\".", c:["赶快","赶紧","赶上","赶时间"]},
+  "快": {r:"忄", f:"形声 — 忄 biểu ý (lòng), 夬 biểu âm", s:"左右, 7 nét", m:"Lòng (忄) thoải mái, mọi việc trôi nhanh — \"vui; nhanh\".", c:["快乐","愉快","很快","凉快"]},
+  "绑": {r:"纟(糸)", f:"形声 — 纟 biểu ý (sợi dây), 邦 biểu âm", s:"左右, 9 nét", m:"Dùng dây (纟) buộc chặt — \"buộc, trói\"; 绑定: \"liên kết\".", c:["绑定","捆绑","绑鞋带","绑架"]},
+  "定": {r:"宀", f:"形声 — 宀 biểu ý, 正 (biến thể) biểu âm", s:"上下, 8 nét", m:"Dưới mái nhà (宀) mọi thứ đã ngay ngắn (正) — \"ổn định, quyết định\".", c:["一定","决定","绑定","确定"]},
+  "点": {r:"灬(火)", f:"形声 — 灬 biểu ý (lửa, đốm sáng), 占 biểu âm", s:"上下, 9 nét", m:"Đốm lửa (灬) nhỏ chiếm (占) một vị trí — \"điểm, chấm nhỏ\".", c:["优点","一点儿","点菜","地点"]},
+  "外": {r:"夕", f:"会意 — 夕(buổi tối) + 卜(bói toán, làm trái giờ thường lệ)", s:"左右, 5 nét", m:"Bói toán (卜) vào buổi tối (夕) là việc khác thường, \"bên ngoài\" quy tắc — \"bên ngoài\".", c:["外行","外面","国外","外国"]},
+  "卖": {r:"十", f:"会意 — giản thể của 賣 (出 + 買): đưa hàng ra để đổi tiền", s:"上下, 8 nét", m:"Chữ 买 (mua) thêm 十 ở trên — mua vào thì bán ra: \"bán\".", c:["外卖","买卖","卖完","拍卖"]},
+  "代": {r:"亻(人)", f:"形声 — 亻 biểu ý, 弋 biểu âm", s:"左右, 5 nét", m:"Người (亻) này thay người kia — \"thay thế, đời, thời đại\".", c:["时代","代表","现代","古代"]},
+  "账": {r:"贝", f:"形声 — 贝 biểu ý (tiền), 长 biểu âm", s:"左右, 8 nét", m:"Ghi chép tiền bạc (贝) thành danh sách dài (长) — \"sổ sách, tài khoản\".", c:["账号","转账","结账","算账"]},
+  "号": {r:"口", f:"形声 — 口 biểu ý, 丂 biểu âm (giản thể của 號)", s:"上下, 5 nét", m:"Miệng (口) gọi to — \"hiệu, số, ngày\".", c:["号码","手机号","账号","几号"]},
+  "转": {r:"车", f:"形声 — 车 biểu ý, 专 biểu âm", s:"左右, 8 nét", m:"Bánh xe (车) quay — \"chuyển\" (zhuǎn), \"xoay\" (zhuàn).", c:["转账","转告","转身","好转"]},
+  "理": {r:"王(玉)", f:"形声 — 王(玉) biểu ý (vân đá quý), 里 biểu âm", s:"左右, 11 nét", m:"Mài giũa viên ngọc (王/玉) theo đúng thớ vân của nó (里) — \"lý lẽ, xử lý\".", c:["理想","道理","处理","心理"]},
+  "解": {r:"角", f:"会意 — dùng dao (刀) xẻ sừng (角) trâu (牛)", s:"左右, 13 nét", m:"Lấy dao (刀) tách sừng (角) khỏi con trâu (牛) — \"cởi, giải, hiểu\".", c:["理解","了解","解决","解释"]},
+  "难": {r:"又", f:"形声 — 又(gốc chỉ vướng mắc), 隹 biểu ý (chim)", s:"左右, 10 nét", m:"Con chim (隹) vướng mắc khó thoát — \"khó, hoạn nạn\".", c:["难怪","难过","困难","难得"]},
+  "道": {r:"辶(辵)", f:"会意 — 辶(đi) + 首(đầu, dẫn đầu)", s:"半包围, 12 nét", m:"Người dẫn đầu (首) mở đường đi (辶) — \"con đường\"; suy rộng \"đạo lý, đường lối\".", c:["道理","知道","味道","道路"]},
+  "就": {r:"尢(亠)", f:"会意 — 京(gò cao, kinh đô) + 尤(vượt trội): đến chỗ cao để ở", s:"左右, 12 nét", m:"Tìm đến chỗ cao (京) tốt nhất (尤) mà ở — \"đến gần, liền, ngay\".", c:["就是","成就","早就","一……就……"]},
+  "算": {r:"竹", f:"会意 — 竹 (que tre) + 目 (lược hình bàn tính) + 廾 (hai tay)", s:"上下, 14 nét", m:"Hai tay (廾) xếp que tre (竹) để đếm — \"tính\"; mở rộng \"coi như, kể là\".", c:["算得上","打算","计算","不算"]},
+  "如": {r:"女", f:"会意 — 女(phụ nữ) + 口(lời nói, nghe theo)", s:"左右, 6 nét", m:"Nghe theo lời (口) như ý phụ nữ (女) dặn — \"như, giống như\".", c:["如果","比如","如何","如此"]},
+  "此": {r:"止", f:"会意 — 止(bàn chân) + 匕(người)", s:"左右, 6 nét", m:"Người (匕) dừng chân (止) ngay tại đây — \"này, đây\".", c:["因此","此外","从此","如此"]},
+  "交": {r:"亠", f:"象形 — hình người bắt chéo chân", s:"上下, 6 nét", m:"Hai chân bắt chéo nhau — \"giao nhau, giao tiếp\".", c:["社交","交流","交朋友","交通"]},
+  "换": {r:"扌(手)", f:"形声 — 扌 biểu ý, 奂 biểu âm", s:"左右, 10 nét", m:"Đưa tay (扌) trao đổi — \"đổi\".", c:["交换","换钱","换衣服","转换"]},
+  "脸": {r:"月(肉)", f:"形声 — 月(肉) biểu ý (thân thể), 佥 biểu âm giản thể (gốc 僉)", s:"左右, 10 nét", m:"Phần thịt (月/肉) phía trước đầu, nơi biểu lộ cảm xúc — \"khuôn mặt\".", c:["愁眉苦脸","脸色","洗脸","丢脸"]},
+  "摄": {r:"扌(手)", f:"形声 — 扌 biểu ý, 聂 biểu âm (giản thể của 攝)", s:"左右, 13 nét", m:"Tay (扌) thu lấy những gì tai (耳) mắt nghe thấy — \"thu, chụp\".", c:["摄像头","摄影","拍摄","摄像"]},
+  "像": {r:"亻(人)", f:"形声 — 亻 biểu ý (người, hình dáng), 象 biểu âm kiêm ý (voi, hình tượng)", s:"左右, 13 nét", m:"Hình tượng (象) của một người (亻) được khắc hoạ lại — \"giống, tựa như\".", c:["好像","像……一样","好像是","画像"]},
+  "头": {r:"大", f:"象形／会意 (giản thể, nét giản lược phần đầu cơ thể)", s:"独体, 5 nét", m:"Nét giản lược tượng trưng phần trên cùng cơ thể — \"đầu\".", c:["街头","头发","点头","回头"]},
+  "识": {r:"讠(言)", f:"形声 — 讠 biểu ý, 只 biểu âm (giản thể của 識)", s:"左右, 7 nét", m:"Lời nói (讠) giúp nhận biết — \"biết, nhận ra\".", c:["认识","知识","识别","常识"]},
+  "别": {r:"刂(刀)", f:"会意 — 另(chia riêng ra) + 刂(dao, cắt)", s:"左右, 7 nét", m:"Dùng dao (刂) cắt tách riêng (另) — \"khác, chia lìa; đừng\".", c:["分别","别的","特别","告别"]},
+  "商": {r:"亠 (theo 新华字典; có từ điển xếp bộ 口)", f:"形声 (《说文》: 章 lược làm biểu âm — cách phân tích còn tranh luận)", s:"上下, 11 nét", m:"Dưới mái (亠) có miệng (口) bàn bạc mua bán — \"thương lượng, buôn bán\".", c:["商品","商店","商量","商场"]},
+  "品": {r:"口", f:"会意 — ba chữ 口 xếp lại, nhiều miệng cùng phẩm bình/nếm thử", s:"Hình chữ phẩm (品字形), 9 nét", m:"Ba cái miệng (口) cùng nhau \"nếm/phẩm\" một món đồ.", c:["甜品","产品","食品","品尝"]},
+  "风": {r:"几", f:"象形 giản thể — hình cánh buồm hứng gió", s:"半包围, 4 nét", m:"Luồng khí chuyển động mang theo sức sống — \"gió, phong cảnh (风景)\".", c:["风景","台风","风格","刮风"]},
+  "险": {r:"阝(阜, bên trái)", f:"形声 — 阝 biểu ý (núi đồi), 佥 biểu âm", s:"左右, 9 nét", m:"Đồi núi (阝) hiểm trở — \"nguy hiểm\".", c:["冒险","危险","保险","风险"]},
+  "无": {r:"一", f:"象形 giản thể — hình người múa với hai tay cầm dải lụa", s:"独体, 4 nét", m:"Hình dáng biến mất dần trong điệu múa — \"không có\".", c:["无限","无法","无论","无聊"]},
+  "论": {r:"讠(言)", f:"形声 — 讠 biểu ý (lời nói), 仑 biểu âm kiêm ý (sắp xếp có thứ tự)", s:"左右, 6 nét", m:"Lời nói (讠) được sắp xếp mạch lạc (仑) — \"luận, bàn\".", c:["论文","讨论","理论","无论"]},
+  "何": {r:"亻(人)", f:"会意/形声 — 亻(người) + 可(gốc hình người vác đồ, nghi vấn)", s:"左右, 7 nét", m:"Người (亻) mang vác (可) tự hỏi điều gì — \"gì, nào (何必)\".", c:["何必","为何","如何","任何"]}
+};
+// ---- Từ vựng chính (tab 二、词语) ----
+const vocab = [
+  {id:1, hanzi:"随身", pinyin:"suíshēn", type:"A", meaning:"mang theo bên người", example:"随身带钱"},
+  {id:2, hanzi:"现金", pinyin:"xiànjīn", type:"N", meaning:"tiền mặt", example:"现金支付"},
+  {id:3, hanzi:"出门", pinyin:"chū mén", type:"V", meaning:"ra ngoài, ra khỏi nhà", example:"出门在外，我不管去哪儿，都习惯带一点儿钱。"},
+  {id:4, hanzi:"连……都/也……", pinyin:"lián…dōu/yě…", type:"Conj", meaning:"ngay cả … cũng …; đến … cũng …", example:"我连钱包都不带了。"},
+  {id:5, hanzi:"钱包", pinyin:"qiánbāo", type:"N", meaning:"ví tiền", example:"忘了带钱包"},
+  {id:6, hanzi:"基本", pinyin:"jīběn", type:"Adv", meaning:"về cơ bản, hầu như", example:"基本不用现金"},
+  {id:7, hanzi:"只有……才……", pinyin:"zhǐyǒu…cái…", type:"Conj", meaning:"chỉ có … mới …; chỉ khi … mới …", example:"只有我自己提出用现金，才会用到。"},
+  {id:8, hanzi:"提出", pinyin:"tíchu", type:"VP", meaning:"đưa ra, nêu ra (ý kiến, yêu cầu)", example:"提出意见"},
+  {id:9, hanzi:"银行卡", pinyin:"yínhángkǎ", type:"N", meaning:"thẻ ngân hàng", example:"我一般会带银行卡。"},
+  {id:10, hanzi:"支付宝", pinyin:"zhīfùbǎo", type:"N", meaning:"Alipay — nền tảng thanh toán trực tuyến và di động", example:"一般就会用支付宝或者微信来支付。"},
+  {id:11, hanzi:"营业员", pinyin:"yíngyèyuán", type:"N", meaning:"nhân viên bán hàng", example:"营业员问我想怎么支付。"},
+  {id:12, hanzi:"当时", pinyin:"dāngshí", type:"N", meaning:"lúc đó, khi ấy", example:"当时没有现金"},
+  {id:13, hanzi:"刷卡", pinyin:"shuā kǎ", type:"V", meaning:"quẹt thẻ (thanh toán bằng thẻ)", example:"我当时拿出银行卡，正准备刷卡。"},
+  {id:14, hanzi:"红薯", pinyin:"hóngshǔ", type:"N", meaning:"khoai lang", example:"连买烤红薯都可以微信支付。"},
+  {id:15, hanzi:"接受", pinyin:"jiēshòu", type:"V", meaning:"tiếp nhận, chấp nhận", example:"接受建议"},
+  {id:16, hanzi:"设置", pinyin:"shèzhì", type:"V", meaning:"cài đặt, thiết lập", example:"你可以设置支付密码。"},
+  {id:17, hanzi:"密码", pinyin:"mìmǎ", type:"N", meaning:"mật khẩu, mã PIN", example:"设置银行卡密码"},
+  {id:18, hanzi:"赶快", pinyin:"gǎnkuài", type:"Adv", meaning:"mau, nhanh chóng, vội", example:"赶快设置密码"},
+  {id:19, hanzi:"绑定", pinyin:"bǎngdìng", type:"V", meaning:"liên kết (tài khoản, thẻ)", example:"绑定手机号"},
+  {id:20, hanzi:"点外卖", pinyin:"diǎn wàimài", type:"VP", meaning:"gọi đồ ăn mang đến (đặt đồ ăn online)", example:"他们还经常在网上点外卖呢。"},
+  {id:21, hanzi:"代", pinyin:"dài", type:"V", meaning:"thay, thay mặt, làm hộ", example:"代我向他问好"},
+  {id:22, hanzi:"账号", pinyin:"zhànghào", type:"N", meaning:"số tài khoản, tài khoản", example:"微信账号"},
+  {id:23, hanzi:"转账", pinyin:"zhuǎn zhàng", type:"V", meaning:"chuyển khoản", example:"支付宝转账"}
+];
+vocab.forEach(w=>{ w.chars = w.hanzi.match(/[一-鿿]/g) || []; });
+
+// ---- Từ vựng bổ sung (101–104: tab 五 副课文; 201+: tab 六 拓展练习) ----
+const extraVocab = [
+  {id:101, hanzi:"理解", pinyin:"lǐjiě", type:"V", meaning:"hiểu, lý giải", example:"艾玛对杰克的问题有些不理解。"},
+  {id:102, hanzi:"难道", pinyin:"nándào", type:"Adv", meaning:"lẽ nào, chẳng lẽ (câu hỏi phản vấn)", example:"难道你来中国以后会随身带钱吗？"},
+  {id:103, hanzi:"就算", pinyin:"jiùsuàn", type:"Conj", meaning:"cho dù, dù cho", example:"就算如此，李梅出门还是要带一些现金。"},
+  {id:104, hanzi:"如此", pinyin:"rúcǐ", type:"Pron", meaning:"như thế, như vậy", example:"就算如此"},
+  {id:201, hanzi:"交换", pinyin:"jiāohuàn", type:"V", meaning:"trao đổi, đổi", example:"物物交换"},
+  {id:202, hanzi:"刷脸", pinyin:"shuā liǎn", type:"VP", meaning:"quét khuôn mặt (nhận diện khuôn mặt)", example:"刷脸支付"},
+  {id:203, hanzi:"摄像头", pinyin:"shèxiàngtóu", type:"N", meaning:"camera, máy quay (gắn trên thiết bị)", example:"只要你的脸对着超市的摄像头"},
+  {id:204, hanzi:"识别", pinyin:"shíbié", type:"V", meaning:"nhận diện, phân biệt", example:"人脸识别"},
+  {id:205, hanzi:"商品", pinyin:"shāngpǐn", type:"N", meaning:"hàng hoá, sản phẩm", example:"选择自己喜欢的商品"},
+  {id:206, hanzi:"风险", pinyin:"fēngxiǎn", type:"N", meaning:"rủi ro", example:"刷脸支付会不会有风险呢？"},
+  {id:207, hanzi:"无论如何", pinyin:"wúlùn-rúhé", type:"IDM", meaning:"dù thế nào đi nữa, bất luận thế nào", example:"无论如何，支付方式肯定会变得越来越丰富和方便。"}
+];
+extraVocab.forEach(w=>{ w.chars = w.hanzi.match(/[一-鿿]/g) || []; });
+
+// ---- 主课文 08-2 (tab 四, tái sử dụng ở tab ⭐背诵) ----
+const mainText = [
+  {sp:"杰克", hanzi:"李梅、赵亮，我问你们一个问题，你们平时还{{随身}}带{{现金}}吗？", pinyin:"Lǐ Méi, Zhào Liàng, wǒ wèn nǐmen yí ge wèntí, nǐmen píngshí hái suíshēn dài xiànjīn ma?", vi:"Lý Mai, Triệu Lượng, tớ hỏi các cậu một câu nhé, bình thường các cậu còn mang tiền mặt theo người không?"},
+  {sp:"李梅", hanzi:"带啊，{{出门}}在外，我不管去哪儿，都习惯带一点儿钱。", pinyin:"Dài a, chūmén zài wài, wǒ bùguǎn qù nǎr, dōu xíguàn dài yìdiǎnr qián.", vi:"Có chứ, ra ngoài thì tớ dù đi đâu cũng quen mang theo một ít tiền."},
+  {sp:"赵亮", hanzi:"我跟李梅不一样，我{{连}}{{钱包}}{{都}}不带了。", pinyin:"Wǒ gēn Lǐ Méi bù yíyàng, wǒ lián qiánbāo dōu bú dài le.", vi:"Tớ khác Lý Mai, đến cả ví tớ cũng chẳng mang nữa."},
+  {sp:"艾玛", hanzi:"杰克，你来中国以后会随身带钱吗？", pinyin:"Jiékè, nǐ lái Zhōngguó yǐhòu huì suíshēn dài qián ma?", vi:"Jack, sang Trung Quốc rồi cậu có mang tiền theo người không?"},
+  {sp:"杰克", hanzi:"会啊，我来中国以前，一位在美国的中国朋友告诉我，最好随身带点儿零钱，买东西时方便。不过，来中国以后，我发现很多人都是用手机支付的，我的现金{{基本}}没用。{{只有}}我自己{{提出}}用现金，{{才}}会用到。", pinyin:"Huì a, wǒ lái Zhōngguó yǐqián, yí wèi zài Měiguó de Zhōngguó péngyou gàosu wǒ, zuìhǎo suíshēn dài diǎnr língqián, mǎi dōngxi shí fāngbiàn. Búguò, lái Zhōngguó yǐhòu, wǒ fāxiàn hěn duō rén dōu shì yòng shǒujī zhīfù de, wǒ de xiànjīn jīběn méi yòng. Zhǐyǒu wǒ zìjǐ tíchu yòng xiànjīn, cái huì yòngdào.", vi:"Có chứ, trước khi sang Trung Quốc, một người bạn Trung Quốc ở Mỹ bảo tớ tốt nhất nên mang theo ít tiền lẻ, mua đồ cho tiện. Có điều sang đây rồi, tớ thấy rất nhiều người đều trả bằng điện thoại, tiền mặt của tớ hầu như không dùng đến. Chỉ khi chính tớ đề nghị trả tiền mặt thì mới dùng đến."},
+  {sp:"李梅", hanzi:"艾玛，你呢？", pinyin:"Àimǎ, nǐ ne?", vi:"Emma, còn cậu?"},
+  {sp:"艾玛", hanzi:"我一般会带{{银行卡}}，不过我发现其实连银行卡也可以不带。", pinyin:"Wǒ yìbān huì dài yínhángkǎ, búguò wǒ fāxiàn qíshí lián yínhángkǎ yě kěyǐ bú dài.", vi:"Tớ thường mang thẻ ngân hàng, nhưng tớ phát hiện thật ra đến thẻ ngân hàng cũng có thể không mang."},
+  {sp:"赵亮", hanzi:"是啊，现在一部手机就能走天下。中国人只要有智能手机，一般就会用{{支付宝}}或者微信来支付。", pinyin:"Shì a, xiànzài yí bù shǒujī jiù néng zǒu tiānxià. Zhōngguó rén zhǐyào yǒu zhìnéng shǒujī, yìbān jiù huì yòng Zhīfùbǎo huòzhě Wēixìn lái zhīfù.", vi:"Đúng thế, bây giờ một chiếc điện thoại là đi khắp thiên hạ. Người Trung Quốc chỉ cần có điện thoại thông minh là thường sẽ thanh toán bằng Alipay hoặc WeChat."},
+  {sp:"杰克", hanzi:"怪不得昨天我去买运动鞋，{{营业员}}问我想怎么支付。", pinyin:"Guàibude zuótiān wǒ qù mǎi yùndòngxié, yíngyèyuán wèn wǒ xiǎng zěnme zhīfù.", vi:"Thảo nào hôm qua tớ đi mua giày thể thao, nhân viên bán hàng hỏi tớ muốn thanh toán thế nào."},
+  {sp:"李梅", hanzi:"杰克，你{{当时}}是怎么想的？", pinyin:"Jiékè, nǐ dāngshí shì zěnme xiǎng de?", vi:"Jack, lúc đó cậu nghĩ thế nào?"},
+  {sp:"杰克", hanzi:"我当时拿出银行卡，正准备{{刷卡}}。心想，为什么她还问我要怎么支付呢？", pinyin:"Wǒ dāngshí náchū yínhángkǎ, zhèng zhǔnbèi shuā kǎ. Xīn xiǎng, wèi shénme tā hái wèn wǒ yào zěnme zhīfù ne?", vi:"Lúc đó tớ rút thẻ ngân hàng ra, đang định quẹt thẻ. Trong bụng nghĩ: sao cô ấy còn hỏi mình muốn trả thế nào nhỉ?"},
+  {sp:"艾玛", hanzi:"那是因为除了用银行卡支付以外，还可以用微信和支付宝啊。据说，现在中国的手机支付量世界第一呢。", pinyin:"Nà shì yīnwèi chúle yòng yínhángkǎ zhīfù yǐwài, hái kěyǐ yòng Wēixìn hé Zhīfùbǎo a. Jùshuō, xiànzài Zhōngguó de shǒujī zhīfùliàng shìjiè dì-yī ne.", vi:"Đó là vì ngoài trả bằng thẻ ngân hàng ra, còn có thể dùng WeChat và Alipay mà. Nghe nói hiện nay lượng thanh toán di động của Trung Quốc đứng đầu thế giới đấy."},
+  {sp:"李梅", hanzi:"是啊，手机支付在中国真的发展得太快了。现在不管买便宜的东西还是很贵的东西，都可以自由选择支付方式。付现金，可以；直接刷卡，可以；用手机支付，也可以。当我第一次发现连买烤{{红薯}}都可以微信支付的时候，我就知道我也应该使用手机支付了。", pinyin:"Shì a, shǒujī zhīfù zài Zhōngguó zhēn de fāzhǎn de tài kuài le. Xiànzài bùguǎn mǎi piányi de dōngxi háishi hěn guì de dōngxi, dōu kěyǐ zìyóu xuǎnzé zhīfù fāngshì. Fù xiànjīn, kěyǐ; zhíjiē shuā kǎ, kěyǐ; yòng shǒujī zhīfù, yě kěyǐ. Dāng wǒ dì-yī cì fāxiàn lián mǎi kǎo hóngshǔ dōu kěyǐ Wēixìn zhīfù de shíhou, wǒ jiù zhīdào wǒ yě yīnggāi shǐyòng shǒujī zhīfù le.", vi:"Đúng vậy, thanh toán di động ở Trung Quốc phát triển nhanh quá. Bây giờ dù mua đồ rẻ hay đồ rất đắt đều có thể tự do chọn cách thanh toán. Trả tiền mặt — được; quẹt thẻ trực tiếp — được; trả bằng điện thoại — cũng được. Lần đầu tiên tớ thấy đến mua khoai lang nướng cũng trả được bằng WeChat, tớ biết mình cũng nên dùng thanh toán di động rồi."},
+  {sp:"赵亮", hanzi:"李梅，看来你对新事物不是马上就{{接受}}的。只有自己相信了，才会有行动。不过，我还有一个问题，你为什么还会随身带现金呢？", pinyin:"Lǐ Méi, kànlái nǐ duì xīn shìwù bú shì mǎshàng jiù jiēshòu de. Zhǐyǒu zìjǐ xiāngxìn le, cái huì yǒu xíngdòng. Búguò, wǒ hái yǒu yí ge wèntí, nǐ wèi shénme hái huì suíshēn dài xiànjīn ne?", vi:"Lý Mai, xem ra cậu không phải kiểu tiếp nhận ngay cái mới. Chỉ khi bản thân tin rồi mới hành động. Có điều tớ còn một câu hỏi: sao cậu vẫn mang tiền mặt theo người?"},
+  {sp:"李梅", hanzi:"这是我从小就有的习惯，总认为出门在外，不能不带钱。我包里的200元人民币已经放了半年了都没用出去。", pinyin:"Zhè shì wǒ cóngxiǎo jiù yǒu de xíguàn, zǒng rènwéi chūmén zài wài, bù néng bú dài qián. Wǒ bāo li de liǎngbǎi yuán rénmínbì yǐjīng fàngle bàn nián le dōu méi yòng chūqù.", vi:"Đây là thói quen từ nhỏ của tớ, luôn nghĩ ra ngoài thì không thể không mang tiền. 200 tệ trong túi tớ để nửa năm rồi vẫn chưa tiêu đến."},
+  {sp:"艾玛", hanzi:"我跟李梅差不多。不过，我常常丢手机，不管我怎么小心，也还是丢了两三次。如果手机丢了，该怎么办呢？", pinyin:"Wǒ gēn Lǐ Méi chàbuduō. Búguò, wǒ chángcháng diū shǒujī, bùguǎn wǒ zěnme xiǎoxīn, yě háishi diūle liǎng-sān cì. Rúguǒ shǒujī diū le, gāi zěnme bàn ne?", vi:"Tớ cũng giống Lý Mai. Có điều tớ hay làm mất điện thoại, dù cẩn thận thế nào cũng vẫn mất hai ba lần rồi. Nếu mất điện thoại thì phải làm sao?"},
+  {sp:"赵亮", hanzi:"艾玛，你可以{{设置}}支付{{密码}}，这样就不用担心了。", pinyin:"Àimǎ, nǐ kěyǐ shèzhì zhīfù mìmǎ, zhèyàng jiù búyòng dānxīn le.", vi:"Emma, cậu có thể cài mật khẩu thanh toán, như vậy thì không phải lo nữa."},
+  {sp:"杰克", hanzi:"看来，我得{{赶快}}去微信{{绑定}}我的中国银行卡，这样以后出门就不用带银行卡和现金了。", pinyin:"Kànlái, wǒ děi gǎnkuài qù Wēixìn bǎngdìng wǒ de Zhōngguó yínhángkǎ, zhèyàng yǐhòu chūmén jiù búyòng dài yínhángkǎ hé xiànjīn le.", vi:"Xem ra tớ phải mau vào WeChat liên kết thẻ ngân hàng Trung Quốc của tớ, như thế sau này ra ngoài không cần mang thẻ và tiền mặt nữa."},
+  {sp:"赵亮", hanzi:"杰克，你是该学着用微信支付了。你知道吗？连我家80多岁的爷爷、奶奶都学会了微信支付，他们还经常在网上{{点外卖}}呢。", pinyin:"Jiékè, nǐ shì gāi xuézhe yòng Wēixìn zhīfù le. Nǐ zhīdào ma? Lián wǒ jiā bāshí duō suì de yéye, nǎinai dōu xuéhuìle Wēixìn zhīfù, tāmen hái jīngcháng zài wǎngshang diǎn wàimài ne.", vi:"Jack, cậu đúng là nên tập dùng WeChat Pay rồi. Cậu biết không? Đến ông bà hơn 80 tuổi nhà tớ cũng đã biết trả bằng WeChat, họ còn thường xuyên đặt đồ ăn trên mạng nữa cơ."},
+  {sp:"艾玛", hanzi:"对了，你们让我{{代}}买的音乐剧的票来了，钱你们打算怎么支付？每人87元。", pinyin:"Duì le, nǐmen ràng wǒ dài mǎi de yīnyuèjù de piào lái le, qián nǐmen dǎsuàn zěnme zhīfù? Měi rén bāshíqī yuán.", vi:"À phải rồi, vé nhạc kịch các cậu nhờ tớ mua hộ đến rồi, tiền các cậu định trả thế nào? Mỗi người 87 tệ."},
+  {sp:"赵亮", hanzi:"艾玛，你有支付宝或者微信{{账号}}吗？我{{转账}}给你。", pinyin:"Àimǎ, nǐ yǒu Zhīfùbǎo huòzhě Wēixìn zhànghào ma? Wǒ zhuǎnzhàng gěi nǐ.", vi:"Emma, cậu có tài khoản Alipay hoặc WeChat không? Tớ chuyển khoản cho cậu."},
+  {sp:"杰克", hanzi:"我给你100元现金行吗？", pinyin:"Wǒ gěi nǐ yìbǎi yuán xiànjīn xíng ma?", vi:"Tớ đưa cậu 100 tệ tiền mặt được không?"},
+  {sp:"艾玛", hanzi:"杰克，我没有零钱，那就不找零了啊！", pinyin:"Jiékè, wǒ méiyǒu língqián, nà jiù bù zhǎo líng le a!", vi:"Jack, tớ không có tiền lẻ, thế thì không thối lại đâu nhé!"},
+  {sp:"杰克", hanzi:"那不行，我马上绑定银行卡，微信转账给你。", pinyin:"Nà bù xíng, wǒ mǎshàng bǎngdìng yínhángkǎ, Wēixìn zhuǎnzhàng gěi nǐ.", vi:"Thế thì không được, tớ liên kết thẻ ngân hàng ngay, chuyển khoản WeChat cho cậu."},
+  {sp:"李梅", hanzi:"那我也转账吧。", pinyin:"Nà wǒ yě zhuǎnzhàng ba.", vi:"Vậy tớ cũng chuyển khoản nhé."}
+];
+
+// ---- 副课文 08-3《你想怎么支付？》 ----
+const fuText = [
+  {hanzi:"今天，杰克问李梅和赵亮平时是不是还会随身带钱。李梅的习惯是，出门在外，不管去哪儿，都要带一点儿钱。赵亮跟李梅完全不同，他连钱包都不带了。", pinyin:"Jīntiān, Jiékè wèn Lǐ Méi hé Zhào Liàng píngshí shì bu shì hái huì suíshēn dài qián. Lǐ Méi de xíguàn shì, chūmén zài wài, bùguǎn qù nǎr, dōu yào dài yìdiǎnr qián. Zhào Liàng gēn Lǐ Méi wánquán bùtóng, tā lián qiánbāo dōu bú dài le.", vi:"Hôm nay, Jack hỏi Lý Mai và Triệu Lượng bình thường có còn mang tiền theo người không. Thói quen của Lý Mai là ra ngoài thì dù đi đâu cũng phải mang theo một ít tiền. Triệu Lượng thì hoàn toàn khác Lý Mai, đến ví cậu ấy cũng không mang nữa."},
+  {hanzi:"艾玛对杰克的问题有些不{{理解}}，问杰克：“{{难道}}你来中国以后会随身带钱吗？”杰克说他会随身带钱，因为在美国的一位中国朋友告诉他，最好随身带点儿零钱，买东西方便。不过，来中国后，杰克发现很多人都是用手机支付的。", pinyin:"Àimǎ duì Jiékè de wèntí yǒuxiē bù lǐjiě, wèn Jiékè: “Nándào nǐ lái Zhōngguó yǐhòu huì suíshēn dài qián ma?” Jiékè shuō tā huì suíshēn dài qián, yīnwèi zài Měiguó de yí wèi Zhōngguó péngyou gàosu tā, zuìhǎo suíshēn dài diǎnr língqián, mǎi dōngxi fāngbiàn. Búguò, lái Zhōngguó hòu, Jiékè fāxiàn hěn duō rén dōu shì yòng shǒujī zhīfù de.", vi:"Emma hơi không hiểu câu hỏi của Jack, hỏi lại Jack: “Chẳng lẽ sang Trung Quốc rồi cậu vẫn mang tiền theo người à?” Jack nói cậu có mang, vì một người bạn Trung Quốc ở Mỹ bảo cậu tốt nhất nên mang ít tiền lẻ cho tiện mua đồ. Nhưng sang Trung Quốc rồi, Jack thấy rất nhiều người đều thanh toán bằng điện thoại."},
+  {hanzi:"艾玛一般会带银行卡，但是最近她发现其实银行卡也完全可以不带。昨天杰克去买运动鞋，他当时已经拿出银行卡准备刷卡，营业员还问他想怎么支付。杰克当时不明白怎么回事，现在他知道为什么营业员会这样问了。因为除了用银行卡支付以外，还可以用微信和支付宝。用赵亮的话来说，在中国可以一部手机走天下。因为中国人只要有智能手机，一般都会用支付宝或者微信支付。", pinyin:"Àimǎ yìbān huì dài yínhángkǎ, dànshì zuìjìn tā fāxiàn qíshí yínhángkǎ yě wánquán kěyǐ bú dài. Zuótiān Jiékè qù mǎi yùndòngxié, tā dāngshí yǐjīng náchū yínhángkǎ zhǔnbèi shuā kǎ, yíngyèyuán hái wèn tā xiǎng zěnme zhīfù. Jiékè dāngshí bù míngbai zěnme huí shì, xiànzài tā zhīdào wèi shénme yíngyèyuán huì zhèyàng wèn le. Yīnwèi chúle yòng yínhángkǎ zhīfù yǐwài, hái kěyǐ yòng Wēixìn hé Zhīfùbǎo. Yòng Zhào Liàng de huà lái shuō, zài Zhōngguó kěyǐ yí bù shǒujī zǒu tiānxià. Yīnwèi Zhōngguó rén zhǐyào yǒu zhìnéng shǒujī, yìbān dōu huì yòng Zhīfùbǎo huòzhě Wēixìn zhīfù.", vi:"Emma thường mang thẻ ngân hàng, nhưng gần đây cô phát hiện thật ra thẻ ngân hàng cũng hoàn toàn có thể không mang. Hôm qua Jack đi mua giày thể thao, lúc đó cậu đã rút thẻ ra chuẩn bị quẹt, nhân viên bán hàng vẫn hỏi cậu muốn thanh toán thế nào. Khi ấy Jack không hiểu chuyện gì, giờ thì cậu biết vì sao nhân viên lại hỏi như vậy: vì ngoài thẻ ngân hàng ra còn có thể dùng WeChat và Alipay. Theo lời Triệu Lượng, ở Trung Quốc có thể một chiếc điện thoại đi khắp thiên hạ, vì người Trung Quốc chỉ cần có điện thoại thông minh là thường đều thanh toán bằng Alipay hoặc WeChat."},
+  {hanzi:"中国人的支付方式这几年变化很快，而李梅对新事物的出现不是马上就能接受的。只有她自己相信了，才会有行动。当李梅第一次发现连买烤红薯都可以微信支付的时候，她觉得她自己也应该使用手机支付了。艾玛跟李梅差不多，不过她担心的是自己常常丢手机，这样的话，手机支付是否安全。赵亮建议艾玛设置支付密码，这样就可以放心了。", pinyin:"Zhōngguó rén de zhīfù fāngshì zhè jǐ nián biànhuà hěn kuài, ér Lǐ Méi duì xīn shìwù de chūxiàn bú shì mǎshàng jiù néng jiēshòu de. Zhǐyǒu tā zìjǐ xiāngxìn le, cái huì yǒu xíngdòng. Dāng Lǐ Méi dì-yī cì fāxiàn lián mǎi kǎo hóngshǔ dōu kěyǐ Wēixìn zhīfù de shíhou, tā juéde tā zìjǐ yě yīnggāi shǐyòng shǒujī zhīfù le. Àimǎ gēn Lǐ Méi chàbuduō, búguò tā dānxīn de shì zìjǐ chángcháng diū shǒujī, zhèyàng dehuà, shǒujī zhīfù shìfǒu ānquán. Zhào Liàng jiànyì Àimǎ shèzhì zhīfù mìmǎ, zhèyàng jiù kěyǐ fàngxīn le.", vi:"Cách thanh toán của người Trung Quốc mấy năm nay thay đổi rất nhanh, còn Lý Mai thì không phải người tiếp nhận ngay những cái mới xuất hiện. Chỉ khi chính cô tin rồi mới hành động. Lần đầu tiên Lý Mai thấy đến mua khoai lang nướng cũng trả được bằng WeChat, cô thấy mình cũng nên dùng thanh toán di động. Emma cũng gần giống Lý Mai, có điều cô lo mình hay làm mất điện thoại, như vậy thì thanh toán di động có an toàn không. Triệu Lượng khuyên Emma cài mật khẩu thanh toán, như thế là có thể yên tâm."},
+  {hanzi:"艾玛前几天了解到，中国的手机支付量世界第一。赵亮说手机支付在中国发展太快了，连他家80多岁的爷爷、奶奶也学会用微信支付，在网上点外卖了。说得杰克想赶快去绑定自己的中国银行卡，他以后也可以不带银行卡和现金出门了。", pinyin:"Àimǎ qián jǐ tiān liǎojiě dào, Zhōngguó de shǒujī zhīfùliàng shìjiè dì-yī. Zhào Liàng shuō shǒujī zhīfù zài Zhōngguó fāzhǎn tài kuài le, lián tā jiā bāshí duō suì de yéye, nǎinai yě xuéhuì yòng Wēixìn zhīfù, zài wǎngshang diǎn wàimài le. Shuō de Jiékè xiǎng gǎnkuài qù bǎngdìng zìjǐ de Zhōngguó yínhángkǎ, tā yǐhòu yě kěyǐ bú dài yínhángkǎ hé xiànjīn chūmén le.", vi:"Mấy hôm trước Emma được biết lượng thanh toán di động của Trung Quốc đứng đầu thế giới. Triệu Lượng nói thanh toán di động ở Trung Quốc phát triển nhanh quá, đến ông bà hơn 80 tuổi nhà cậu cũng biết trả bằng WeChat, đặt đồ ăn trên mạng rồi. Nghe nói vậy Jack muốn mau đi liên kết thẻ ngân hàng Trung Quốc của mình, sau này cậu cũng có thể ra ngoài không cần mang thẻ và tiền mặt."},
+  {hanzi:"说到买东西的支付方式，现在不管买便宜的东西还是贵的东西，都可以自由选择支付方式。不管是付现金还是刷卡，或者想用手机支付，都可以，真是方便极了。", pinyin:"Shuōdào mǎi dōngxi de zhīfù fāngshì, xiànzài bùguǎn mǎi piányi de dōngxi háishi guì de dōngxi, dōu kěyǐ zìyóu xuǎnzé zhīfù fāngshì. Bùguǎn shì fù xiànjīn háishi shuā kǎ, huòzhě xiǎng yòng shǒujī zhīfù, dōu kěyǐ, zhēn shì fāngbiàn jí le.", vi:"Nói đến cách thanh toán khi mua đồ, bây giờ dù mua đồ rẻ hay đồ đắt đều có thể tự do chọn cách thanh toán. Dù là trả tiền mặt hay quẹt thẻ, hoặc muốn trả bằng điện thoại, đều được, thật là tiện vô cùng."},
+  {hanzi:"{{就算}}{{如此}}，李梅出门还是要带一些现金，这是她小时候就有的习惯，不过她包里的200元人民币已经放了半年了都没用出去。艾玛想起来，她给大家代买的音乐剧的票已经拿到了，每人87元。艾玛问大家想怎么支付，赵亮当然是想用支付宝或者微信转账，杰克有100元现金，但艾玛没有零钱找给杰克，杰克决定马上去微信绑定银行卡，也转账给艾玛。李梅见大家都转账，也决定用微信转账。", pinyin:"Jiùsuàn rúcǐ, Lǐ Méi chūmén háishi yào dài yìxiē xiànjīn, zhè shì tā xiǎoshíhou jiù yǒu de xíguàn, búguò tā bāo li de liǎngbǎi yuán rénmínbì yǐjīng fàngle bàn nián le dōu méi yòng chūqù. Àimǎ xiǎng qǐlái, tā gěi dàjiā dài mǎi de yīnyuèjù de piào yǐjīng nádào le, měi rén bāshíqī yuán. Àimǎ wèn dàjiā xiǎng zěnme zhīfù, Zhào Liàng dāngrán shì xiǎng yòng Zhīfùbǎo huòzhě Wēixìn zhuǎnzhàng, Jiékè yǒu yìbǎi yuán xiànjīn, dàn Àimǎ méiyǒu língqián zhǎo gěi Jiékè, Jiékè juédìng mǎshàng qù Wēixìn bǎngdìng yínhángkǎ, yě zhuǎnzhàng gěi Àimǎ. Lǐ Méi jiàn dàjiā dōu zhuǎnzhàng, yě juédìng yòng Wēixìn zhuǎnzhàng.", vi:"Dù vậy, Lý Mai ra ngoài vẫn phải mang ít tiền mặt, đó là thói quen có từ nhỏ của cô, có điều 200 tệ trong túi cô đã để nửa năm rồi vẫn chưa tiêu. Emma chợt nhớ ra, vé nhạc kịch cô mua hộ mọi người đã nhận được rồi, mỗi người 87 tệ. Emma hỏi mọi người muốn trả thế nào: Triệu Lượng đương nhiên muốn chuyển khoản bằng Alipay hoặc WeChat; Jack có 100 tệ tiền mặt nhưng Emma không có tiền lẻ để thối, Jack quyết định đi liên kết thẻ ngân hàng với WeChat ngay để chuyển khoản cho Emma. Lý Mai thấy mọi người đều chuyển khoản, cũng quyết định chuyển khoản bằng WeChat."}
+];
+
+// ---- 拓展练习 阅读：刷脸支付 (băng 08-4) ----
+const readingText = [
+  {hanzi:"随着技术的发展，现代人的生活方式越来越智能化。比如，支付方式从最早的物物{{交换}}到用钱买东西，再到使用银行卡。21世纪，我们已经实现智能支付，使用一部绑定银行卡的手机就可以走遍天下了。", pinyin:"Suízhe jìshù de fāzhǎn, xiàndàirén de shēnghuó fāngshì yuèláiyuè zhìnénghuà. Bǐrú, zhīfù fāngshì cóng zuì zǎo de wù wù jiāohuàn dào yòng qián mǎi dōngxi, zài dào shǐyòng yínhángkǎ. Èrshíyī shìjì, wǒmen yǐjīng shíxiàn zhìnéng zhīfù, shǐyòng yí bù bǎngdìng yínhángkǎ de shǒujī jiù kěyǐ zǒubiàn tiānxià le.", vi:"Cùng với sự phát triển của công nghệ, lối sống của người hiện đại ngày càng thông minh hoá. Ví dụ, cách thanh toán đi từ trao đổi hàng lấy hàng thời xa xưa đến dùng tiền mua đồ, rồi đến dùng thẻ ngân hàng. Thế kỷ 21, chúng ta đã thực hiện được thanh toán thông minh, dùng một chiếc điện thoại liên kết thẻ ngân hàng là có thể đi khắp thiên hạ."},
+  {hanzi:"其实，还有一种支付方式更方便，那就是{{刷脸}}支付。什么意思？就是你去超市买完东西，只要你的脸对着超市的{{摄像头}}，连密码也不需要，就可以完成支付。", pinyin:"Qíshí, hái yǒu yì zhǒng zhīfù fāngshì gèng fāngbiàn, nà jiù shì shuā liǎn zhīfù. Shénme yìsi? Jiù shì nǐ qù chāoshì mǎiwán dōngxi, zhǐyào nǐ de liǎn duìzhe chāoshì de shèxiàngtóu, lián mìmǎ yě bù xūyào, jiù kěyǐ wánchéng zhīfù.", vi:"Thật ra còn một cách thanh toán tiện hơn, đó là thanh toán bằng khuôn mặt. Nghĩa là gì? Tức là bạn đi siêu thị mua đồ xong, chỉ cần hướng mặt về phía camera của siêu thị, đến mật khẩu cũng không cần, là có thể hoàn tất thanh toán."},
+  {hanzi:"刷脸支付的基础是计算机可以做到人脸{{识别}}。不管两个人长得多么像，计算机都能识别出不同的地方。亚马逊商店和支付宝在有的地方已经可以使用刷脸支付。我们可以想象一下，当你走进商店或者超市，选择自己喜欢的{{商品}}，不需要刷卡或手机支付，只要把自己的脸对着摄像头刷一下，支付就完成了，你可以直接拿走选好的东西。这多么方便！", pinyin:"Shuā liǎn zhīfù de jīchǔ shì jìsuànjī kěyǐ zuòdào rénliǎn shíbié. Bùguǎn liǎng ge rén zhǎng de duōme xiàng, jìsuànjī dōu néng shíbié chū bùtóng de dìfang. Yàmǎxùn shāngdiàn hé Zhīfùbǎo zài yǒu de dìfang yǐjīng kěyǐ shǐyòng shuā liǎn zhīfù. Wǒmen kěyǐ xiǎngxiàng yíxià, dāng nǐ zǒujìn shāngdiàn huòzhě chāoshì, xuǎnzé zìjǐ xǐhuan de shāngpǐn, bù xūyào shuā kǎ huò shǒujī zhīfù, zhǐyào bǎ zìjǐ de liǎn duìzhe shèxiàngtóu shuā yíxià, zhīfù jiù wánchéng le, nǐ kěyǐ zhíjiē názǒu xuǎnhǎo de dōngxi. Zhè duōme fāngbiàn!", vi:"Nền tảng của thanh toán bằng khuôn mặt là máy tính có thể nhận diện khuôn mặt người. Dù hai người trông giống nhau đến đâu, máy tính đều nhận ra được chỗ khác nhau. Cửa hàng Amazon và Alipay ở một số nơi đã có thể dùng thanh toán bằng khuôn mặt. Hãy thử tưởng tượng: khi bạn bước vào cửa hàng hay siêu thị, chọn món hàng mình thích, không cần quẹt thẻ hay trả bằng điện thoại, chỉ cần hướng mặt về camera quét một cái là thanh toán xong, bạn có thể mang thẳng đồ đã chọn đi. Tiện biết bao!"},
+  {hanzi:"刷脸支付的确是非常方便，特别是对老人来说，买东西会变得很容易。但是，刷脸支付会不会有{{风险}}呢？由于不需要密码，要是坏人要我用我的脸刷脸支付，那该怎么办呢？这个问题还真是要好好儿思考一下。大家只有对刷脸支付没有任何担心时，才会使用这种支付方式。", pinyin:"Shuā liǎn zhīfù díquè shì fēicháng fāngbiàn, tèbié shì duì lǎorén lái shuō, mǎi dōngxi huì biàn de hěn róngyì. Dànshì, shuā liǎn zhīfù huì bu huì yǒu fēngxiǎn ne? Yóuyú bù xūyào mìmǎ, yàoshi huàirén yào wǒ yòng wǒ de liǎn shuā liǎn zhīfù, nà gāi zěnme bàn ne? Zhège wèntí hái zhēn shì yào hǎohāor sīkǎo yíxià. Dàjiā zhǐyǒu duì shuā liǎn zhīfù méiyǒu rènhé dānxīn shí, cái huì shǐyòng zhè zhǒng zhīfù fāngshì.", vi:"Thanh toán bằng khuôn mặt quả thật rất tiện, đặc biệt với người già, mua đồ sẽ trở nên rất dễ dàng. Nhưng thanh toán bằng khuôn mặt có rủi ro không? Vì không cần mật khẩu, nếu kẻ xấu ép tôi dùng mặt mình để thanh toán thì phải làm sao? Vấn đề này thật sự cần suy nghĩ kỹ. Mọi người chỉ khi không còn chút lo lắng nào về thanh toán bằng khuôn mặt thì mới dùng cách thanh toán này."},
+  {hanzi:"{{无论如何}}，支付方式肯定会随着技术的发展变得越来越丰富和方便。", pinyin:"Wúlùn-rúhé, zhīfù fāngshì kěndìng huì suízhe jìshù de fāzhǎn biàn de yuèláiyuè fēngfù hé fāngbiàn.", vi:"Dù thế nào đi nữa, cách thanh toán chắc chắn sẽ ngày càng phong phú và tiện lợi theo sự phát triển của công nghệ."}
+];
+
+/* =========================================================
+   TIỆN ÍCH CHUNG
+========================================================= */
+let zhVoice = null;
+function pickVoice(){
+  const voices = speechSynthesis.getVoices();
+  zhVoice = voices.find(v=>v.lang && v.lang.toLowerCase().startsWith('zh')) || null;
+}
+if('speechSynthesis' in window){
+  pickVoice();
+  speechSynthesis.onvoiceschanged = pickVoice;
+}
+function speak(text, rate){
+  if(!('speechSynthesis' in window)){ alert('Trình duyệt không hỗ trợ đọc giọng nói.'); return; }
+  const clean = text.replace(/\{\{|\}\}/g,'');
+  const u = new SpeechSynthesisUtterance(clean);
+  u.lang = 'zh-CN';
+  if(zhVoice) u.voice = zhVoice;
+  u.rate = rate || 0.9;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+function stripMarks(s){ return s.replace(/\{\{|\}\}/g,''); }
+
+document.querySelectorAll('audio.orig-audio').forEach(a=>{
+  a.addEventListener('error', ()=>{
+    a.style.display = 'none';
+    const warn = a.parentElement ? a.parentElement.querySelector('.audio-missing') : null;
+    if(warn) warn.style.display = 'inline';
+  });
+});
+function shuffleArr(a){
+  const arr = a.slice();
+  for(let i=arr.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]] = [arr[j],arr[i]];
+  }
+  return arr;
+}
+
+/* =========================================================
+   TAB SWITCHING
+========================================================= */
+document.querySelectorAll('.tab-btn').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('section.panel').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-'+btn.dataset.tab).classList.add('active');
+  });
+});
+
+/* =========================================================
+   四、主课文 — render bài khoá
+========================================================= */
+function renderMainText(){
+  const wrap = document.getElementById('mainTextWrap');
+  wrap.innerHTML = '';
+  mainText.forEach((line, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'bi-line';
+    const hanziHtml = line.hanzi.replace(/\{\{(.*?)\}\}/g, '<b style="color:var(--gold)">$1</b>');
+    div.innerHTML = `<div class="speaker">${line.sp}</div><div>
+      <div class="hanzi${line.stage ? ' stage' : ''}">${hanziHtml} <button class="sp-btn" data-idx="${idx}">🔊</button></div>
+      <div class="pinyin">${line.pinyin}</div>
+      <div class="vi">${line.vi}</div>
+    </div>`;
+    wrap.appendChild(div);
+  });
+  wrap.querySelectorAll('.sp-btn').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      const idx = b.dataset.idx;
+      speak(stripMarks(mainText[idx].hanzi), 0.85);
+    });
+  });
+}
+renderMainText();
+document.getElementById('toggleHideHanzi').addEventListener('change', e=>{
+  const w = document.getElementById('mainTextWrap');
+  w.classList.toggle('hide-hz', e.target.checked);
+  w.querySelectorAll('.hanzi.revealed').forEach(h=>h.classList.remove('revealed'));
+});
+document.getElementById('toggleHidePinyin').addEventListener('change', e=>{
+  document.getElementById('mainTextWrap').classList.toggle('hide-py', e.target.checked);
+});
+document.getElementById('toggleHideVi').addEventListener('change', e=>{
+  document.getElementById('mainTextWrap').classList.toggle('hide-vi', e.target.checked);
+});
+
+/* =========================================================
+   一、热身
+========================================================= */
+const warmupItems = [
+  {q:"1. 你知道的支付方式有哪些？", hint:"Gợi ý mẫu: 我知道的支付方式有很多：付现金、刷银行卡、用手机支付（比如微信支付、支付宝），还有网上银行转账。现在有的地方连刷脸支付都可以用了。"},
+  {q:"2. 当你购物或者需要付钱的时候，一般怎么支付？", hint:"Gợi ý mẫu: 我一般用手机支付，因为又快又方便，出门不用带钱包。不过，只有在不能用手机的小店，我才会付现金。买比较贵的东西的时候，我有时候也会刷卡。"}
+];
+function renderWarmup(){
+  const wrap = document.getElementById('warmupWrap');
+  wrap.innerHTML = '';
+  warmupItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.innerHTML = `<div>${item.q}</div>
+      <textarea class="answer-box" placeholder="Trả lời bằng tiếng Trung..."></textarea>
+      <button class="btn small secondary" data-hint="${idx}">👁 Xem gợi ý đáp án</button>
+      <div class="hint-box" id="wuhint-${idx}">${item.hint}</div>`;
+    wrap.appendChild(div);
+    div.querySelector('[data-hint]').addEventListener('click', ()=>{
+      document.getElementById('wuhint-'+idx).classList.toggle('show');
+    });
+  });
+}
+renderWarmup();
+
+/* =========================================================
+   二、词语 — VOCAB CARDS (+ thẻ bổ sung tab 五/六)
+========================================================= */
+const mastered = {};
+let vocabOrder = vocab.map(w=>w.id);
+// 副课文 补充词语 (id 101–105) ở tab 五; bài đọc 补充词语 (id 201–209) ở tab 六
+let fuOrder = extraVocab.filter(w=>w.id<200).map(w=>w.id);
+let readOrder = extraVocab.filter(w=>w.id>200).map(w=>w.id);
+
+function renderCards(containerId, dataArr, order, masteredFilterId){
+  const grid = document.getElementById(containerId);
+  const onlyUnmastered = document.getElementById(masteredFilterId).checked;
+  grid.innerHTML = '';
+  order.forEach(id=>{
+    const w = dataArr.find(x=>x.id===id);
+    if(!w) return;
+    if(onlyUnmastered && mastered[w.id]) return;
+    const card = document.createElement('div');
+    card.className = 'flip-card';
+    card.innerHTML = `
+      <div class="flip-inner">
+        <div class="flip-face front">
+          <span class="word-type">${typeLabel(w.type)}</span>
+          <span class="mastered-badge">${mastered[w.id] ? '⭐' : ''}</span>
+          <div class="card-hanzi">${w.hanzi}</div>
+          <button class="speak-btn" data-say="${w.hanzi}">🔊 Phát âm</button>
+        </div>
+        <div class="flip-face back">
+          <div class="back-pinyin pinyin">${w.pinyin}</div>
+          <div class="back-meaning">${w.meaning}</div>
+          <div class="back-example">VD: ${stripMarks(w.example)}</div>
+          <div class="card-actions">
+            <button class="mini-btn analyze-btn" data-id="${w.id}">🈶 Phân tích chữ</button>
+            <button class="mini-btn master-btn ${mastered[w.id]?'on':''}" data-id="${w.id}">${mastered[w.id] ? '✔ Đã thuộc' : 'Đánh dấu đã thuộc'}</button>
+          </div>
+        </div>
+      </div>`;
+    card.addEventListener('click', (e)=>{
+      if(e.target.closest('button')) return;
+      card.classList.toggle('flipped');
+    });
+    card.querySelector('.speak-btn').addEventListener('click', (e)=>{
+      e.stopPropagation();
+      speak(w.hanzi, 0.85);
+    });
+    card.querySelector('.analyze-btn').addEventListener('click', (e)=>{
+      e.stopPropagation();
+      openCharAnalysis(w.id);
+    });
+    card.querySelector('.master-btn').addEventListener('click', (e)=>{
+      e.stopPropagation();
+      toggleMastered(w.id);
+    });
+    grid.appendChild(card);
+  });
+  document.getElementById('masteredCount') && (document.getElementById('masteredCount').textContent =
+    `Đã thuộc: ${vocab.filter(w=>mastered[w.id]).length}/${vocab.length}`);
+}
+
+function typeLabel(t){
+  return {N:'Danh từ', V:'Động từ', A:'Tính từ', Pt:'Trợ từ', IDM:'Thành ngữ/Tục ngữ', PN:'Danh từ riêng', VO:'Động từ ly hợp', Adv:'Phó từ', Conj:'Liên từ', VP:'Cụm động từ', Prep:'Giới từ', 'A&Adv':'Tính từ/Phó từ', 'N&A':'Danh từ/Tính từ', 'N&V':'Danh từ/Động từ', 'V&N':'Động từ/Danh từ', 'A&N':'Tính từ/Danh từ', 'V&A':'Động từ/Tính từ', 'N&V&A':'Danh từ/Động từ/Tính từ', 'Adv&V':'Phó từ/Động từ', 'Pron&Adv':'Đại từ/Phó từ'}[t] || t;
+}
+
+function toggleMastered(id){
+  mastered[id] = !mastered[id];
+  renderCards('vocabGrid', vocab, vocabOrder, 'filterUnmastered');
+  renderCards('fuVocabGrid', extraVocab, fuOrder, 'filterUnmasteredFu');
+  renderCards('readVocabGrid', extraVocab, readOrder, 'filterUnmasteredRead');
+}
+
+document.getElementById('filterUnmastered').addEventListener('change', ()=> renderCards('vocabGrid', vocab, vocabOrder, 'filterUnmastered'));
+document.getElementById('filterUnmasteredFu').addEventListener('change', ()=> renderCards('fuVocabGrid', extraVocab, fuOrder, 'filterUnmasteredFu'));
+document.getElementById('filterUnmasteredRead').addEventListener('change', ()=> renderCards('readVocabGrid', extraVocab, readOrder, 'filterUnmasteredRead'));
+document.getElementById('shuffleBtn').addEventListener('click', ()=>{ vocabOrder = shuffleArr(vocabOrder); renderCards('vocabGrid', vocab, vocabOrder, 'filterUnmastered'); });
+document.getElementById('shuffleFuBtn').addEventListener('click', ()=>{ fuOrder = shuffleArr(fuOrder); renderCards('fuVocabGrid', extraVocab, fuOrder, 'filterUnmasteredFu'); });
+document.getElementById('shuffleReadBtn').addEventListener('click', ()=>{ readOrder = shuffleArr(readOrder); renderCards('readVocabGrid', extraVocab, readOrder, 'filterUnmasteredRead'); });
+
+/* =========================================================
+   二、词语 — CHẾ ĐỘ NGHE ĐOÁN CHỮ
+========================================================= */
+let quizOrder = [];
+let quizIdx = 0;
+let quizScore = {correct:0, total:0};
+let quizAnswered = false;
+
+function startQuizMode(){
+  quizOrder = shuffleArr(vocab.map(w=>w.id));
+  quizIdx = 0;
+  quizScore = {correct:0, total:0};
+  document.getElementById('vocabGrid').style.display = 'none';
+  document.getElementById('quizModeWrap').style.display = 'block';
+  renderQuizQuestion();
+}
+function endQuizMode(){
+  document.getElementById('vocabGrid').style.display = '';
+  document.getElementById('quizModeWrap').style.display = 'none';
+}
+function renderQuizQuestion(){
+  quizAnswered = false;
+  if(quizIdx >= quizOrder.length){
+    document.getElementById('quizProgress').textContent = `Xong! Điểm: ${quizScore.correct}/${quizScore.total}`;
+    document.getElementById('quizPlayBtn').style.display = 'none';
+    document.getElementById('quizOptions').innerHTML = '';
+    document.getElementById('quizFeedback').textContent = '';
+    document.getElementById('quizNextBtn').style.display = '';
+    document.getElementById('quizNextBtn').textContent = '🔁 Làm lại';
+    document.getElementById('quizNextBtn').onclick = startQuizMode;
+    return;
+  }
+  const word = vocab.find(w=>w.id===quizOrder[quizIdx]);
+  document.getElementById('quizPlayBtn').style.display = '';
+  document.getElementById('quizProgress').textContent = `Câu ${quizIdx+1}/${quizOrder.length} — Điểm: ${quizScore.correct}/${quizScore.total}`;
+  document.getElementById('quizPlayBtn').onclick = ()=> speak(word.hanzi, 0.8);
+  setTimeout(()=> speak(word.hanzi, 0.8), 200);
+
+  const others = vocab.filter(w=>w.id!==word.id);
+  const distractors = shuffleArr(others.map(w=>w.id)).slice(0,3).map(id=>others.find(w=>w.id===id));
+  const opts = shuffleArr([word, ...distractors]);
+  const optWrap = document.getElementById('quizOptions');
+  optWrap.innerHTML = '';
+  opts.forEach(opt=>{
+    const b = document.createElement('button');
+    b.className = 'choice-btn';
+    b.style.display = 'block';
+    b.style.width = '100%';
+    b.style.textAlign = 'left';
+    b.style.marginBottom = '8px';
+    b.textContent = opt.hanzi;
+    b.addEventListener('click', ()=>{
+      if(quizAnswered) return;
+      quizAnswered = true;
+      quizScore.total++;
+      const isCorrect = opt.id === word.id;
+      if(isCorrect) quizScore.correct++;
+      optWrap.querySelectorAll('.choice-btn').forEach(bb=>{
+        if(bb.textContent === word.hanzi) bb.classList.add('correct');
+        else if(bb === b) bb.classList.add('wrong');
+      });
+      const fb = document.getElementById('quizFeedback');
+      fb.textContent = isCorrect ? `✓ Chính xác! — ${word.pinyin} — ${word.meaning}` : `✗ Sai rồi. Đáp án: ${word.hanzi} (${word.pinyin}) — ${word.meaning}`;
+      fb.style.color = isCorrect ? '#2f7d32' : 'var(--red)';
+      document.getElementById('quizProgress').textContent = `Câu ${quizIdx+1}/${quizOrder.length} — Điểm: ${quizScore.correct}/${quizScore.total}`;
+      document.getElementById('quizNextBtn').style.display = '';
+    });
+    optWrap.appendChild(b);
+  });
+  document.getElementById('quizFeedback').textContent = '';
+  document.getElementById('quizNextBtn').style.display = 'none';
+  document.getElementById('quizNextBtn').textContent = 'Câu tiếp theo →';
+  document.getElementById('quizNextBtn').onclick = ()=>{ quizIdx++; renderQuizQuestion(); };
+}
+document.getElementById('btnCardMode').addEventListener('click', ()=>{
+  document.getElementById('btnCardMode').classList.add('mode-active');
+  document.getElementById('btnQuizMode').classList.remove('mode-active');
+  endQuizMode();
+});
+document.getElementById('btnQuizMode').addEventListener('click', ()=>{
+  document.getElementById('btnQuizMode').classList.add('mode-active');
+  document.getElementById('btnCardMode').classList.remove('mode-active');
+  startQuizMode();
+});
+
+/* =========================================================
+   MODAL PHÂN TÍCH CHỮ HÁN + HANZIWRITER
+========================================================= */
+let currentWriters = {};
+
+function openCharAnalysis(wordId){
+  const word = vocab.find(w=>w.id===wordId) || extraVocab.find(w=>w.id===wordId);
+  if(!word) return;
+  const uniqueChars = [...new Set(word.chars)];
+  document.getElementById('modalTitle').textContent = `🈶 Phân tích chữ — ${word.hanzi} (${word.pinyin})`;
+  const grid = document.getElementById('modalGrid');
+  grid.innerHTML = '';
+  currentWriters = {};
+
+  uniqueChars.forEach((ch, idx)=>{
+    const info = charDict[ch];
+    const key = ch + '_' + idx;
+    const block = document.createElement('div');
+    block.className = 'char-block';
+    if(!info){
+      block.innerHTML = `<div class="char-writer-row">
+        <div class="writer-target" id="w-${key}" style="display:flex;align-items:center;justify-content:center;font-size:2.4rem;font-family:'Noto Serif SC',serif;">${ch}</div>
+        <div class="char-info"><p><i>Chưa có dữ liệu phân tích cho chữ này trong charDict.</i></p></div>
+      </div>`;
+      grid.appendChild(block);
+      return;
+    }
+    block.innerHTML = `<div class="char-writer-row">
+        <div class="writer-target" id="w-${key}"></div>
+        <div class="char-info">
+          <dl>
+            <dt>部首 (Bộ thủ)</dt><dd>${info.r}</dd>
+            <dt>造字法</dt><dd>${info.f}</dd>
+            <dt>结构 & số nét</dt><dd>${info.s}</dd>
+            <dt>💡 Mẹo nhớ</dt><dd>${info.m}</dd>
+            <dt>4 từ ghép thông dụng</dt><dd>${info.c.join('、')}</dd>
+          </dl>
+          <button class="replay-btn" data-key="${key}">↻ Xem lại nét</button>
+        </div>
+      </div>`;
+    grid.appendChild(block);
+  });
+
+  document.getElementById('charModal').classList.add('show');
+
+  uniqueChars.forEach((ch, idx)=>{
+    if(!charDict[ch]) return;
+    const key = ch + '_' + idx;
+    setTimeout(()=>{
+      try{
+        const targetEl = document.getElementById('w-'+key);
+        const size = (targetEl && targetEl.clientWidth) ? targetEl.clientWidth : 110;
+        const pad = Math.max(4, Math.round(size * 0.055));
+        const writer = HanziWriter.create('w-'+key, ch, {
+          width: size, height: size, padding: pad,
+          strokeAnimationSpeed: 1, delayBetweenStrokes: 180,
+          showOutline: true,
+          charDataLoader: function(char, onComplete){
+            fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/${encodeURIComponent(char)}.json`)
+              .then(res=>{ if(!res.ok) throw new Error('no data'); return res.json(); })
+              .then(onComplete)
+              .catch(()=>{ onLoadFail(key, ch); });
+          },
+          onLoadCharDataError: function(){ onLoadFail(key, ch); }
+        });
+        currentWriters[key] = writer;
+        setTimeout(()=>{ try{ writer.animateCharacter(); }catch(e){} }, 80);
+      }catch(err){ onLoadFail(key, ch); }
+    }, idx * 350);
+  });
+
+  grid.querySelectorAll('.replay-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const key = btn.dataset.key;
+      const w = currentWriters[key];
+      if(w){ w.animateCharacter(); }
+    });
+  });
+}
+
+function onLoadFail(key, ch){
+  const el = document.getElementById('w-'+key);
+  if(el){
+    el.style.display = 'flex';
+    el.style.alignItems = 'center';
+    el.style.justifyContent = 'center';
+    el.style.fontSize = '2.4rem';
+    el.style.fontFamily = "'Noto Serif SC',serif";
+    el.textContent = ch;
+  }
+}
+
+document.getElementById('closeModalBtn').addEventListener('click', ()=>{
+  document.getElementById('charModal').classList.remove('show');
+});
+document.getElementById('charModal').addEventListener('click', (e)=>{
+  if(e.target.id === 'charModal') document.getElementById('charModal').classList.remove('show');
+});
+
+/* =========================================================
+   TIỆN ÍCH: trắc nghiệm chung (dùng cho nhiều bài tập có đáp án cố định)
+   items: [{q, options:[...], answer:<chuỗi đáp án đúng>, explain?, say?}]
+========================================================= */
+function renderMCList(wrapId, items, opts){
+  opts = opts || {};
+  const wrap = document.getElementById(wrapId);
+  wrap.innerHTML = '';
+  items.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    const sayBtn = item.say ? ` <button class="speak-btn">🔊 ${opts.sayLabel || 'Nghe'}</button>` : '';
+    div.innerHTML = `<div>${item.q}${sayBtn}</div>
+      ${item.img ? `<img src="${item.img}" alt="" style="max-width:100%;width:180px;border-radius:10px;border:1px solid var(--moss-200);margin:6px 0;">` : ''}
+      <div class="mc-opts"></div>
+      <div class="explain-box"></div>`;
+    wrap.appendChild(div);
+    if(item.say) div.querySelector('.speak-btn').addEventListener('click', ()=> speak(item.say, opts.rate || 0.85));
+    const optsWrap = div.querySelector('.mc-opts');
+    shuffleArr(item.options).forEach(opt=>{
+      const b = document.createElement('button');
+      b.className = 'choice-btn';
+      if(opts.block){ b.style.display = 'block'; b.style.width = '100%'; b.style.textAlign = 'left'; b.style.marginBottom = '6px'; }
+      b.textContent = opt;
+      b.addEventListener('click', ()=>{
+        optsWrap.querySelectorAll('.choice-btn').forEach(x=>x.classList.remove('selected'));
+        b.classList.add('selected');
+        div.dataset.selected = opt;
+      });
+      optsWrap.appendChild(b);
+    });
+  });
+}
+function checkMCList(wrapId, items, scoreId){
+  let correct = 0;
+  const divs = document.querySelectorAll('#'+wrapId+' > .ex-item');
+  items.forEach((item, idx)=>{
+    const div = divs[idx];
+    const sel = div.dataset.selected;
+    div.querySelectorAll('.choice-btn').forEach(b=>{
+      b.classList.remove('correct','wrong');
+      if(b.textContent === item.answer) b.classList.add('correct');
+      else if(b.textContent === sel) b.classList.add('wrong');
+    });
+    if(sel === item.answer) correct++;
+    const exp = div.querySelector('.explain-box');
+    exp.textContent = (sel === item.answer ? '✓ Đúng. ' : `✗ Đáp án đúng: ${item.answer}. `) + (item.explain || '');
+    exp.classList.add('show');
+  });
+  document.getElementById(scoreId).textContent = `Điểm: ${correct}/${items.length}`;
+}
+
+/* =========================================================
+   二、词语 — 词语活动 1 (6 câu mô tả)
+========================================================= */
+const wordAct1Items = [
+  {q:"(1) 一直放在身边的", answer:"随身", options:["随身","当时","接受","代"]},
+  {q:"(2) 那时候", answer:"当时", options:["当时","基本","赶快","随身"]},
+  {q:"(3) 用银行卡支付", answer:"刷卡", options:["刷卡","转账","绑定","设置"]},
+  {q:"(4) 在网上买吃的，送到自己这里", answer:"点外卖", options:["点外卖","转账","出门","刷卡"]},
+  {q:"(5) 从心里同意", answer:"接受", options:["接受","提出","设置","理解"]},
+  {q:"(6) 看图片，说一说是哪个词语", img:"images/bai18-hongshu.jpg", answer:"红薯", options:["红薯","现金","钱包","面包"]},
+  {q:"(7) 看图片，说一说是哪个词语", img:"images/bai18-yingyeyuan.jpg", answer:"营业员", options:["营业员","服务员","老师","司机"]}
+];
+renderMCList('wordAct1', wordAct1Items);
+document.getElementById('checkWordAct1').addEventListener('click', ()=> checkMCList('wordAct1', wordAct1Items, 'wordAct1Score'));
+document.querySelectorAll('#panel-tab2 .compare-table .sp-btn').forEach(b=>{
+  b.addEventListener('click', ()=> speak(b.dataset.say, 0.8));
+});
+
+/* =========================================================
+   二、词语 — ⭐ BÀI TẬP ĐIỀN TỪ (23 câu)
+   Cặp quan hệ từ: nhiều chỗ trống "____"; chọn ở ô đầu, các vế sau tự hiện.
+========================================================= */
+const fillVocabItems = [
+  {sentence:"这个包很小，方便____携带。", answer:"随身"},
+  {sentence:"这家小店只收____，不能刷卡。", answer:"现金"},
+  {sentence:"外面在下雨，____的时候别忘了带伞。", answer:"出门"},
+  {sentence:"他太忙了，____周末____要加班。", answer:"连……都……"},
+  {sentence:"糟糕，我的____里只剩二十块钱了。", answer:"钱包"},
+  {sentence:"这本书我____看完了，只剩最后几页。", answer:"基本"},
+  {sentence:"____多练习，你的口语____会越来越好。", answer:"只有……才……"},
+  {sentence:"开会的时候，大家都____了很多好建议。", answer:"提出"},
+  {sentence:"取钱的时候，要先把____放进取款机。", answer:"银行卡"},
+  {sentence:"我没带现金，可以用____付款吗？", answer:"支付宝"},
+  {sentence:"那位____很热情地给我介绍了这件衣服。", answer:"营业员"},
+  {sentence:"____我还小，不明白妈妈为什么这么说。", answer:"当时"},
+  {sentence:"您好，一共两百块，您付现金还是____？", answer:"刷卡"},
+  {sentence:"冬天的街上，常常能闻到烤____的香味。", answer:"红薯"},
+  {sentence:"他很快就____了大家的意见。", answer:"接受"},
+  {sentence:"新手机买回来以后，要先____一下语言和时间。", answer:"设置"},
+  {sentence:"银行卡的____千万不要告诉别人。", answer:"密码"},
+  {sentence:"快迟到了，我们____走吧！", answer:"赶快"},
+  {sentence:"微信____银行卡以后，就能用手机付钱了。", answer:"绑定"},
+  {sentence:"晚上不想做饭，咱们____吧。", answer:"点外卖"},
+  {sentence:"你去超市的话，能不能____我买一瓶水？", answer:"代"},
+  {sentence:"请告诉我你的微信____，我加你。", answer:"账号"},
+  {sentence:"钱我已经____给你了，你看一下手机。", answer:"转账"}
+];
+const fillVocabOptions = fillVocabItems.map(i=>i.answer);
+function fvPieces(ans){ return ans.replace(/^.*\//,'').split('……').filter(s=>s); }
+
+function renderFillVocab(){
+  const wrap = document.getElementById('fillVocabWrap');
+  wrap.innerHTML = '';
+  fillVocabItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    const parts = item.sentence.split('____');
+    const opts = shuffleArr(fillVocabOptions);
+    let optHtml = '<option value="">--Chọn từ--</option>' + opts.map(o=>`<option value="${o}">${o}</option>`).join('');
+    let html = `<span>${idx+1}. ${parts[0]}</span><select class="blank-select" data-idx="${idx}">${optHtml}</select>`;
+    for(let k=1;k<parts.length;k++){
+      if(k>1) html += `<span class="fv-mirror" data-k="${k-1}" style="color:var(--moss-800);font-weight:700;border-bottom:1.5px solid var(--moss-400);padding:0 6px;">＿＿</span>`;
+      html += `<span>${parts[k]}</span>`;
+    }
+    html += `<span class="explain-box" id="fillVocabExp${idx}"></span>`;
+    div.innerHTML = html;
+    const sel = div.querySelector('select');
+    sel.addEventListener('change', ()=>{
+      const pcs = fvPieces(sel.value);
+      div.querySelectorAll('.fv-mirror').forEach(m=>{
+        m.textContent = pcs[parseInt(m.dataset.k)] || '＿＿';
+      });
+    });
+    wrap.appendChild(div);
+  });
+}
+renderFillVocab();
+
+document.getElementById('checkFillVocab').addEventListener('click', ()=>{
+  let correct = 0;
+  fillVocabItems.forEach((item, idx)=>{
+    const sel = document.querySelector(`#fillVocabWrap select[data-idx="${idx}"]`);
+    const exp = document.getElementById('fillVocabExp'+idx);
+    if(sel.value === item.answer){
+      correct++;
+      sel.style.borderColor = '#5b9c5b';
+      exp.textContent = '✓ Đúng';
+      exp.style.color = '#2f7d32';
+    } else {
+      sel.style.borderColor = '#a83c34';
+      exp.textContent = `✗ Đáp án đúng: ${item.answer}`;
+      exp.style.color = '#a83c34';
+    }
+    exp.classList.add('show');
+  });
+  document.getElementById('fillVocabScore').textContent = `Điểm: ${correct}/${fillVocabItems.length}`;
+});
+
+/* =========================================================
+   三、语言点 — 关联词语 (4)
+========================================================= */
+// 语法活动 — xếp mảnh từ (bỏ dấu câu khi so sánh, chấp nhận nhiều trật tự đúng)
+const reorderItems = [
+  {q:"(1) 明天不下雨，我会去。明天下雨，我也会去。（不管……都/也……）", tiles:["不管","明天","下不下雨","我","都","会去"],
+   accept:["不管明天下不下雨我都会去","明天不管下不下雨我都会去"], show:"不管明天下不下雨，我都会去。（也可以用“也”：……我也会去。）"},
+  {q:"(2) 他有这张银行卡的密码，可以刷卡。我们没有密码，不能刷卡。（只有……才……）", tiles:["只有","知道","这张银行卡的密码","才","可以刷卡"],
+   accept:["只有知道这张银行卡的密码才可以刷卡"], show:"只有知道这张银行卡的密码，才可以刷卡。（也可以说：只有有这张银行卡的密码，才能刷卡。）"},
+  {q:"(3) 最近他很忙，周六和周日要去公司工作。（连……都/也……）", tiles:["最近他很忙","连","周六和周日","都","要去公司工作"],
+   accept:["最近他很忙连周六和周日都要去公司工作"], show:"最近他很忙，连周六和周日都要去公司工作。（也可以用“也”。）"},
+  {q:"(4) 这个公园的广场音乐会只在周五晚上举行。（只有……才……）", tiles:["这个公园的","广场音乐会","只有","周五晚上","才","举行"],
+   accept:["这个公园的广场音乐会只有周五晚上才举行","只有周五晚上这个公园的广场音乐会才举行"], show:"这个公园的广场音乐会只有周五晚上才举行。（也可以说：只有周五晚上，这个公园的广场音乐会才举行。）"},
+  {q:"(5) 李梅的妈妈忙的时候，为家人准备早餐。李梅妈妈不忙的时候，也为家人准备早餐。（不管……都/也……）", tiles:["不管","李梅的妈妈","忙不忙","她","都","为家人准备早餐"],
+   accept:["不管李梅的妈妈忙不忙她都为家人准备早餐","李梅的妈妈不管忙不忙都为家人准备早餐","李梅的妈妈不管忙不忙她都为家人准备早餐"], show:"不管李梅的妈妈忙不忙，她都为家人准备早餐。（也可以说：李梅的妈妈不管忙不忙，都为家人准备早餐。）"}
+];
+function renderReorder(){
+  const wrap = document.getElementById('reorderWrap');
+  wrap.innerHTML = '';
+  reorderItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.innerHTML = `<div>${item.q}</div>
+      <div class="tiles-wrap ro-answer" style="background:#fff;border:1.5px dashed var(--moss-300);"></div>
+      <div class="tiles-wrap ro-pool"></div>
+      <button class="btn small secondary ro-reset">↺ Xếp lại</button>
+      <div class="explain-box" id="roexp-${idx}"></div>`;
+    wrap.appendChild(div);
+    const pool = div.querySelector('.ro-pool');
+    const ans = div.querySelector('.ro-answer');
+    shuffleArr(item.tiles.map((t,i)=>i)).forEach(ti=>{
+      const t = document.createElement('span');
+      t.className = 'tile';
+      t.textContent = item.tiles[ti];
+      t.addEventListener('click', ()=>{
+        if(t.parentElement === pool) ans.appendChild(t); else pool.appendChild(t);
+      });
+      pool.appendChild(t);
+    });
+    div.querySelector('.ro-reset').addEventListener('click', ()=>{
+      ans.querySelectorAll('.tile').forEach(t=>pool.appendChild(t));
+      ans.style.borderColor = '';
+    });
+  });
+}
+renderReorder();
+document.getElementById('checkReorder').addEventListener('click', ()=>{
+  let correct = 0;
+  document.querySelectorAll('#reorderWrap > .ex-item').forEach((div, idx)=>{
+    const item = reorderItems[idx];
+    const ans = div.querySelector('.ro-answer');
+    const got = [...ans.querySelectorAll('.tile')].map(t=>t.textContent).join('');
+    const ok = item.accept.includes(got);
+    if(ok) correct++;
+    ans.style.borderColor = ok ? '#5b9c5b' : '#a83c34';
+    const exp = document.getElementById('roexp-'+idx);
+    exp.textContent = (ok ? '✓ Đúng. ' : '✗ Đáp án gợi ý: ') + item.show;
+    exp.classList.add('show');
+  });
+  document.getElementById('reorderScore').textContent = `Điểm: ${correct}/${reorderItems.length}`;
+});
+
+const grammarMCItems = [
+  {q:"(1) Câu nào đúng?", answer:"我连钱包都不带了。", options:["我连钱包都不带了。","我连钱包不带了。","连我钱包都不带了。","我都连钱包不带了。"], explain:"连 + phần nhấn mạnh + 都/也 + động từ; không được bỏ 都/也."},
+  {q:"(2) ____明天下不下雨，我____会去。", answer:"不管……都……", options:["不管……都……","只有……才……","连……都……","虽然……但是……"], explain:"下不下雨 là dạng chính phản (điều kiện bất kỳ) → 不管……都……."},
+  {q:"(3) ____多听多说，你的汉语____能进步。", answer:"只有……才……", options:["只有……才……","不管……都……","连……也……","因为……所以……"], explain:"Nêu điều kiện duy nhất, cần thiết → 只有……才……."},
+  {q:"(4) Câu nào đúng?", answer:"不管天气多冷，他都去跑步。", options:["不管天气多冷，他都去跑步。","不管天气很冷，他都去跑步。","不管天气多冷，他就去跑步。","虽然天气多冷，他都去跑步。"], explain:"Sau 不管 cần yếu tố không xác định (多冷 / 冷不冷); vế sau dùng 都/也."},
+  {q:"(5) Câu nào đúng?", answer:"只有你去，我才去。", options:["只有你去，我才去。","只有你去，才我去。","只有你去，我就去。","你只有去，才我去。"], explain:"才 là phó từ, đứng sau chủ ngữ 我; 只有 đi với 才, không đi với 就."},
+  {q:"(6) “我连一分钱也没有了” có nghĩa là:", answer:"Tôi đến một xu cũng không còn.", options:["Tôi đến một xu cũng không còn.","Tôi chỉ còn một xu.","Tôi không cần tiền nữa.","Tôi có một ít tiền."], explain:"连 + 一 + lượng từ + danh từ + 也/都 + 没/不 — phủ định tuyệt đối, nhấn mạnh."},
+  {q:"(7) Dịch: “Chỉ khi bản thân tin rồi mới hành động.”", answer:"只有自己相信了，才会有行动。", options:["只有自己相信了，才会有行动。","只要自己相信了，才会有行动。","只有自己相信了，就会有行动。","不管自己相信了，都会有行动。"], explain:"Câu trong bài khoá: 只有 đi với 才 (không phải 就)."},
+  {q:"(8) Dịch: “Tôi chỉ có một em trai.”", answer:"我只有一个弟弟。", options:["我只有一个弟弟。","只有我有一个弟弟。","我只一个弟弟。","我有只一个弟弟。"], explain:"只有 = 只 + 有 (chỉ có), đứng sau chủ ngữ; “只有我有……” lại thành “chỉ mình tôi có…”."}
+];
+renderMCList('grammarMCWrap', grammarMCItems, {block:true});
+document.getElementById('checkGrammarMC').addEventListener('click', ()=> checkMCList('grammarMCWrap', grammarMCItems, 'grammarMCScore'));
+
+/* =========================================================
+   二、词语活动 2 (08-1) + 四、主课文 课文活动 1-3
+========================================================= */
+const wordAct2Items = [
+  {q:"(1)", say:"出门在外，我不管去哪儿，都习惯带一点儿钱。",
+   answer:"Ra ngoài thì dù đi đâu tôi cũng quen mang theo một ít tiền.",
+   options:["Ra ngoài thì dù đi đâu tôi cũng quen mang theo một ít tiền.","Ra ngoài tôi không bao giờ mang tiền.","Tôi chỉ mang tiền khi đi xa."]},
+  {q:"(2)", say:"我跟李梅不一样，我连钱包都不带了。",
+   answer:"Tôi khác Lý Mai, đến ví tôi cũng không mang nữa.",
+   options:["Tôi khác Lý Mai, đến ví tôi cũng không mang nữa.","Tôi giống Lý Mai, đều mang ví theo.","Tôi làm mất ví của Lý Mai rồi."]},
+  {q:"(3)", say:"来中国以后，我发现很多人都是用手机支付的。",
+   answer:"Sang Trung Quốc rồi, tôi phát hiện rất nhiều người đều thanh toán bằng điện thoại.",
+   options:["Sang Trung Quốc rồi, tôi phát hiện rất nhiều người đều thanh toán bằng điện thoại.","Sang Trung Quốc rồi, tôi phát hiện nhiều người mua điện thoại mới.","Sang Trung Quốc rồi, tôi thấy ít người dùng điện thoại."]},
+  {q:"(4)", say:"不过我发现其实连银行卡也可以不带。",
+   answer:"Có điều tôi phát hiện thật ra đến thẻ ngân hàng cũng có thể không mang.",
+   options:["Có điều tôi phát hiện thật ra đến thẻ ngân hàng cũng có thể không mang.","Có điều tôi phát hiện phải mang theo thẻ ngân hàng.","Có điều tôi phát hiện mình quên thẻ ngân hàng."]},
+  {q:"(5)", say:"当我第一次发现连买烤红薯都可以微信支付的时候，我就知道，我也应该使用手机支付了。",
+   answer:"Lần đầu thấy đến mua khoai lang nướng cũng trả bằng WeChat được, tôi biết mình cũng nên dùng thanh toán di động rồi.",
+   options:["Lần đầu thấy đến mua khoai lang nướng cũng trả bằng WeChat được, tôi biết mình cũng nên dùng thanh toán di động rồi.","Lần đầu tôi mua khoai lang nướng, tôi trả bằng tiền mặt.","Tôi biết bán khoai lang nướng thì không dùng WeChat được."]},
+  {q:"(6)", say:"只有自己相信了，才会有行动。",
+   answer:"Chỉ khi bản thân tin rồi mới hành động.",
+   options:["Chỉ khi bản thân tin rồi mới hành động.","Chỉ cần người khác tin là sẽ hành động.","Dù có tin hay không cũng phải hành động."]},
+  {q:"(7)", say:"不管我怎么小心，也还是丢了两三次。",
+   answer:"Dù tôi cẩn thận thế nào thì vẫn làm mất hai ba lần.",
+   options:["Dù tôi cẩn thận thế nào thì vẫn làm mất hai ba lần.","Vì tôi rất cẩn thận nên chưa làm mất lần nào.","Tôi làm mất hai ba lần nên giờ rất cẩn thận."]},
+  {q:"(8)", say:"连我家80多岁的爷爷、奶奶都学会了微信支付，他们还会在网上点外卖呢。",
+   answer:"Đến ông bà hơn 80 tuổi nhà tôi cũng đã biết trả bằng WeChat, họ còn biết đặt đồ ăn trên mạng nữa.",
+   options:["Đến ông bà hơn 80 tuổi nhà tôi cũng đã biết trả bằng WeChat, họ còn biết đặt đồ ăn trên mạng nữa.","Ông bà hơn 80 tuổi nhà tôi không biết dùng WeChat.","Tôi đặt đồ ăn trên mạng cho ông bà hơn 80 tuổi."]}
+];
+renderMCList('wordAct2', wordAct2Items, {block:true, sayLabel:'Nghe (giọng tổng hợp)'});
+document.getElementById('checkWordAct2').addEventListener('click', ()=>{
+  checkMCList('wordAct2', wordAct2Items, 'wordAct2Score');
+  document.querySelectorAll('#wordAct2 > .ex-item').forEach((div, idx)=>{
+    div.querySelector('.explain-box').textContent += ` 原句：${wordAct2Items[idx].say}`;
+  });
+});
+
+const textQAItems = [
+  {q:"(1) 李梅出门的时候，习惯随身带什么？赵亮呢？", answer:"李梅习惯随身带一点儿钱；赵亮连钱包都不带。",
+   options:["李梅习惯随身带一点儿钱；赵亮连钱包都不带。","李梅只带手机；赵亮带很多现金。","李梅带银行卡；赵亮带钱包。","他们都不带钱。"]},
+  {q:"(2) 杰克发现很多中国人怎么支付？", answer:"用手机支付（微信或者支付宝）。",
+   options:["用手机支付（微信或者支付宝）。","付现金。","刷银行卡。","刷脸支付。"]},
+  {q:"(3) 在中国，有什么支付方式？比较方便的是什么？", answer:"可以付现金、刷卡、用手机支付；比较方便的是手机支付。",
+   options:["可以付现金、刷卡、用手机支付；比较方便的是手机支付。","只能付现金，比较方便的是现金。","只能刷卡，比较方便的是银行卡。","只能用支付宝。"]},
+  {q:"(4) 艾玛会随身带银行卡，她感觉怎么样？", answer:"她发现其实连银行卡也可以不带。",
+   options:["她发现其实连银行卡也可以不带。","她觉得一定要带银行卡。","她觉得银行卡比手机安全。","她常常丢银行卡。"]},
+  {q:"(5) 最后大家怎么支付音乐剧的票？", answer:"大家都转账：赵亮用支付宝或微信转账，杰克绑定银行卡后微信转账，李梅也转账。",
+   options:["大家都转账：赵亮用支付宝或微信转账，杰克绑定银行卡后微信转账，李梅也转账。","杰克给了艾玛100元现金。","李梅用包里的200元现金支付。","艾玛请大家看，不用付钱。"]}
+];
+renderMCList('textQA', textQAItems, {block:true});
+document.getElementById('checkTextQA').addEventListener('click', ()=> checkMCList('textQA', textQAItems, 'textQAScore'));
+
+const choiceFillItems = [
+  {parts:["现在一部手机就能走天下。中国人只要有","手机，一般就会用","或者","来支付。"],
+   bank:["支付宝","智能","微信"], answers:["智能","支付宝","微信"]},
+  {parts:["当我第一次发现连买","都可以微信","的时候，我就知道我也应该使用手机支付了。"],
+   bank:["烤红薯","支付"], answers:["烤红薯","支付"]},
+  {parts:["我得","去微信","我的中国","，这样以后出门就不用带银行卡和","了。"],
+   bank:["银行卡","绑定","赶快","现金"], answers:["赶快","绑定","银行卡","现金"]}
+];
+function renderChoiceFill(){
+  const wrap = document.getElementById('choiceFillWrap');
+  wrap.innerHTML = '';
+  choiceFillItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    let html = `<div>(${idx+1}) ${item.parts[0]}`;
+    item.answers.forEach((_, bi)=>{
+      let optHtml = '<option value="">--选择--</option>' + item.bank.map(o=>`<option value="${o}">${o}</option>`).join('');
+      html += `<select class="blank-select" data-idx="${idx}" data-bi="${bi}">${optHtml}</select>${item.parts[bi+1]}`;
+    });
+    html += `</div><div class="tag-note">（${item.bank.join('、')}）</div><span class="explain-box" id="cfexp-${idx}"></span>`;
+    div.innerHTML = html;
+    wrap.appendChild(div);
+  });
+}
+renderChoiceFill();
+document.getElementById('checkChoiceFill').addEventListener('click', ()=>{
+  let correct = 0, total = 0;
+  choiceFillItems.forEach((item, idx)=>{
+    const div = document.querySelectorAll('#choiceFillWrap .ex-item')[idx];
+    const selects = div.querySelectorAll('select');
+    let allOk = true;
+    item.answers.forEach((ans, bi)=>{
+      total++;
+      if(selects[bi].value === ans){ correct++; selects[bi].style.borderColor = '#5b9c5b'; }
+      else { selects[bi].style.borderColor = '#a83c34'; allOk = false; }
+    });
+    const exp = document.getElementById('cfexp-'+idx);
+    exp.textContent = allOk ? '✓ Đúng' : `✗ Đáp án đúng: ${item.answers.join('、')}`;
+    exp.style.color = allOk ? '#2f7d32' : '#a83c34';
+    exp.classList.add('show');
+  });
+  document.getElementById('choiceFillScore').textContent = `Điểm: ${correct}/${total}`;
+});
+
+document.getElementById('courseAct3HintBtn').addEventListener('click', ()=>{
+  document.getElementById('courseAct3Hint').classList.toggle('show');
+});
+
+/* =========================================================
+   ⭐ 背诵 (主课文 / 副课文 / 拓展阅读)
+========================================================= */
+const recitationSets = {
+  main: { data: mainText, audio:'18-2', label:'Băng gốc 08-2 (toàn bài)' },
+  fu: { data: fuText, audio:'18-3', label:'Băng gốc 08-3 (toàn bài)' },
+  reading: { data: readingText, audio:'18-4', label:'Băng gốc 08-4' }
+};
+let activeRecKey = 'main';
+
+function setRecAudioTrack(code, label){
+  const a = document.getElementById('recAudio');
+  const warn = document.getElementById('recAudioMissing');
+  const row = document.getElementById('recAudioRow');
+  const labelEl = document.getElementById('recAudioLabel');
+  if(!code){
+    row.style.display = 'none';
+    return;
+  }
+  row.style.display = '';
+  a.style.display = '';
+  warn.style.display = 'none';
+  labelEl.textContent = `🎧 ${label}:`;
+  a.dataset.code = code;
+  warn.dataset.for = code;
+  a.src = `audio/${code}.mp3`;
+  a.load();
+}
+
+function renderMemorize(pct){
+  const wrap = document.getElementById('memorizeWrap');
+  wrap.innerHTML = '';
+  const data = recitationSets[activeRecKey].data;
+  data.forEach((line, idx)=>{
+    if(line.stage) return;
+    const clean = stripMarks(line.hanzi);
+    const div = document.createElement('div');
+    div.className = 'bi-line';
+    let chars = clean.split('').map((ch)=>{
+      const hide = Math.random()*100 < pct && !/[，。！？：；、""''（）()～\s\dA-Za-z《》“”‘’—…]/.test(ch);
+      if(hide){
+        return `<span class="reveal-word" data-ch="${ch}">${ch}</span>`;
+      }
+      return `<span>${ch}</span>`;
+    }).join('');
+    div.innerHTML = `<div class="speaker">${line.sp||''}</div><div>
+      <div class="hanzi">${chars} <button class="sp-btn" data-idx="${idx}">🔊</button></div>
+    </div>`;
+    wrap.appendChild(div);
+  });
+  wrap.querySelectorAll('.reveal-word').forEach(el=>{
+    el.addEventListener('click', ()=>{ el.classList.toggle('shown'); });
+  });
+  wrap.querySelectorAll('.sp-btn').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      const idx = b.dataset.idx;
+      const rate = parseFloat(document.getElementById('rateSelect').value);
+      speak(stripMarks(recitationSets[activeRecKey].data[idx].hanzi), rate);
+    });
+  });
+}
+
+document.getElementById('readAllBtn').addEventListener('click', ()=>{
+  const rate = parseFloat(document.getElementById('rateSelect').value);
+  const data = recitationSets[activeRecKey].data;
+  const fullText = data.filter(l=>!l.stage).map(l=>stripMarks(l.hanzi)).join('，');
+  speak(fullText, rate);
+});
+
+document.querySelectorAll('.hide-pct').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.hide-pct').forEach(b=>b.classList.remove('active-pct'));
+    btn.classList.add('active-pct');
+    renderMemorize(parseInt(btn.dataset.pct));
+  });
+});
+
+document.querySelectorAll('.subrec-nav button').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.subrec-nav button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    activeRecKey = btn.dataset.rec;
+    const set = recitationSets[activeRecKey];
+    setRecAudioTrack(set.audio, set.label);
+    document.querySelectorAll('.hide-pct').forEach(b=>b.classList.remove('active-pct'));
+    document.querySelector('.hide-pct[data-pct="0"]').classList.add('active-pct');
+    renderMemorize(0);
+    document.getElementById('dictationInput').value = '';
+    document.getElementById('dictationScore').textContent = '';
+    document.getElementById('dictationDiff').innerHTML = '';
+  });
+});
+
+renderMemorize(0);
+setRecAudioTrack(recitationSets.main.audio, recitationSets.main.label);
+
+document.getElementById('checkDictation').addEventListener('click', ()=>{
+  const data = recitationSets[activeRecKey].data;
+  const original = data.filter(l=>!l.stage).map(l=>stripMarks(l.hanzi)).join('');
+  const input = document.getElementById('dictationInput').value.replace(/\s+/g,'');
+  const maxLen = Math.max(original.length, input.length);
+  let html = '';
+  let matchCount = 0;
+  for(let i=0;i<maxLen;i++){
+    const oc = original[i];
+    const ic = input[i];
+    if(ic === undefined){
+      if(oc !== undefined) html += `<span class="diff-char diff-missing">${oc}</span>`;
+    } else if(oc === ic){
+      html += `<span class="diff-char diff-ok">${ic}</span>`;
+      matchCount++;
+    } else {
+      html += `<span class="diff-char diff-bad">${ic}</span>`;
+    }
+  }
+  const pct = original.length ? Math.round((matchCount/original.length)*100) : 0;
+  document.getElementById('dictationScore').textContent = `Độ chính xác: ${pct}% (${matchCount}/${original.length} chữ đúng vị trí)`;
+  document.getElementById('dictationDiff').innerHTML = html;
+});
+
+/* =========================================================
+   五、副课文 + 六、拓展练习
+========================================================= */
+renderCards('vocabGrid', vocab, vocabOrder, 'filterUnmastered');
+renderCards('fuVocabGrid', extraVocab, fuOrder, 'filterUnmasteredFu');
+renderCards('readVocabGrid', extraVocab, readOrder, 'filterUnmasteredRead');
+
+function renderFuText(){
+  const wrap = document.getElementById('fuTextWrap');
+  wrap.innerHTML = '';
+  fuText.forEach((line, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'bi-line';
+    const hanziHtml = line.hanzi.replace(/\{\{(.*?)\}\}/g, '<b style="color:var(--gold)">$1</b>');
+    div.innerHTML = `<div></div><div>
+      <div class="hanzi">${hanziHtml} <button class="sp-btn" data-idx="${idx}">🔊</button></div>
+      <div class="pinyin">${line.pinyin}</div>
+      <div class="vi">${line.vi}</div>
+    </div>`;
+    wrap.appendChild(div);
+  });
+  wrap.querySelectorAll('.sp-btn').forEach(b=>{
+    b.addEventListener('click', ()=> speak(stripMarks(fuText[b.dataset.idx].hanzi), 0.85));
+  });
+}
+renderFuText();
+document.getElementById('toggleHideHanziFu').addEventListener('change', e=>{
+  const w = document.getElementById('fuTextWrap');
+  w.classList.toggle('hide-hz', e.target.checked);
+  w.querySelectorAll('.hanzi.revealed').forEach(h=>h.classList.remove('revealed'));
+});
+document.getElementById('toggleHidePinyinFu').addEventListener('change', e=>{
+  document.getElementById('fuTextWrap').classList.toggle('hide-py', e.target.checked);
+});
+document.getElementById('toggleHideViFu').addEventListener('change', e=>{
+  document.getElementById('fuTextWrap').classList.toggle('hide-vi', e.target.checked);
+});
+
+const tfItems = [
+  {q:"(1) 李梅不管去哪儿，都要带一点儿钱。", answer:true, explain:"Đúng — 李梅的习惯是，出门在外，不管去哪儿，都要带一点儿钱。"},
+  {q:"(2) 在中国，支付方式很多，可以用现金，可以刷卡，也可以手机支付。", answer:true, explain:"Đúng — 不管是付现金还是刷卡，或者想用手机支付，都可以。"},
+  {q:"(3) 用手机支付不安全。", answer:false, explain:"Sai — 艾玛只是担心手机支付是否安全；赵亮建议她设置支付密码，这样就可以放心了。"},
+  {q:"(4) 杰克用微信绑定了银行卡以后，只能用微信支付，不可以再刷卡和用现金。", answer:false, explain:"Sai — bài chỉ nói 他以后也可以不带银行卡和现金出门了 (có thể không mang), không nói là không được dùng thẻ / tiền mặt nữa."},
+  {q:"(5) 音乐会的票是艾玛代买的，每人87元。", answer:false, explain:"Lưu ý: bài viết là 音乐剧 (nhạc kịch), còn câu này viết 音乐会 (buổi hoà nhạc) nên chấm là Sai. Về ý chính (艾玛代买，每人87元) thì khớp — nếu giáo viên không xét chữ 音乐会/音乐剧 thì câu này có thể coi là Đúng."}
+];
+function renderTF(){
+  const wrap = document.getElementById('tfWrap');
+  wrap.innerHTML = '';
+  tfItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.innerHTML = `<div>${item.q}</div>
+      <div>
+        <button class="choice-btn" data-val="true">对</button>
+        <button class="choice-btn" data-val="false">错</button>
+      </div>
+      <div class="explain-box" id="tfexp-${idx}">${item.explain}</div>`;
+    wrap.appendChild(div);
+    div.querySelectorAll('.choice-btn').forEach(b=>{
+      b.addEventListener('click', ()=>{
+        div.querySelectorAll('.choice-btn').forEach(x=>x.classList.remove('selected'));
+        b.classList.add('selected');
+        div.dataset.selected = b.dataset.val;
+      });
+    });
+  });
+}
+renderTF();
+document.getElementById('checkTF').addEventListener('click', ()=>{
+  let correct = 0;
+  tfItems.forEach((item, idx)=>{
+    const div = document.querySelectorAll('#tfWrap .ex-item')[idx];
+    const sel = div.dataset.selected;
+    const isCorrect = (sel === String(item.answer));
+    div.querySelectorAll('.choice-btn').forEach(b=>{
+      if((b.dataset.val === 'true') === item.answer) b.classList.add('correct');
+      else if(b.dataset.val === sel) b.classList.add('wrong');
+    });
+    if(isCorrect) correct++;
+    document.getElementById('tfexp-'+idx).classList.add('show');
+  });
+  document.getElementById('tfScore').textContent = `Điểm: ${correct}/${tfItems.length}`;
+});
+
+const dictFillItems = [
+  {parts:["杰克（","）很多人都是用手机（","）的。"], answers:["发现","支付"], audio:"杰克发现很多人都是用手机支付的。"},
+  {parts:["赵亮说（","）他家80多岁的爷爷、奶奶也学会用微信支付，在网上（","）了。"], answers:["连","点外卖"], audio:"赵亮说连他家80多岁的爷爷、奶奶也学会用微信支付，在网上点外卖了。"},
+  {parts:["说到买东西的支付（","），现在（","）买便宜的东西还是很贵的东西，都可以自由（","）支付方式。"], answers:["方式","不管","选择"], audio:"说到买东西的支付方式，现在不管买便宜的东西还是很贵的东西，都可以自由选择支付方式。"}
+];
+function renderDictFill(){
+  const wrap = document.getElementById('dictFillWrap');
+  wrap.innerHTML = '';
+  dictFillItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    let bodyHtml = item.parts[0];
+    item.answers.forEach((ans, k)=>{
+      bodyHtml += `<input type="text" maxlength="8" class="blank-select" style="width:80px" data-k="${k}"/>` + item.parts[k+1];
+    });
+    div.innerHTML = `<div>(${idx+1}) <button class="speak-btn" data-say="${item.audio}">🔊 Nghe câu</button></div>
+      <div style="margin-top:6px;">${bodyHtml}</div>
+      <div class="explain-box" id="dfexp-${idx}"></div>`;
+    wrap.appendChild(div);
+    div.querySelector('.speak-btn').addEventListener('click', ()=> speak(item.audio, 0.8));
+  });
+}
+renderDictFill();
+document.getElementById('checkDictFill').addEventListener('click', ()=>{
+  let correct = 0, total = 0;
+  dictFillItems.forEach((item, idx)=>{
+    const div = document.querySelectorAll('#dictFillWrap .ex-item')[idx];
+    const inputs = div.querySelectorAll('input');
+    item.answers.forEach((ans, k)=>{
+      total++;
+      const val = inputs[k].value.trim();
+      if(val === ans){ correct++; inputs[k].style.borderColor = '#5b9c5b'; }
+      else inputs[k].style.borderColor = '#a83c34';
+    });
+    document.getElementById('dfexp-'+idx).textContent = `Đáp án: ${item.answers.join('、')}`;
+    document.getElementById('dfexp-'+idx).classList.add('show');
+  });
+  document.getElementById('dictFillScore').textContent = `Điểm: ${correct}/${total}`;
+});
+
+function renderReading(){
+  const wrap = document.getElementById('readingWrap');
+  wrap.innerHTML = '';
+  readingText.forEach((line, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'bi-line';
+    const hanziHtml = line.hanzi.replace(/\{\{(.*?)\}\}/g, '<b style="color:var(--gold)">$1</b>');
+    div.innerHTML = `<div></div><div>
+      <div class="hanzi">${hanziHtml} <button class="sp-btn" data-idx="${idx}">🔊</button></div>
+      <div class="pinyin">${line.pinyin}</div>
+      <div class="vi">${line.vi}</div>
+    </div>`;
+    wrap.appendChild(div);
+  });
+  wrap.querySelectorAll('.sp-btn').forEach(b=>{
+    b.addEventListener('click', ()=> speak(stripMarks(readingText[b.dataset.idx].hanzi), 0.85));
+  });
+}
+renderReading();
+document.getElementById('readAllReading').addEventListener('click', ()=>{
+  speak(readingText.map(l=>stripMarks(l.hanzi)).join(''), 0.85);
+});
+document.getElementById('toggleHideHanziReading').addEventListener('change', e=>{
+  const w = document.getElementById('readingWrap');
+  w.classList.toggle('hide-hz', e.target.checked);
+  w.querySelectorAll('.hanzi.revealed').forEach(h=>h.classList.remove('revealed'));
+});
+document.getElementById('toggleHidePinyinReading').addEventListener('change', e=>{
+  document.getElementById('readingWrap').classList.toggle('hide-py', e.target.checked);
+});
+document.getElementById('toggleHideViReading').addEventListener('change', e=>{
+  document.getElementById('readingWrap').classList.toggle('hide-vi', e.target.checked);
+});
+
+const listenQItems = [
+  {q:"(1) 什么是刷脸支付？怎么完成刷脸支付？", say:"就是你去超市买完东西，只要你的脸对着超市的摄像头，连密码也不需要，就可以完成支付。",
+   answer:"买完东西，只要把脸对着摄像头，连密码也不需要，就可以完成支付。", options:["买完东西，只要把脸对着摄像头，连密码也不需要，就可以完成支付。","用手机拍一张自己的照片，再输入密码。","把银行卡放在脸旁边刷一下。","先绑定银行卡，再用手机扫码。"]},
+  {q:"(2) 刷脸支付的基础是什么？", say:"刷脸支付的基础是计算机可以做到人脸识别。不管两个人长得多么像，计算机都能识别出不同的地方。",
+   answer:"计算机可以做到人脸识别。", options:["计算机可以做到人脸识别。","每个人都有智能手机。","每个人都有银行卡密码。","超市里有很多营业员。"]},
+  {q:"(3) 刷脸支付对谁比较合适？", say:"刷脸支付的确是非常方便，特别是对老人来说，买东西会变得很容易。",
+   answer:"特别是对老人来说，买东西会变得很容易。", options:["特别是对老人来说，买东西会变得很容易。","只适合年轻人。","只适合常常丢手机的人。","只适合在亚马逊买东西的人。"]},
+  {q:"(4) 刷脸支付会让人们有什么担心的地方？", say:"由于不需要密码，要是坏人要我用我的脸刷脸支付，那该怎么办呢？",
+   answer:"有风险：不需要密码，要是坏人要我用我的脸刷脸支付，该怎么办？", options:["有风险：不需要密码，要是坏人要我用我的脸刷脸支付，该怎么办？","刷脸支付太慢了。","刷脸支付要付很多钱。","刷脸支付只能在晚上用。"]}
+];
+renderMCList('listenQWrap', listenQItems, {block:true, sayLabel:'Nghe đoạn liên quan'});
+document.getElementById('checkListenQ').addEventListener('click', ()=> checkMCList('listenQWrap', listenQItems, 'listenQScore'));
+
+const speakActItems = [
+  {q:"(1) 支付方式发生了哪些变化？", words:"最早的、交换、到、银行卡", hint:"支付方式从最早的物物交换到用钱买东西，再到使用银行卡。21世纪，我们已经实现智能支付，一部绑定银行卡的手机就可以走遍天下了。"},
+  {q:"(2) 刷脸支付听上去怎么样？", words:"方便、特别是、年纪大、容易", hint:"刷脸支付听上去非常方便，连密码也不需要，特别是对年纪大的人来说，买东西会变得很容易。"},
+  {q:"(3) 什么时候人们会选择刷脸支付？", words:"只有……才、风险、担心", hint:"刷脸支付可能有风险，因为不需要密码。只有大家对刷脸支付没有任何担心的时候，才会选择这种支付方式。"}
+];
+function renderSpeakAct(){
+  const wrap = document.getElementById('speakActWrap');
+  wrap.innerHTML = '';
+  speakActItems.forEach((item, idx)=>{
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.innerHTML = `<div>${item.q}</div>
+      <div class="tag-note">Từ gợi ý: ${item.words}</div>
+      <textarea class="answer-box" placeholder="Viết/nói câu trả lời của bạn..."></textarea>
+      <button class="btn small secondary" data-hint="${idx}">👁 Xem gợi ý đáp án</button>
+      <div class="hint-box" id="sahint-${idx}">${item.hint}</div>`;
+    wrap.appendChild(div);
+    div.querySelector('[data-hint]').addEventListener('click', ()=>{
+      document.getElementById('sahint-'+idx).classList.toggle('show');
+    });
+  });
+}
+renderSpeakAct();
+
+/* =========================================================
+   ⭐ 造句 — Đặt câu với từ mới (3 câu/từ: 1 câu trong sách + 2 câu giao tiếp HSK4)
+   src: nơi lấy câu trong sách (null = câu tự soạn)
+========================================================= */
+const zaojuData = [
+  {w:1, items:[
+    {src:"主课文", vi:"Bình thường các cậu còn mang tiền mặt theo người không?", zh:"你们平时还{{随身}}带现金吗？", py:"Nǐmen píngshí hái suíshēn dài xiànjīn ma?"},
+    {src:null, vi:"Đi du lịch nước ngoài, hộ chiếu nhất định phải mang theo người.", zh:"去国外旅游，护照一定要{{随身}}带着。", py:"Qù guówài lǚyóu, hùzhào yídìng yào suíshēn dàizhe."},
+    {src:null, vi:"Tôi quen mang theo một chiếc ô nhỏ bên người.", zh:"我习惯{{随身}}带一把小雨伞。", py:"Wǒ xíguàn suíshēn dài yì bǎ xiǎo yǔsǎn."}
+  ]},
+  {w:2, items:[
+    {src:"主课文", vi:"Tiền mặt của tớ hầu như không dùng đến.", zh:"我的{{现金}}基本没用。", py:"Wǒ de xiànjīn jīběn méi yòng."},
+    {src:null, vi:"Cửa hàng này không nhận tiền mặt, chỉ thanh toán được bằng điện thoại.", zh:"这家店不收{{现金}}，只能用手机支付。", py:"Zhè jiā diàn bù shōu xiànjīn, zhǐ néng yòng shǒujī zhīfù."},
+    {src:null, vi:"Trên người cậu có tiền mặt không? Tớ muốn mượn năm mươi tệ.", zh:"你身上有{{现金}}吗？我想借五十块。", py:"Nǐ shēnshang yǒu xiànjīn ma? Wǒ xiǎng jiè wǔshí kuài."}
+  ]},
+  {w:3, items:[
+    {src:"主课文", vi:"Ra ngoài thì tớ dù đi đâu cũng quen mang theo một ít tiền.", zh:"{{出门}}在外，我不管去哪儿，都习惯带一点儿钱。", py:"Chūmén zài wài, wǒ bùguǎn qù nǎr, dōu xíguàn dài yìdiǎnr qián."},
+    {src:null, vi:"Ngoài trời mưa rồi, ra ngoài nhớ mang ô.", zh:"外面下雨了，{{出门}}记得带伞。", py:"Wàimian xià yǔ le, chūmén jìde dài sǎn."},
+    {src:null, vi:"Mẹ tôi vừa ra ngoài, lát nữa bạn gọi lại nhé.", zh:"我妈妈刚{{出门}}，你等一会儿再打电话吧。", py:"Wǒ māma gāng chūmén, nǐ děng yíhuìr zài dǎ diànhuà ba."}
+  ]},
+  {w:4, items:[
+    {src:"主课文", vi:"Đến cả ví tớ cũng chẳng mang nữa.", zh:"我{{连}}钱包{{都}}不带了。", py:"Wǒ lián qiánbāo dōu bú dài le."},
+    {src:null, vi:"Anh ấy bận đến mức cơm cũng không có thời gian ăn.", zh:"他忙得{{连}}饭{{都}}没时间吃。", py:"Tā máng de lián fàn dōu méi shíjiān chī."},
+    {src:null, vi:"Câu hỏi này dễ quá, đến trẻ con cũng biết.", zh:"这个问题太简单了，{{连}}小孩子{{也}}知道。", py:"Zhège wèntí tài jiǎndān le, lián xiǎo háizi yě zhīdào."}
+  ]},
+  {w:5, items:[
+    {src:"主课文", vi:"Tớ khác Lý Mai, đến ví tớ cũng không mang nữa.", zh:"我跟李梅不一样，我连{{钱包}}都不带了。", py:"Wǒ gēn Lǐ Méi bù yíyàng, wǒ lián qiánbāo dōu bú dài le."},
+    {src:null, vi:"Chết rồi, hình như tôi làm mất ví rồi!", zh:"糟糕，我的{{钱包}}好像丢了！", py:"Zāogāo, wǒ de qiánbāo hǎoxiàng diū le!"},
+    {src:null, vi:"Chiếc ví này là quà sinh nhật mẹ tặng tôi.", zh:"这个{{钱包}}是妈妈送给我的生日礼物。", py:"Zhège qiánbāo shì māma sòng gěi wǒ de shēngrì lǐwù."}
+  ]},
+  {w:6, items:[
+    {src:"主课文", vi:"Sang Trung Quốc rồi, tiền mặt của tớ hầu như không dùng đến.", zh:"来中国以后，我的现金{{基本}}没用。", py:"Lái Zhōngguó yǐhòu, wǒ de xiànjīn jīběn méi yòng."},
+    {src:null, vi:"Bài tập cuối tuần này tôi về cơ bản làm xong rồi.", zh:"这个周末的作业我{{基本}}做完了。", py:"Zhège zhōumò de zuòyè wǒ jīběn zuòwán le."},
+    {src:null, vi:"Bây giờ tôi hầu như không dùng tiền mặt nữa, toàn trả bằng điện thoại.", zh:"现在我{{基本}}不用现金了，都用手机付钱。", py:"Xiànzài wǒ jīběn bú yòng xiànjīn le, dōu yòng shǒujī fù qián."}
+  ]},
+  {w:7, items:[
+    {src:"主课文", vi:"Chỉ khi bản thân tin rồi mới hành động.", zh:"{{只有}}自己相信了，{{才}}会有行动。", py:"Zhǐyǒu zìjǐ xiāngxìn le, cái huì yǒu xíngdòng."},
+    {src:null, vi:"Chỉ có nghe nhiều nói nhiều thì tiếng Trung mới tiến bộ được.", zh:"{{只有}}多听多说，汉语{{才}}能进步。", py:"Zhǐyǒu duō tīng duō shuō, Hànyǔ cái néng jìnbù."},
+    {src:null, vi:"Chỉ có cuối tuần tôi mới có thời gian đi xem phim.", zh:"{{只有}}周末我{{才}}有时间去看电影。", py:"Zhǐyǒu zhōumò wǒ cái yǒu shíjiān qù kàn diànyǐng."}
+  ]},
+  {w:8, items:[
+    {src:"主课文", vi:"Chỉ khi chính tớ đề nghị trả tiền mặt thì mới dùng đến.", zh:"只有我自己{{提出}}用现金，才会用到。", py:"Zhǐyǒu wǒ zìjǐ tíchu yòng xiànjīn, cái huì yòngdào."},
+    {src:null, vi:"Nếu bạn có vấn đề gì, có thể nêu ra trong cuộc họp.", zh:"如果你有问题，可以在会上{{提出}}来。", py:"Rúguǒ nǐ yǒu wèntí, kěyǐ zài huì shang tíchu lái."},
+    {src:null, vi:"Giám đốc đã chấp nhận ý kiến tôi đưa ra.", zh:"经理接受了我{{提出}}的意见。", py:"Jīnglǐ jiēshòule wǒ tíchu de yìjiàn."}
+  ]},
+  {w:9, items:[
+    {src:"主课文", vi:"Tớ thường mang thẻ ngân hàng.", zh:"我一般会带{{银行卡}}。", py:"Wǒ yìbān huì dài yínhángkǎ."},
+    {src:null, vi:"Thẻ ngân hàng của tôi mất rồi, phải đi ngân hàng ngay.", zh:"我的{{银行卡}}丢了，得马上去银行。", py:"Wǒ de yínhángkǎ diū le, děi mǎshàng qù yínháng."},
+    {src:null, vi:"Xin hỏi, có thể trả bằng thẻ ngân hàng không?", zh:"请问，可以用{{银行卡}}付钱吗？", py:"Qǐngwèn, kěyǐ yòng yínhángkǎ fù qián ma?"}
+  ]},
+  {w:10, items:[
+    {src:"主课文", vi:"Người Trung Quốc chỉ cần có điện thoại thông minh là thường sẽ trả bằng Alipay hoặc WeChat.", zh:"中国人只要有智能手机，一般就会用{{支付宝}}或者微信来支付。", py:"Zhōngguó rén zhǐyào yǒu zhìnéng shǒujī, yìbān jiù huì yòng Zhīfùbǎo huòzhě Wēixìn lái zhīfù."},
+    {src:null, vi:"Tôi chuyển tiền cho bạn bằng Alipay nhé.", zh:"我用{{支付宝}}把钱转给你吧。", py:"Wǒ yòng Zhīfùbǎo bǎ qián zhuǎn gěi nǐ ba."},
+    {src:null, vi:"Điện thoại của bạn có Alipay không?", zh:"你的手机上有{{支付宝}}吗？", py:"Nǐ de shǒujī shang yǒu Zhīfùbǎo ma?"}
+  ]},
+  {w:11, items:[
+    {src:"主课文", vi:"Hôm qua tớ đi mua giày thể thao, nhân viên bán hàng hỏi tớ muốn thanh toán thế nào.", zh:"昨天我去买运动鞋，{{营业员}}问我想怎么支付。", py:"Zuótiān wǒ qù mǎi yùndòngxié, yíngyèyuán wèn wǒ xiǎng zěnme zhīfù."},
+    {src:null, vi:"Nhân viên bán hàng của cửa hàng này đều rất nhiệt tình.", zh:"这家商店的{{营业员}}都很热情。", py:"Zhè jiā shāngdiàn de yíngyèyuán dōu hěn rèqíng."},
+    {src:null, vi:"Chị tôi làm nhân viên bán hàng ở siêu thị.", zh:"我姐姐在超市当{{营业员}}。", py:"Wǒ jiějie zài chāoshì dāng yíngyèyuán."}
+  ]},
+  {w:12, items:[
+    {src:"主课文", vi:"Jack, lúc đó cậu nghĩ thế nào?", zh:"杰克，你{{当时}}是怎么想的？", py:"Jiékè, nǐ dāngshí shì zěnme xiǎng de?"},
+    {src:null, vi:"Lúc đó tôi căng thẳng quá, quên hết mọi thứ.", zh:"{{当时}}我太紧张了，什么都忘了。", py:"Dāngshí wǒ tài jǐnzhāng le, shénme dōu wàng le."},
+    {src:null, vi:"Lúc ấy tôi không có tiền mặt, là bạn trả hộ tôi.", zh:"{{当时}}我身上没有现金，是朋友帮我付的钱。", py:"Dāngshí wǒ shēnshang méiyǒu xiànjīn, shì péngyou bāng wǒ fù de qián."}
+  ]},
+  {w:13, items:[
+    {src:"主课文", vi:"Lúc đó tớ rút thẻ ngân hàng ra, đang định quẹt thẻ.", zh:"我当时拿出银行卡，正准备{{刷卡}}。", py:"Wǒ dāngshí náchū yínhángkǎ, zhèng zhǔnbèi shuā kǎ."},
+    {src:null, vi:"Xin chào, anh quẹt thẻ hay trả tiền mặt?", zh:"您好，{{刷卡}}还是付现金？", py:"Nín hǎo, shuā kǎ háishi fù xiànjīn?"},
+    {src:null, vi:"Đi tàu điện ngầm thì quẹt thẻ là vào ga được.", zh:"坐地铁的时候，{{刷卡}}就可以进站。", py:"Zuò dìtiě de shíhou, shuā kǎ jiù kěyǐ jìn zhàn."}
+  ]},
+  {w:14, items:[
+    {src:"主课文", vi:"Lần đầu tớ thấy đến mua khoai lang nướng cũng trả được bằng WeChat.", zh:"我第一次发现连买烤{{红薯}}都可以微信支付。", py:"Wǒ dì-yī cì fāxiàn lián mǎi kǎo hóngshǔ dōu kěyǐ Wēixìn zhīfù."},
+    {src:null, vi:"Mùa đông ăn một củ khoai lang nướng nóng hổi, thật dễ chịu.", zh:"冬天吃一个热热的烤{{红薯}}，真舒服。", py:"Dōngtiān chī yí ge rèrè de kǎo hóngshǔ, zhēn shūfu."},
+    {src:null, vi:"Khoai lang rất bổ dưỡng, tôi hay mua về làm bữa sáng.", zh:"{{红薯}}很有营养，我常常买来做早饭。", py:"Hóngshǔ hěn yǒu yíngyǎng, wǒ chángcháng mǎi lái zuò zǎofàn."}
+  ]},
+  {w:15, items:[
+    {src:"主课文", vi:"Xem ra cậu không phải kiểu tiếp nhận ngay cái mới.", zh:"看来你对新事物不是马上就{{接受}}的。", py:"Kànlái nǐ duì xīn shìwù bú shì mǎshàng jiù jiēshòu de."},
+    {src:null, vi:"Cảm ơn món quà của bạn, nhưng tôi không thể nhận.", zh:"谢谢你的礼物，可是我不能{{接受}}。", py:"Xièxie nǐ de lǐwù, kěshì wǒ bù néng jiēshòu."},
+    {src:null, vi:"Anh ấy nhanh chóng chấp nhận đề nghị của chúng tôi.", zh:"他很快{{接受}}了我们的建议。", py:"Tā hěn kuài jiēshòule wǒmen de jiànyì."}
+  ]},
+  {w:16, items:[
+    {src:"主课文", vi:"Emma, cậu có thể cài mật khẩu thanh toán.", zh:"艾玛，你可以{{设置}}支付密码。", py:"Àimǎ, nǐ kěyǐ shèzhì zhīfù mìmǎ."},
+    {src:null, vi:"Tôi đặt báo thức điện thoại lúc sáu giờ rưỡi.", zh:"我把手机的闹钟{{设置}}在六点半。", py:"Wǒ bǎ shǒujī de nàozhōng shèzhì zài liù diǎn bàn."},
+    {src:null, vi:"Chức năng này cài đặt thế nào? Bạn chỉ tôi với được không?", zh:"这个功能怎么{{设置}}？你能教教我吗？", py:"Zhège gōngnéng zěnme shèzhì? Nǐ néng jiāojiao wǒ ma?"}
+  ]},
+  {w:17, items:[
+    {src:"主课文", vi:"Cậu có thể cài mật khẩu thanh toán, như vậy thì không phải lo nữa.", zh:"你可以设置支付{{密码}}，这样就不用担心了。", py:"Nǐ kěyǐ shèzhì zhīfù mìmǎ, zhèyàng jiù búyòng dānxīn le."},
+    {src:null, vi:"Tôi quên mật khẩu email, không đăng nhập được.", zh:"我忘了邮箱的{{密码}}，登录不了。", py:"Wǒ wàngle yóuxiāng de mìmǎ, dēnglù bù liǎo."},
+    {src:null, vi:"Mật khẩu thẻ ngân hàng tuyệt đối đừng nói cho người khác.", zh:"银行卡的{{密码}}千万不要告诉别人。", py:"Yínhángkǎ de mìmǎ qiānwàn búyào gàosu biérén."}
+  ]},
+  {w:18, items:[
+    {src:"主课文", vi:"Xem ra tớ phải mau vào WeChat liên kết thẻ ngân hàng Trung Quốc của tớ.", zh:"看来，我得{{赶快}}去微信绑定我的中国银行卡。", py:"Kànlái, wǒ děi gǎnkuài qù Wēixìn bǎngdìng wǒ de Zhōngguó yínhángkǎ."},
+    {src:null, vi:"Sắp mưa rồi, chúng ta mau về nhà thôi.", zh:"要下雨了，我们{{赶快}}回家吧。", py:"Yào xià yǔ le, wǒmen gǎnkuài huí jiā ba."},
+    {src:null, vi:"Phim sắp bắt đầu rồi, cậu mau đến đi!", zh:"电影快开始了，你{{赶快}}来吧！", py:"Diànyǐng kuài kāishǐ le, nǐ gǎnkuài lái ba!"}
+  ]},
+  {w:19, items:[
+    {src:"主课文", vi:"Tớ liên kết thẻ ngân hàng ngay, chuyển khoản WeChat cho cậu.", zh:"我马上{{绑定}}银行卡，微信转账给你。", py:"Wǒ mǎshàng bǎngdìng yínhángkǎ, Wēixìn zhuǎnzhàng gěi nǐ."},
+    {src:null, vi:"Liên kết số điện thoại xong là có thể đăng nhập bằng điện thoại.", zh:"{{绑定}}手机号以后，就可以用手机登录了。", py:"Bǎngdìng shǒujīhào yǐhòu, jiù kěyǐ yòng shǒujī dēnglù le."},
+    {src:null, vi:"Thẻ ngân hàng này đã được liên kết với Alipay của tôi rồi.", zh:"这张银行卡已经{{绑定}}在我的支付宝上了。", py:"Zhè zhāng yínhángkǎ yǐjīng bǎngdìng zài wǒ de Zhīfùbǎo shang le."}
+  ]},
+  {w:20, items:[
+    {src:"主课文", vi:"Họ còn thường xuyên đặt đồ ăn trên mạng nữa cơ.", zh:"他们还经常在网上{{点外卖}}呢。", py:"Tāmen hái jīngcháng zài wǎngshang diǎn wàimài ne."},
+    {src:null, vi:"Hôm nay mệt quá, chúng mình đặt đồ ăn đi.", zh:"今天太累了，我们{{点外卖}}吧。", py:"Jīntiān tài lèi le, wǒmen diǎn wàimài ba."},
+    {src:null, vi:"Đặt đồ ăn tuy tiện nhưng không tốt cho sức khoẻ lắm.", zh:"{{点外卖}}虽然方便，但是不太健康。", py:"Diǎn wàimài suīrán fāngbiàn, dànshì bú tài jiànkāng."}
+  ]},
+  {w:21, items:[
+    {src:"主课文", vi:"Vé nhạc kịch các cậu nhờ tớ mua hộ đến rồi.", zh:"你们让我{{代}}买的音乐剧的票来了。", py:"Nǐmen ràng wǒ dài mǎi de yīnyuèjù de piào lái le."},
+    {src:null, vi:"Cho tôi gửi lời hỏi thăm bố mẹ bạn nhé.", zh:"请{{代}}我向你父母问好。", py:"Qǐng dài wǒ xiàng nǐ fùmǔ wènhǎo."},
+    {src:null, vi:"Cô giáo ốm, hôm nay thầy Vương dạy thay cô.", zh:"老师生病了，今天王老师{{代}}她上课。", py:"Lǎoshī shēngbìng le, jīntiān Wáng lǎoshī dài tā shàng kè."}
+  ]},
+  {w:22, items:[
+    {src:"主课文", vi:"Emma, cậu có tài khoản Alipay hoặc WeChat không?", zh:"艾玛，你有支付宝或者微信{{账号}}吗？", py:"Àimǎ, nǐ yǒu Zhīfùbǎo huòzhě Wēixìn zhànghào ma?"},
+    {src:null, vi:"Tài khoản WeChat của tôi chính là số điện thoại của tôi.", zh:"我的微信{{账号}}就是我的手机号。", py:"Wǒ de Wēixìn zhànghào jiù shì wǒ de shǒujīhào."},
+    {src:null, vi:"Bạn gửi số tài khoản ngân hàng cho tôi nhé.", zh:"请把你的银行{{账号}}发给我。", py:"Qǐng bǎ nǐ de yínháng zhànghào fā gěi wǒ."}
+  ]},
+  {w:23, items:[
+    {src:"主课文", vi:"Tớ chuyển khoản cho cậu.", zh:"我{{转账}}给你。", py:"Wǒ zhuǎnzhàng gěi nǐ."},
+    {src:null, vi:"Tiền nhà tôi đã chuyển khoản cho chủ nhà rồi.", zh:"房租我已经{{转账}}给房东了。", py:"Fángzū wǒ yǐjīng zhuǎnzhàng gěi fángdōng le."},
+    {src:null, vi:"Chuyển khoản bằng điện thoại vừa nhanh vừa tiện.", zh:"用手机{{转账}}又快又方便。", py:"Yòng shǒujī zhuǎnzhàng yòu kuài yòu fāngbiàn."}
+  ]}
+];
+
+let zjMixed = false;   // true = trộn tất cả câu, không nhóm theo từ
+let zjOrder = [];
+
+function zjItemHtml(it, key, num, wordHint){
+  const zhHtml = it.zh.replace(/\{\{(.+?)\}\}/g, '<b>$1</b>');
+  const badge = it.src ? `<span class="src-badge book">📖 ${it.src}</span>` : `<span class="src-badge">💬 Giao tiếp</span>`;
+  return `<div class="zj-item${it.src ? ' is-book' : ''}">
+    <div class="zj-vi"><span class="zj-num">${num}.</span>${it.vi} ${badge}${wordHint ? ` <span class="zj-hint">— dùng từ: <b>${wordHint}</b></span>` : ''}</div>
+    <input class="zj-input" type="text" placeholder="Viết câu tiếng Trung…" autocomplete="off">
+    <div class="zj-row"><button class="btn small secondary zj-toggle" data-key="${key}">👁 Đáp án</button></div>
+    <div class="zj-ans" id="zj-ans-${key}">
+      <div class="zj-zh">${zhHtml} <button class="sp-btn" data-say="${stripMarks(it.zh)}" title="Nghe">🔊</button></div>
+      <div class="pinyin">${it.py}</div>
+    </div>
+  </div>`;
+}
+
+function renderZaoju(){
+  const wrap = document.getElementById('zaojuWrap');
+  const filter = document.getElementById('zjWordFilter').value;
+  let html = '';
+  if(zjMixed){
+    zjOrder.forEach((ref, i)=>{
+      const g = zaojuData[ref.g];
+      if(filter !== 'all' && String(g.w) !== filter) return;
+      const w = vocab.find(v=>v.id===g.w);
+      html += zjItemHtml(g.items[ref.i], `${ref.g}-${ref.i}`, i+1, w.hanzi);
+    });
+  } else {
+    zaojuData.forEach((g, gi)=>{
+      if(filter !== 'all' && String(g.w) !== filter) return;
+      const w = vocab.find(v=>v.id===g.w);
+      html += `<div class="zj-word">
+        <div class="zj-head"><span class="zj-hz">${w.hanzi}</span><span class="pinyin">${w.pinyin}</span><span class="zj-mean">— ${w.meaning}</span>
+          <button class="sp-btn" data-say="${w.hanzi}" title="Nghe">🔊</button></div>
+        ${g.items.map((it, ii)=> zjItemHtml(it, `${gi}-${ii}`, ii+1, null)).join('')}
+      </div>`;
+    });
+  }
+  wrap.innerHTML = html;
+}
+
+(function initZaoju(){
+  const sel = document.getElementById('zjWordFilter');
+  sel.innerHTML = '<option value="all">Tất cả (' + zaojuData.length + ' từ)</option>' +
+    zaojuData.map(g=>{ const w = vocab.find(v=>v.id===g.w); return `<option value="${g.w}">${g.w}. ${w.hanzi}</option>`; }).join('');
+  sel.addEventListener('change', renderZaoju);
+  document.getElementById('zjHideBook').addEventListener('change', e=>{
+    document.getElementById('zaojuWrap').classList.toggle('zj-hide-book', e.target.checked);
+  });
+  document.getElementById('zjShowAll').addEventListener('click', ()=>{
+    document.querySelectorAll('#zaojuWrap .zj-ans').forEach(a=>a.classList.add('show'));
+  });
+  document.getElementById('zjHideAll').addEventListener('click', ()=>{
+    document.querySelectorAll('#zaojuWrap .zj-ans').forEach(a=>a.classList.remove('show'));
+  });
+  const shuffleBtn = document.getElementById('zjShuffle');
+  shuffleBtn.addEventListener('click', ()=>{
+    zjMixed = true;
+    const refs = [];
+    zaojuData.forEach((g, gi)=> g.items.forEach((_, ii)=> refs.push({g:gi, i:ii})));
+    zjOrder = shuffleArr(refs);
+    document.getElementById('zjGroupBtn').style.display = '';
+    renderZaoju();
+  });
+  document.getElementById('zjGroupBtn').addEventListener('click', e=>{
+    zjMixed = false;
+    e.target.style.display = 'none';
+    renderZaoju();
+  });
+  document.getElementById('zaojuWrap').addEventListener('click', e=>{
+    const t = e.target.closest('.zj-toggle');
+    if(t){ document.getElementById('zj-ans-'+t.dataset.key).classList.toggle('show'); return; }
+    const sp = e.target.closest('.sp-btn[data-say]');
+    if(sp) speak(sp.dataset.say, 0.85);
+  });
+  renderZaoju();
+})();
+
+/* =========================================================
+   ⭐ 综合测试
+========================================================= */
+const finalTestBank = [
+  {type:'mc', q:'“随身”是什么意思？', options:['一直放在身边的','跟着别人走','身体很好','随便'], answer:0},
+  {type:'mc', q:'“当时”的意思是：', options:['那时候','现在','马上','每次'], answer:0},
+  {type:'mc', q:'“点外卖”的意思是：', options:['在网上买吃的，送到自己这里','在饭馆点菜','自己做饭','去超市买菜'], answer:0},
+  {type:'mc', q:'“接受”在“接受建议”里的意思是：', options:['从心里同意','提出','拒绝','转告'], answer:0},
+  {type:'mc', q:'“转账”的意思是：', options:['把钱从一个账号转到另一个账号','换一个账号','付现金','刷卡'], answer:0},
+  {type:'mc', q:'“就算如此”的意思是：', options:['即使是这样','因为这样','所以','不管怎么样都不'], answer:0},
+  {type:'mc', q:'“难道你来中国以后会随身带钱吗？”这句话的语气是：', options:['反问，表示不太理解','高兴','命令','感谢'], answer:0},
+  {type:'mc', q:'完成句子：你可以设置支付____，这样就不用担心了。', options:['密码','账号','现金','钱包'], answer:0},
+  {type:'mc', q:'完成句子：看来，我得____去微信绑定我的中国银行卡。', options:['赶快','基本','当时','随身'], answer:0},
+  {type:'mc', q:'完成句子：你们让我____买的音乐剧的票来了。', options:['代','连','才','转'], answer:0},
+  {type:'mc', q:'选择正确的关联词：那时候，____手机____还没有。', options:['连……都……','只有……才……','不管……都……','虽然……但是……'], answer:0},
+  {type:'mc', q:'选择正确的关联词：____多贵，只要她喜欢，她爸爸____会买给她。', options:['不管……都……','只有……才……','连……也……','因为……所以……'], answer:0},
+  {type:'mc', q:'选择正确的关联词：____等太阳出来，____能看到雨后的彩虹。', options:['只有……才……','不管……都……','连……都……','一……就……'], answer:0},
+  {type:'mc', q:'哪个句子是对的？', options:['只有自己相信了，才会有行动。','只有自己相信了，就会有行动。','只有自己相信了，才自己会有行动。','才只有自己相信了，会有行动。'], answer:0},
+  {type:'mc', q:'哪个句子是对的？', options:['不管你问他什么问题，他也不会回答。','不管你问他问题，他也不会回答。','不管你问他什么问题，但是他不会回答。','不管你问他什么问题，也他不会回答。'], answer:0},
+  {type:'mc', q:'根据主课文，杰克在哪儿发现营业员问他想怎么支付？', options:['买运动鞋的时候','买烤红薯的时候','点外卖的时候','买音乐剧票的时候'], answer:0},
+  {type:'mc', q:'根据主课文，音乐剧的票每人多少钱？', options:['87元','100元','200元','80元'], answer:0},
+  {type:'tf', q:'根据主课文，赵亮连钱包都不带了。', answer:true, explain:'我跟李梅不一样，我连钱包都不带了。'},
+  {type:'tf', q:'根据主课文，李梅包里的200元人民币很快就用完了。', answer:false, explain:'我包里的200元人民币已经放了半年了都没用出去。'},
+  {type:'tf', q:'根据副课文，艾玛担心常常丢手机，手机支付是否安全。', answer:true, explain:'不过她担心的是自己常常丢手机，这样的话，手机支付是否安全。'},
+  {type:'mc', q:'根据拓展阅读，刷脸支付的基础是什么？', options:['计算机可以做到人脸识别','每个人都有银行卡','超市有很多营业员','手机支付量世界第一'], answer:0},
+  {type:'tf', q:'根据拓展阅读，刷脸支付需要输入密码。', answer:false, explain:'只要你的脸对着超市的摄像头，连密码也不需要，就可以完成支付。'},
+  {type:'tf', q:'根据拓展阅读，支付方式会随着技术的发展变得越来越丰富和方便。', answer:true, explain:'无论如何，支付方式肯定会随着技术的发展变得越来越丰富和方便。'}
+];
+
+function startFinalTest(){
+  const order = shuffleArr(finalTestBank.map((_,i)=>i));
+  const wrap = document.getElementById('finalTestWrap');
+  wrap.innerHTML = '';
+  order.forEach((qi, idx)=>{
+    const item = finalTestBank[qi];
+    const div = document.createElement('div');
+    div.className = 'ex-item';
+    div.dataset.qi = qi;
+    if(item.type === 'mc'){
+      const optIdxArr = shuffleArr(item.options.map((_,i)=>i));
+      let optsHtml = optIdxArr.map(oi=>`<button class="choice-btn" data-oi="${oi}">${item.options[oi]}</button>`).join('');
+      div.innerHTML = `<div>${idx+1}. ${item.q}</div><div>${optsHtml}</div><div class="explain-box" id="ft-exp-${idx}"></div>`;
+    } else {
+      div.innerHTML = `<div>${idx+1}. ${item.q}</div>
+        <div><button class="choice-btn" data-val="true">对</button><button class="choice-btn" data-val="false">错</button></div>
+        <div class="explain-box" id="ft-exp-${idx}"></div>`;
+    }
+    wrap.appendChild(div);
+    div.querySelectorAll('.choice-btn').forEach(b=>{
+      b.addEventListener('click', ()=>{
+        div.querySelectorAll('.choice-btn').forEach(x=>x.classList.remove('selected'));
+        b.classList.add('selected');
+        div.dataset.selected = (item.type==='mc') ? b.dataset.oi : b.dataset.val;
+      });
+    });
+  });
+  document.getElementById('finalTestScore').innerHTML = '';
+  document.getElementById('checkFinalTest').style.display = '';
+}
+document.getElementById('startFinalTest').addEventListener('click', startFinalTest);
+document.getElementById('checkFinalTest').addEventListener('click', ()=>{
+  let correct = 0;
+  const items = document.querySelectorAll('#finalTestWrap .ex-item');
+  items.forEach((div, idx)=>{
+    const qi = parseInt(div.dataset.qi);
+    const item = finalTestBank[qi];
+    const sel = div.dataset.selected;
+    let isCorrect = false;
+    if(item.type === 'mc'){
+      isCorrect = (sel !== undefined && parseInt(sel) === item.answer);
+      div.querySelectorAll('.choice-btn').forEach(b=>{
+        if(parseInt(b.dataset.oi) === item.answer) b.classList.add('correct');
+        else if(b.dataset.oi === sel) b.classList.add('wrong');
+      });
+    } else {
+      isCorrect = (sel === String(item.answer));
+      div.querySelectorAll('.choice-btn').forEach(b=>{
+        if((b.dataset.val === 'true') === item.answer) b.classList.add('correct');
+        else if(b.dataset.val === sel) b.classList.add('wrong');
+      });
+    }
+    if(isCorrect) correct++;
+    if(item.explain){
+      const exp = document.getElementById('ft-exp-'+idx);
+      exp.textContent = item.explain;
+      exp.classList.add('show');
+    }
+  });
+  const pct = items.length ? Math.round((correct/items.length)*100) : 0;
+  document.getElementById('finalTestScore').innerHTML = `<div class="final-score-big">Kết quả: ${correct}/${items.length} (${pct}%)</div>`;
+});
+
+/* ===== 写作训练 + 聚宝盆 ===== */
+(function(){
+  const box = document.getElementById('writingBox');
+  const cnt = document.getElementById('writingCount');
+  const upd = ()=>{ cnt.textContent = 'Số chữ Hán: ' + ((box.value.match(/[一-鿿]/g)||[]).length) + ' (yêu cầu 150~200)'; };
+  box.addEventListener('input', upd); upd();
+  document.getElementById('writingHintBtn').addEventListener('click', ()=> document.getElementById('writingHint').classList.toggle('show'));
+  const jb = document.getElementById('jubaopenBox');
+  try{ jb.value = localStorage.getItem('bai18-jubaopen') || ''; }catch(e){}
+  jb.addEventListener('input', ()=>{ try{ localStorage.setItem('bai18-jubaopen', jb.value); }catch(e){} });
+})();
+
+/* ===== Ẩn chữ Hán: click ô mờ để hiện lại câu đó ===== */
+document.addEventListener('click', function(ev){
+  const hz = ev.target.closest ? ev.target.closest('.hanzi') : null;
+  if(!hz) return;
+  if(ev.target.closest('.sp-btn')) return;          /* nút loa vẫn phát audio */
+  const wrap = hz.closest('.hide-hz');
+  if(!wrap) return;
+  hz.classList.toggle('revealed');
+}, {capture:false});
+/* data-hz-reveal */
+</script>
+</body>
+</html>
